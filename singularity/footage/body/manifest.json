@@ -1,0 +1,564 @@
+[
+ {
+  "id": "b01",
+  "file": "clips/b01-iris-pupil-dilates.mp4",
+  "what": "Front-on eyeball, pupil snaps wide then shut (1940s animation)",
+  "tags": [
+   "eye",
+   "iris",
+   "pupil",
+   "dilate",
+   "open",
+   "close"
+  ],
+  "source_url": "https://archive.org/details/0586_How_the_Eye_Functions_E00456_04_22_16_00",
+  "licence": "Public domain (Internet Archive Prelinger Archives collection; item page states no separate licence)",
+  "credit": "How the Eye Functions, Prelinger Archives",
+  "best_frame": 8,
+  "circle": [
+   0.5,
+   0.54,
+   0.27
+  ],
+  "dark": true,
+  "motion": "burst",
+  "rating": 5
+ },
+ {
+  "id": "b02",
+  "file": "clips/b02-iris-fibres-contract.mp4",
+  "what": "Front-on iris with radial fibres appearing, pointer",
+  "tags": [
+   "eye",
+   "iris",
+   "pupil",
+   "fibres",
+   "radial"
+  ],
+  "source_url": "https://archive.org/details/0586_How_the_Eye_Functions_E00456_04_22_16_00",
+  "licence": "Public domain (Internet Archive Prelinger Archives collection; item page states no separate licence)",
+  "credit": "How the Eye Functions, Prelinger Archives",
+  "best_frame": 8,
+  "circle": [
+   0.5,
+   0.5,
+   0.27
+  ],
+  "dark": true,
+  "motion": "still",
+  "rating": 4
+ },
+ {
+  "id": "b03",
+  "file": "clips/b03-wall-of-eyes.mp4",
+  "what": "Grid of many human eyes looking around",
+  "tags": [
+   "eyes",
+   "grid",
+   "crowd",
+   "look"
+  ],
+  "source_url": "https://archive.org/details/0586_How_the_Eye_Functions_E00456_04_22_16_00",
+  "licence": "Public domain (Internet Archive Prelinger Archives collection; item page states no separate licence)",
+  "credit": "How the Eye Functions, Prelinger Archives",
+  "best_frame": 2,
+  "circle": null,
+  "dark": true,
+  "motion": "still",
+  "rating": 5
+ },
+ {
+  "id": "b04",
+  "file": "clips/b04-eyeball-section-rays.mp4",
+  "what": "Eyeball cross-section with light rays fanning through lens",
+  "tags": [
+   "eye",
+   "lens",
+   "rays",
+   "light",
+   "focus"
+  ],
+  "source_url": "https://archive.org/details/0586_How_the_Eye_Functions_E00456_04_22_16_00",
+  "licence": "Public domain (Internet Archive Prelinger Archives collection; item page states no separate licence)",
+  "credit": "How the Eye Functions, Prelinger Archives",
+  "best_frame": 24,
+  "circle": [
+   0.5,
+   0.5,
+   0.3
+  ],
+  "dark": true,
+  "motion": "right",
+  "rating": 3
+ },
+ {
+  "id": "b05",
+  "file": "clips/b05-heart-valves-pumping.mp4",
+  "what": "Cutaway heart beating, valves snapping (1920s Bray animation)",
+  "tags": [
+   "heart",
+   "beat",
+   "pump",
+   "valve",
+   "blood"
+  ],
+  "source_url": "https://archive.org/details/6137_Action_of_the_Human_Heart_01_55_11_26",
+  "licence": "Public domain (Internet Archive Prelinger Archives collection; item page states no separate licence)",
+  "credit": "Action of the Human Heart (Bray Studios), Prelinger Archives",
+  "best_frame": 32,
+  "circle": null,
+  "dark": true,
+  "motion": "burst",
+  "rating": 4
+ },
+ {
+  "id": "b06",
+  "file": "clips/b06-heart-beating-outside.mp4",
+  "what": "Cutaway heart throbbing, chambers filling and emptying (1920s animation)",
+  "tags": [
+   "heart",
+   "beat",
+   "pulse"
+  ],
+  "source_url": "https://archive.org/details/6137_Action_of_the_Human_Heart_01_55_11_26",
+  "licence": "Public domain (Internet Archive Prelinger Archives collection; item page states no separate licence)",
+  "credit": "Action of the Human Heart (Bray Studios), Prelinger Archives",
+  "best_frame": 20,
+  "circle": null,
+  "dark": true,
+  "motion": "burst",
+  "rating": 4
+ },
+ {
+  "id": "b07",
+  "file": "clips/b07-seed-splits-sprouts.mp4",
+  "what": "Time-lapse seed splitting and pushing out a root, macro",
+  "tags": [
+   "seed",
+   "sprout",
+   "split",
+   "grow",
+   "germinate"
+  ],
+  "source_url": "https://archive.org/details/200634_The_Growth_of_Plants",
+  "licence": "Public domain (Internet Archive Prelinger Archives collection; item page states no separate licence)",
+  "credit": "The Growth of Plants (ERPI), Prelinger Archives",
+  "best_frame": 6,
+  "circle": [
+   0.5,
+   0.45,
+   0.22
+  ],
+  "dark": true,
+  "motion": "down",
+  "rating": 5
+ },
+ {
+  "id": "b08",
+  "file": "clips/b08-sprout-curls-open.mp4",
+  "what": "Time-lapse seed on soil erupting with curling roots",
+  "tags": [
+   "seed",
+   "sprout",
+   "grow",
+   "burst",
+   "roots"
+  ],
+  "source_url": "https://archive.org/details/200634_The_Growth_of_Plants",
+  "licence": "Public domain (Internet Archive Prelinger Archives collection; item page states no separate licence)",
+  "credit": "The Growth of Plants (ERPI), Prelinger Archives",
+  "best_frame": 40,
+  "circle": [
+   0.45,
+   0.55,
+   0.18
+  ],
+  "dark": true,
+  "motion": "burst",
+  "rating": 4
+ },
+ {
+  "id": "b09",
+  "file": "clips/b09-flower-unfurls.mp4",
+  "what": "Time-lapse flower bud bursting open, front on",
+  "tags": [
+   "flower",
+   "bloom",
+   "open",
+   "burst"
+  ],
+  "source_url": "https://archive.org/details/200634_The_Growth_of_Plants",
+  "licence": "Public domain (Internet Archive Prelinger Archives collection; item page states no separate licence)",
+  "credit": "The Growth of Plants (ERPI), Prelinger Archives",
+  "best_frame": 36,
+  "circle": [
+   0.5,
+   0.5,
+   0.3
+  ],
+  "dark": true,
+  "motion": "out",
+  "rating": 4
+ },
+ {
+  "id": "b10",
+  "file": "clips/b10-vocal-folds-vibrate.mp4",
+  "what": "Vocal folds opening and clapping shut, high-speed laryngoscope film",
+  "tags": [
+   "vocal cords",
+   "throat",
+   "voice",
+   "open",
+   "close",
+   "vibrate"
+  ],
+  "source_url": "https://archive.org/details/larynx_and_the_voice",
+  "licence": "Public domain (CC PD mark on item page)",
+  "credit": "Larynx and the Voice, Prelinger Archives",
+  "best_frame": 20,
+  "circle": [
+   0.5,
+   0.5,
+   0.3
+  ],
+  "dark": true,
+  "motion": "still",
+  "rating": 4
+ },
+ {
+  "id": "b11",
+  "file": "clips/b11-vocal-folds-bw-gap.mp4",
+  "what": "Black and white vocal folds pulsing around a dark slit",
+  "tags": [
+   "vocal cords",
+   "throat",
+   "slit",
+   "vibrate"
+  ],
+  "source_url": "https://archive.org/details/larynx_and_the_voice",
+  "licence": "Public domain (CC PD mark on item page)",
+  "credit": "Larynx and the Voice, Prelinger Archives",
+  "best_frame": 2,
+  "circle": [
+   0.5,
+   0.45,
+   0.25
+  ],
+  "dark": true,
+  "motion": "still",
+  "rating": 4
+ },
+ {
+  "id": "b12",
+  "file": "clips/b12-mouth-sings-profile.mp4",
+  "what": "Profile mouth singing open-wide, 1950s colour film",
+  "tags": [
+   "mouth",
+   "lips",
+   "sing",
+   "speak",
+   "shout"
+  ],
+  "source_url": "https://archive.org/details/larynx_and_the_voice",
+  "licence": "Public domain (CC PD mark on item page)",
+  "credit": "Larynx and the Voice, Prelinger Archives",
+  "best_frame": 2,
+  "circle": null,
+  "dark": false,
+  "motion": "still",
+  "rating": 3
+ },
+ {
+  "id": "b13",
+  "file": "clips/b13-mri-brain-axial.mp4",
+  "what": "7T MRI scrolling down through axial brain slices, black background",
+  "tags": [
+   "brain",
+   "MRI",
+   "slices",
+   "scroll",
+   "scan",
+   "axial"
+  ],
+  "source_url": "https://commons.wikimedia.org/wiki/File:7_Tesla_MRI_of_the_ex_vivo_human_brain_at_100_micron_resolution_(100_micron_MRI_acquired_FA25_axial).webm",
+  "licence": "CC0",
+  "credit": "Edlow, Brian L., Massachusetts General Hospital Mareyam, Azma, Massachusetts General Hospital Horn, Andreas, Charit\u00e9 Polimeni, Jonathan R., Massachusetts General Hospital Witzel, Thomas, Massachusetts General Hospital Tisdall, M. Dylan, University of Pennsylvania Augustinack, Jean, Massachusetts General Hospital Stockmann, Jason P., Massachusetts General Hospital Diamond, Bram R., Massachusetts General Hospital Stevens, Allison, Massachusetts General Hospital Tirrell, Lee S., Massachusetts General Hospital Folkerth, Rebecca D., New York University Wald, Lawrence L., Massachusetts General Hospital Fischl, Bruce, Massachusetts General Hospital van der Kouwe, Andre, Massachusetts General Hospital\nBrain is of a 58-year-old woman\n\n(webm by Jahobr), '7 Tesla MRI of the ex vivo human brain at 100 micron resolution (100 micron MRI acquired FA25 axial).webm', via Wikimedia Commons",
+  "best_frame": 20,
+  "circle": [
+   0.5,
+   0.5,
+   0.24
+  ],
+  "dark": true,
+  "motion": "in",
+  "rating": 5
+ },
+ {
+  "id": "b14",
+  "file": "clips/b14-mri-brain-sagittal.mp4",
+  "what": "7T MRI sweeping through sagittal brain slices, side profile of brain",
+  "tags": [
+   "brain",
+   "MRI",
+   "slices",
+   "scroll",
+   "scan",
+   "sagittal"
+  ],
+  "source_url": "https://commons.wikimedia.org/wiki/File:7_Tesla_MRI_of_the_ex_vivo_human_brain_at_100_micron_resolution_(100_micron_MRI_acquired_FA25_sagittal).webm",
+  "licence": "CC0",
+  "credit": "Edlow, Brian L., Massachusetts General Hospital Mareyam, Azma, Massachusetts General Hospital Horn, Andreas, Charit\u00e9 Polimeni, Jonathan R., Massachusetts General Hospital Witzel, Thomas, Massachusetts General Hospital Tisdall, M. Dylan, University of Pennsylvania Augustinack, Jean, Massachusetts General Hospital Stockmann, Jason P., Massachusetts General Hospital Diamond, Bram R., Massachusetts General Hospital Stevens, Allison, Massachusetts General Hospital Tirrell, Lee S., Massachusetts General Hospital Folkerth, Rebecca D., New York University Wald, Lawrence L., Massachusetts General Hospital Fischl, Bruce, Massachusetts General Hospital van der Kouwe, Andre, Massachusetts General Hospital\nBrain is of a 58-year-old woman\n\n(webm by Jahobr), '7 Tesla MRI of the ex vivo human brain at 100 micron resolution (100 micron MRI acquired FA25 sagittal).webm', via Wikimedia Commons",
+  "best_frame": 20,
+  "circle": [
+   0.5,
+   0.5,
+   0.32
+  ],
+  "dark": true,
+  "motion": "in",
+  "rating": 5
+ },
+ {
+  "id": "b15",
+  "file": "clips/b15-mri-brain-coronal.mp4",
+  "what": "7T MRI flying through coronal brain slices",
+  "tags": [
+   "brain",
+   "MRI",
+   "slices",
+   "scroll",
+   "scan",
+   "coronal"
+  ],
+  "source_url": "https://commons.wikimedia.org/wiki/File:7_Tesla_MRI_of_the_ex_vivo_human_brain_at_100_micron_resolution_(100_micron_MRI_acquired_FA25_coronal).webm",
+  "licence": "CC0",
+  "credit": "Edlow, Brian L., Massachusetts General Hospital Mareyam, Azma, Massachusetts General Hospital Horn, Andreas, Charit\u00e9 Polimeni, Jonathan R., Massachusetts General Hospital Witzel, Thomas, Massachusetts General Hospital Tisdall, M. Dylan, University of Pennsylvania Augustinack, Jean, Massachusetts General Hospital Stockmann, Jason P., Massachusetts General Hospital Diamond, Bram R., Massachusetts General Hospital Stevens, Allison, Massachusetts General Hospital Tirrell, Lee S., Massachusetts General Hospital Folkerth, Rebecca D., New York University Wald, Lawrence L., Massachusetts General Hospital Fischl, Bruce, Massachusetts General Hospital van der Kouwe, Andre, Massachusetts General Hospital\nBrain is of a 58-year-old woman\n\n(webm by Jahobr), '7 Tesla MRI of the ex vivo human brain at 100 micron resolution (100 micron MRI acquired FA25 coronal).webm', via Wikimedia Commons",
+  "best_frame": 15,
+  "circle": [
+   0.5,
+   0.5,
+   0.3
+  ],
+  "dark": true,
+  "motion": "in",
+  "rating": 4
+ },
+ {
+  "id": "b16",
+  "file": "clips/b16-zebrafish-embryo-ball.mp4",
+  "what": "Glowing green zebrafish embryo, a round cluster of cells flickering with calcium signals (512px source, upscaled)",
+  "tags": [
+   "embryo",
+   "cells",
+   "glow",
+   "pulse",
+   "birth",
+   "signal"
+  ],
+  "source_url": "https://commons.wikimedia.org/wiki/File:Calcium_imaging_of_a_zebrafish_embryo_-_pbio.1001403.s007.ogv",
+  "licence": "CC BY 2.5",
+  "credit": "Wu S, Shin J, Sepich D, Solnica-Krezel L, 'Calcium imaging of a zebrafish embryo - pbio.1001403.s007.ogv', via Wikimedia Commons",
+  "best_frame": 4,
+  "circle": [
+   0.5,
+   0.5,
+   0.3
+  ],
+  "dark": true,
+  "motion": "still",
+  "rating": 4
+ },
+ {
+  "id": "b17",
+  "file": "clips/b17-embryonic-heart-render.mp4",
+  "what": "Orange 3D microscope render of an embryonic heart tube turning on black (784x640 source)",
+  "tags": [
+   "heart",
+   "embryo",
+   "spin",
+   "3d",
+   "render"
+  ],
+  "source_url": "https://commons.wikimedia.org/wiki/File:Capturing-structure-and-function-in-an-embryonic-heart-with-biophotonic-tools-Movie2.ogv",
+  "licence": "CC BY 4.0",
+  "credit": "Karunamuni G, Gu S, Ford M, Peterson L, Ma P, Wang Y, Rollins A, Jenkins M, Watanabe M, 'Capturing-structure-and-function-in-an-embryonic-heart-with-biophotonic-tools-Movie2.ogv', via Wikimedia Commons",
+  "best_frame": 2,
+  "circle": [
+   0.5,
+   0.5,
+   0.25
+  ],
+  "dark": true,
+  "motion": "spin",
+  "rating": 3
+ },
+ {
+  "id": "b18",
+  "file": "clips/b18-amoeba-crawls.mp4",
+  "what": "Amoeba flowing and changing shape under the microscope",
+  "tags": [
+   "cell",
+   "amoeba",
+   "crawl",
+   "microscope",
+   "morph"
+  ],
+  "source_url": "https://archive.org/details/0435_Microscopic_Life_The_World_of_the_Invisible_01_43_42_00",
+  "licence": "Public domain (Internet Archive Prelinger Archives collection; item page states no separate licence)",
+  "credit": "Microscopic Life: The World of the Invisible (Encyclopaedia Britannica Films, 1958; copyright notice in titles), Prelinger Archives",
+  "best_frame": 2,
+  "circle": [
+   0.5,
+   0.5,
+   0.22
+  ],
+  "dark": false,
+  "motion": "still",
+  "rating": 3
+ },
+ {
+  "id": "b19",
+  "file": "clips/b19-twin-round-cells.mp4",
+  "what": "Volvox: big round sphere with daughter spheres inside, on black",
+  "tags": [
+   "cell",
+   "egg",
+   "sphere",
+   "volvox",
+   "birth",
+   "microscope"
+  ],
+  "source_url": "https://archive.org/details/0435_Microscopic_Life_The_World_of_the_Invisible_01_43_42_00",
+  "licence": "Public domain (Internet Archive Prelinger Archives collection; item page states no separate licence)",
+  "credit": "Microscopic Life: The World of the Invisible (Encyclopaedia Britannica Films, 1958; copyright notice in titles), Prelinger Archives",
+  "best_frame": 2,
+  "circle": [
+   0.52,
+   0.6,
+   0.24
+  ],
+  "dark": true,
+  "motion": "still",
+  "rating": 5
+ },
+ {
+  "id": "b20",
+  "file": "clips/b20-hydra-tentacles-whip.mp4",
+  "what": "White hydra tentacles writhing on black, neuron-like branching (not a neuron)",
+  "tags": [
+   "tentacles",
+   "branch",
+   "writhe",
+   "microscope",
+   "network"
+  ],
+  "source_url": "https://archive.org/details/0435_Microscopic_Life_The_World_of_the_Invisible_01_43_42_00",
+  "licence": "Public domain (Internet Archive Prelinger Archives collection; item page states no separate licence)",
+  "credit": "Microscopic Life: The World of the Invisible (Encyclopaedia Britannica Films, 1958; copyright notice in titles), Prelinger Archives",
+  "best_frame": 2,
+  "circle": null,
+  "dark": true,
+  "motion": "burst",
+  "rating": 4
+ },
+ {
+  "id": "b21",
+  "file": "clips/b21-heart-mri-flythrough.mp4",
+  "what": "Chest MRI flying through slices, heart chambers lighting up",
+  "tags": [
+   "MRI",
+   "heart",
+   "slices",
+   "scan",
+   "scroll"
+  ],
+  "source_url": "https://commons.wikimedia.org/wiki/File:3D-Whole-Heart-Imaging-for-Congenital-Heart-Disease-Video_1.ogv",
+  "licence": "CC BY 4.0",
+  "credit": "Greil G, Tandon A, Silva Vieira M, Hussain T, '3D-Whole-Heart-Imaging-for-Congenital-Heart-Disease-Video 1.ogv', via Wikimedia Commons",
+  "best_frame": 2,
+  "circle": null,
+  "dark": true,
+  "motion": "in",
+  "rating": 3
+ },
+ {
+  "id": "b22",
+  "file": "clips/b22-muybridge-horse-gallop.mp4",
+  "what": "Muybridge galloping horse and rider, looping (467px source, sides padded in matching grey)",
+  "tags": [
+   "horse",
+   "gallop",
+   "run",
+   "muybridge",
+   "loop"
+  ],
+  "source_url": "https://commons.wikimedia.org/wiki/File:Muybridge_horse_gallop_animated_2.gif",
+  "licence": "Public domain",
+  "credit": "Eadweard Muybridge, Waugsberg, 'Muybridge horse gallop animated 2.gif', via Wikimedia Commons",
+  "best_frame": 2,
+  "circle": null,
+  "dark": false,
+  "motion": "right",
+  "rating": 5
+ },
+ {
+  "id": "b23",
+  "file": "clips/b23-chimpanzee-behind-bars.mp4",
+  "what": "Young chimpanzee faces camera and reaches out through cage bars, archive",
+  "tags": [
+   "chimpanzee",
+   "ape",
+   "face",
+   "eye",
+   "hand",
+   "reach"
+  ],
+  "source_url": "https://archive.org/details/6119_Zoo_in_Manhattan_01_33_34_20",
+  "licence": "Public domain (Internet Archive Prelinger Archives collection; item page states no separate licence)",
+  "credit": "Zoo in Manhattan (Central Film Company), Prelinger Archives",
+  "best_frame": 20,
+  "circle": null,
+  "dark": false,
+  "motion": "in",
+  "rating": 4
+ },
+ {
+  "id": "b24",
+  "file": "clips/b24-big-cat-eyes-bars.mp4",
+  "what": "Lioness face staring from behind bars, archive",
+  "tags": [
+   "lion",
+   "eyes",
+   "stare",
+   "cage"
+  ],
+  "source_url": "https://archive.org/details/6119_Zoo_in_Manhattan_01_33_34_20",
+  "licence": "Public domain (Internet Archive Prelinger Archives collection; item page states no separate licence)",
+  "credit": "Zoo in Manhattan (Central Film Company), Prelinger Archives",
+  "best_frame": 2,
+  "circle": null,
+  "dark": true,
+  "motion": "still",
+  "rating": 3
+ },
+ {
+  "id": "b25",
+  "file": "clips/b25-ape-face-bars.mp4",
+  "what": "Chimpanzee head in three-quarter view peering through bars, archive",
+  "tags": [
+   "chimpanzee",
+   "ape",
+   "face",
+   "stare",
+   "cage"
+  ],
+  "source_url": "https://archive.org/details/6119_Zoo_in_Manhattan_01_33_34_20",
+  "licence": "Public domain (Internet Archive Prelinger Archives collection; item page states no separate licence)",
+  "credit": "Zoo in Manhattan (Central Film Company), Prelinger Archives",
+  "best_frame": 10,
+  "circle": null,
+  "dark": true,
+  "motion": "still",
+  "rating": 3
+ }
+]

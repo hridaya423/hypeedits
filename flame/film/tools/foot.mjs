@@ -1,0 +1,9 @@
+#!/usr/bin/env node
+// foot.mjs: cut the frames of tools/picks.json into assets/foot/<id>/ and write feet.js. rate = speed-up baked in.
+import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync, readdirSync } from "node:fs"; import { execFile } from "node:child_process"; import { promisify } from "node:util"; const run = promisify(execFile);
+const root = new URL("../", import.meta.url), P = JSON.parse(readFileSync(new URL("tools/picks.json", root))), SF = new URL("tools/.foot.json", root), st = existsSync(SF) ? JSON.parse(readFileSync(SF)) : {}, feet = {}, q = Object.entries(P);
+for (const d of existsSync(new URL("assets/foot/", root)) ? readdirSync(new URL("assets/foot/", root)) : []) if (!P[d] && d !== "feet.js") rmSync(new URL("assets/foot/" + d, root), { recursive: true });
+await Promise.all([1, 2, 3, 4, 5].map(async () => { while (q.length) { const [k, p] = q.shift(), dir = new URL(`assets/foot/${k}/`, root).pathname, key = JSON.stringify(p), fit = "scale=1920:1080:flags=lanczos:force_original_aspect_ratio=increase,crop=1920:1080", at = f => new URL(f, root).pathname;
+  if (st[k] !== key || !existsSync(dir)) { rmSync(dir, { recursive: true, force: true }); mkdirSync(dir, { recursive: true }); const vf = (p.vf ? p.vf + "," : "") + (p.rate ? `setpts=PTS/${p.rate},` : "") + (p.still ? "" : `fps=${p.fps || 30},`) + fit; await run("ffmpeg", ["-nostdin", "-v", "error", "-y", ...(p.seq ? ["-framerate", "30", "-start_number", String(p.start || 1)] : p.ss ? ["-ss", String(p.ss)] : []), "-i", at(p.src || p.seq), "-vf", vf, "-frames:v", String(p.n || 1), "-q:v", "2", dir + "%04d.jpg"]); st[k] = key; }
+  feet[k] = { n: readdirSync(dir).length, fps: p.fps || 30 }; if (feet[k].n < (p.n || 1)) console.log("short", k, feet[k].n, "of", p.n); } }));
+writeFileSync(SF, JSON.stringify(st)); writeFileSync(new URL("assets/foot/feet.js", root), "G.feet = " + JSON.stringify(feet) + ";\n"); console.log(Object.keys(feet).length, "ready");

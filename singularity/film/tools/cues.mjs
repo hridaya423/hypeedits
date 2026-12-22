@@ -1,0 +1,6 @@
+import { readFileSync, writeFileSync } from "node:fs"; import vm from "node:vm";
+const eng = readFileSync(new URL("../engine.js", import.meta.url), "utf8"); const M = vm.runInThisContext("(" + eng.slice(eng.indexOf("const M = {") + 10, eng.indexOf("};\n\nconst HEAD") + 1) + ")");
+globalThis.G = { M, scenes: {}, ins: [], fxl: [], feet: {}, looks: new Proxy({}, { get: (t, k) => ({ name: String(k) }) }), look: (n, x) => x }; globalThis.window = globalThis; for (const f of ["edit.js", "flash.js"]) vm.runInThisContext(readFileSync(new URL("../" + f, import.meta.url), "utf8"));
+const o = { dur: G.DUR, bpm: G.BPM, d0: G.D0, s3: G.cues.s3, K0: G.cues.K0, K3: G.cues.K3, cuts: G.film.map(e => ({ id: e.id, sc: e.sc, t: +e.t0.toFixed(5) })), flash: G.ins.map(e => ({ id: e.id.replace(/^f:/, ""), t: +e.t0.toFixed(5), d: +(e.t1 - e.t0).toFixed(5) })), looks: [...new Set(G.fxl.filter(e => typeof e.fx !== "function").map(e => +e.t0.toFixed(5)))].sort((a, b) => a - b) };
+const h = new URL("../index.html", import.meta.url); writeFileSync(h, readFileSync(h, "utf8").replace(/data-start="0" data-duration="[\d.]+"/, `data-start="0" data-duration="${o.dur.toFixed(6)}"`));
+writeFileSync(new URL("../../audio/cues.json", import.meta.url), JSON.stringify(o)); console.log(o.cuts.length, "cuts", o.dur.toFixed(3), "s", "drop", o.d0);

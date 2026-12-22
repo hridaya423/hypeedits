@@ -1,0 +1,11 @@
+import json
+exec(open('tools/b1.py').read().split("ec=NASA")[0])
+ro=NASA('JPL-20210222-M2020f-0001-Perseverance%20Rover%E2%80%99s%20Descent%20and%20Touchdown%20on%20Mars')
+a('w51','mars-parachute-bloom','raw/n_rover4k.mp4',16.6,1.4,2,ro,'NASA/JPL-Caltech','Red and white parachute snaps open into a disc above Mars lander','parachute open inflate burst mars lander',[0.5,0.5,0.17],False,'burst',5,8,'crop=1920:1080:0:480')
+a('w52','mars-parachute-disc','raw/n_rover4k.mp4',24,1.4,3,ro,'NASA/JPL-Caltech','Round striped parachute canopy turning, seen from the descending craft','parachute circle spin mars descent',[0.5,0.5,0.25],False,'spin',5,2,'crop=1920:1080:1920:480')
+es=ESO('eso1502a')
+a('w53','star-transit-planet','raw/e_eso1502a.mp4',27,1.4,3,es,'ESO','Blazing star disc with a black planet crossing it (artist animation)','star sun planet transit circle',[0.5,0.5,0.35],True,'right',4)
+a('w54','star-trails-observatory','raw/e_eso1502a.mp4',84,1.4,3,es,'ESO','Star trails wheeling over a telescope array with coloured lights','star trails turn night telescope',None,True,'spin',4)
+pa=ESO('paotrailer-notext')
+a('w55','telescope-structure','raw/e_paotrailer-notext.mp4',60,1.4,3,pa,'ESO','Giant telescope mount swinging inside its dome','telescope machine rotate structure',None,False,'spin',3)
+json.dump(S,open('tools/b4.json','w'))

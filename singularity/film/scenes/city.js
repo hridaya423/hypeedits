@@ -1,0 +1,30 @@
+(() => { const { gl, compile, setU, blend, M } = G; let tex, N, S, wtex, WN;
+// A street scanned by a spinning 96-beam lidar from a car: real ring structure, cast against boxes, poles, trees and people.
+const cast = () => { const R = M.rng(42), B = [], add = (x, y, z, w, h, d, k) => B.push([x - w / 2, y, z - d / 2, x + w / 2, y + h, z + d / 2, k]);
+    for (const s of [-1, 1]) { let z = -20; while (z < 230) { const d = 9 + R() * 14, h = 9 + R() * R() * 46, set = 11.5 + R() * 1.6; add(s * (set + 9), 0, z + d / 2, 18, h, d - .5, 1); for (let y = 3.4; y < h - 1; y += 3.3) for (let q = z + 1.4; q < z + d - 1.8; q += 2.5) add(s * (set + .12), y, q + .6, .5, 1.75, 1.35, 2); add(s * (set - .5), 2.9, z + d / 2, 1.4, .25, d * .8, 2); z += d; }
+      for (let q = -8; q < 230; q += 15 + R() * 6) { add(s * 7.4, 0, q, .18, 7.2, .18, 3); add(s * 6.3, 7, q, 2.4, .14, .22, 3); }
+      for (let q = 3; q < 230; q += 6.2) if (R() < .78) { const x = s * 5.2; add(x, .28, q, 1.85, .72, 4.4, 4); add(x, 1.0, q - .2, 1.6, .58, 2.3, 4); } }
+    for (const [x, z] of [[-1.9, 31], [1.7, 52], [-1.8, 78], [1.9, 96], [1.6, 131], [-1.7, 150]]) { add(x, .28, z, 1.9, .75, 4.6, 4); add(x, 1.03, z - .2, 1.65, .6, 2.4, 4); }
+    const ppl = []; for (let i = 0; i < 64; i++) { const s = R() < .5 ? -1 : 1, cross = R() < .3; ppl.push([cross ? (R() - .5) * 9 : s * (8 + R() * 2.8), cross ? 22 + R() * 3 + (R() < .5 ? 42 : 0) : R() * 200, R()]); }
+    for (const [x, z] of ppl) { add(x - .1, 0, z - .12, .15, .85, .2, 5); add(x + .1, 0, z + .12, .15, .85, .2, 5); add(x, .82, z, .46, .68, .28, 5); add(x, 1.55, z, .21, .26, .22, 5); }
+    const trees = []; for (const s of [-1, 1]) for (let q = 10; q < 220; q += 13) if (R() < .8) trees.push([s * 8.6, 4.8 + R(), q + R() * 4, 1.7 + R() * 1.1]); for (const [x, y, z] of trees) add(x, 0, z, .28, y - 1, .28, 3);
+    const pts = []; const beams = 96, az = 1500;
+    for (let sc = 0; sc < 15; sc++) { const oz = sc * 14 - 6, ox = Math.sin(sc) * .3, oy = 1.9; const near = B.filter(b => b[5] > oz - 32 && b[2] < oz + 46), nt = trees.filter(q => Math.abs(q[2] - oz) < 40);
+      for (let b = 0; b < beams; b++) { const el = M.lerp(-25, 38, b / beams) * Math.PI / 180, ce = Math.cos(el), dy = Math.sin(el); for (let i = 0; i < az; i++) { if (R() < .32) continue; const a = i / az * 6.28318 + sc * .37 + b * .0011, dx = Math.sin(a) * ce, dz = Math.cos(a) * ce; let tm = dy < 0 ? -oy / dy : 1e9, k = 0; const ix = 1 / dx, iy = 1 / dy, iz = 1 / dz;
+          for (const q of near) { let t0 = (q[0] - ox) * ix, t1 = (q[3] - ox) * ix; if (t0 > t1) { const w = t0; t0 = t1; t1 = w; } let a0 = (q[1] - oy) * iy, a1 = (q[4] - oy) * iy; if (a0 > a1) { const w = a0; a0 = a1; a1 = w; } if (a0 > t0) t0 = a0; if (a1 < t1) t1 = a1; if (t0 > t1) continue; a0 = (q[2] - oz) * iz; a1 = (q[5] - oz) * iz; if (a0 > a1) { const w = a0; a0 = a1; a1 = w; } if (a0 > t0) t0 = a0; if (a1 < t1) t1 = a1; if (t0 <= t1 && t0 > .4 && t0 < tm) { tm = t0; k = q[6]; } }
+          for (const q of nt) { const lx = q[0] - ox, ly = q[1] - oy, lz = q[2] - oz, pr = lx * dx + ly * dy + lz * dz; if (pr < 0) continue; const d2 = lx * lx + ly * ly + lz * lz - pr * pr; if (d2 < q[3] * q[3] && R() < .5) { const t = pr - Math.sqrt(q[3] * q[3] - d2) * (1 - 1.7 * R()); if (t < tm) { tm = t; k = 6; } } }
+          if (tm > 60) continue; const n = (R() - .5) * .03; pts.push(ox + dx * (tm + n), oy + dy * (tm + n), oz + dz * (tm + n), k + Math.min(.95, b / beams)); } } }
+    return new Float32Array(pts); };
+G.scenes.city = { cast, async init() { const d = new Float32Array(await (await fetch('assets/bake/city.bin')).arrayBuffer()); N = d.length / 4; const h = Math.ceil(N / 1024), q = new Float32Array(1024 * h * 4); q.set(d); tex = G.floatTex(q, 1024, h);
+    const n = 90000, P2 = G.inkPoints("see", n, 19, 4, { weight: 800 }), w = new Float32Array(1024 * 88 * 4), R = M.rng(3); for (let i = 0; i < n; i++) { const side = R() < .3, y = Math.round((-P2[i * 2 + 1] + 5.0) / .11) * .11 + (R() - .5) * .025; w.set([-P2[i * 2], y, side ? 150 + R() * 2.2 : 150 + (R() - .5) * .04, 7.5], i * 4); } wtex = G.floatTex(w, 1024, 88); WN = n; },
+  draw(G, { t, p, a, T }) { const A = a.f(p, t), V = G.viewM(A.eye, A.at, A.roll || 0), vp = G.mul(G.persp(A.fov || 1.1, 16 / 9, .1, 400), V.m); blend("add"); gl.useProgram(PC.p); gl.bindVertexArray(G.vaoEmpty); setU(PC, { P: tex, vp, eye: A.eye, scan: A.scan ?? 1e3, time: T, gain: A.gain ?? 1, burst: A.burst || 0, focus: A.focus ?? 24, jit: G.jit }); gl.drawArrays(gl.POINTS, 0, N); if (A.word > 0) { setU(PC, { P: wtex, vp, eye: A.eye, scan: 1e3, time: T, gain: (A.gain ?? 1) * A.word, burst: A.wb || 0, focus: A.wf ?? A.focus ?? 24, jit: G.jit }); gl.drawArrays(gl.POINTS, 0, WN); } if (a.over) a.over(G, { t, p, T, vp, A }); } };
+const PC = compile(`#version 300 es
+precision highp float; precision highp sampler2D; uniform sampler2D P; uniform mat4 vp; uniform vec3 eye; uniform float scan,time,gain,burst,focus; uniform vec2 jit; out vec3 c;
+float h(float p){p=fract(p*.1031);p*=p+33.33;p*=p+p;return fract(p);}
+void main(){vec4 q=texelFetch(P,ivec2(gl_VertexID%1024,gl_VertexID/1024),0);vec3 x=q.xyz;float k=floor(q.w),r=h(float(gl_VertexID));vec3 e=x-eye;float z=length(e);x+=normalize(e+.001)*burst*(4.+30.*r);if(k>6.5){float ub=burst;x=q.xyz+vec3((r-.5)*26.,(h(r*91.)-.35)*22.,(h(r*37.)-.5)*70.)*ub;}vec4 v=vp*vec4(x,1);v.xy+=jit/vec2(960.,-540.)*v.w;gl_Position=v;
+ float coc=abs(z-focus)/z*2.2;float s=clamp(26./z,1.2,7.)+coc;gl_PointSize=s;float en=1./(1.+coc*coc*.55);
+ vec3 col=k<.5?vec3(.012,.16,.15):k<1.5?vec3(.02,.42,.36):k<2.5?vec3(.10,.95,.72):k<3.5?vec3(.35,1.,.80):k<4.5?vec3(.75,1.25,1.05):k<5.5?vec3(2.6,2.7,2.6):k<6.5?vec3(.05,.60,.30):vec3(1.5,2.5,2.1);
+ float front=exp(-abs(z-scan)*.35)*5.;float seen=smoothstep(scan+.5,scan-1.,z);col*=(.25+1.1*r*r+.0)*exp(-z*.016)*seen;col+=vec3(.6,1.,.9)*front*step(z,scan+1.)*.5;c=col*gain*en;}`,
+`#version 300 es
+precision highp float; in vec3 c; out vec4 o; void main(){vec2 q=gl_PointCoord*2.-1.;if(dot(q,q)>1.)discard;o=vec4(c,0);}`, "city");
+})();

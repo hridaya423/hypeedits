@@ -1,0 +1,4625 @@
+[
+ {
+  "file": "sfx/match-strike-a.wav",
+  "role": "match-strike",
+  "label": "match strike and flare, field recording",
+  "id": 462111,
+  "title": "Match Ignite.aif",
+  "author": "DiArchangeli",
+  "page": "https://freesound.org/people/DiArchangeli/sounds/462111/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 396,
+  "onset_ms": 214,
+  "peak_ms": 397,
+  "length": 6.1,
+  "z": 5.68,
+  "verdict": "strong",
+  "p_real": 0.988,
+  "real": "real or pro-produced",
+  "lufs": -20.5,
+  "rms": -29.3,
+  "heard": [
+   {
+    "term": "a match being struck",
+    "category": "everyday",
+    "z": 4.79,
+    "cosine": 0.422
+   },
+   {
+    "term": "a crackling fire",
+    "category": "ambience",
+    "z": 3.8,
+    "cosine": 0.39
+   },
+   {
+    "term": "a spray can hissing",
+    "category": "everyday",
+    "z": 3.67,
+    "cosine": 0.326
+   },
+   {
+    "term": "a can opening",
+    "category": "foley",
+    "z": 2.99,
+    "cosine": 0.337
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Crackle",
+    "p": 0.086
+   },
+   {
+    "label": "Scrape",
+    "p": 0.063
+   }
+  ]
+ },
+ {
+  "file": "sfx/match-strike-b.wav",
+  "role": "match-strike",
+  "label": "short match strike",
+  "id": 423811,
+  "title": "Match strike 03",
+  "author": "scalywhale",
+  "page": "https://freesound.org/people/scalywhale/sounds/423811/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 20,
+  "onset_ms": 18,
+  "peak_ms": 27,
+  "length": 1.01,
+  "z": 4.47,
+  "verdict": "strong",
+  "p_real": 0.994,
+  "real": "real or pro-produced",
+  "lufs": -27.1,
+  "rms": -29.4,
+  "heard": [
+   {
+    "term": "a match being struck",
+    "category": "everyday",
+    "z": 4.32,
+    "cosine": 0.389
+   },
+   {
+    "term": "a crackling fire",
+    "category": "ambience",
+    "z": 2.96,
+    "cosine": 0.309
+   },
+   {
+    "term": "an apple falling on grass",
+    "category": "nature",
+    "z": 2.78,
+    "cosine": 0.256
+   },
+   {
+    "term": "a spray can hissing",
+    "category": "everyday",
+    "z": 2.5,
+    "cosine": 0.21
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Speech",
+    "p": 0.07
+   },
+   {
+    "label": "Crack",
+    "p": 0.068
+   }
+  ]
+ },
+ {
+  "file": "sfx/match-strike-c.wav",
+  "role": "match-strike",
+  "label": "match strike with flare",
+  "id": 385173,
+  "title": "Match Striking and Extinguishing (2).wav",
+  "author": "juggle4ben",
+  "page": "https://freesound.org/people/juggle4ben/sounds/385173/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 50,
+  "onset_ms": 10,
+  "peak_ms": 104,
+  "length": 0.86,
+  "z": 4.11,
+  "verdict": "strong",
+  "p_real": 0.998,
+  "real": "real or pro-produced",
+  "lufs": -22.8,
+  "rms": -31.0,
+  "heard": [
+   {
+    "term": "a match being struck",
+    "category": "everyday",
+    "z": 4.03,
+    "cosine": 0.358
+   },
+   {
+    "term": "a spray can hissing",
+    "category": "everyday",
+    "z": 3.12,
+    "cosine": 0.27
+   },
+   {
+    "term": "a rubber stretch",
+    "category": "foley",
+    "z": 2.82,
+    "cosine": 0.256
+   },
+   {
+    "term": "a crackling fire",
+    "category": "ambience",
+    "z": 2.46,
+    "cosine": 0.25
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Zipper (clothing)",
+    "p": 0.233
+   },
+   {
+    "label": "Scrape",
+    "p": 0.132
+   },
+   {
+    "label": "Tearing",
+    "p": 0.089
+   }
+  ]
+ },
+ {
+  "file": "sfx/match-strike-d.wav",
+  "role": "match-strike",
+  "label": "matchbox strike and light",
+  "id": 248237,
+  "title": "Match - Strike and Light 01.wav",
+  "author": "JarredGibb",
+  "page": "https://freesound.org/people/JarredGibb/sounds/248237/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 39,
+  "onset_ms": 29,
+  "peak_ms": 2224,
+  "length": 5.0,
+  "z": 5.38,
+  "verdict": "strong",
+  "p_real": 0.996,
+  "real": "real or pro-produced",
+  "lufs": -27.7,
+  "rms": -36.8,
+  "heard": [
+   {
+    "term": "a match being struck",
+    "category": "everyday",
+    "z": 5.1,
+    "cosine": 0.432
+   },
+   {
+    "term": "a crackling fire",
+    "category": "ambience",
+    "z": 3.19,
+    "cosine": 0.317
+   },
+   {
+    "term": "digging in soil",
+    "category": "nature",
+    "z": 3.12,
+    "cosine": 0.222
+   },
+   {
+    "term": "a spray can hissing",
+    "category": "everyday",
+    "z": 3.06,
+    "cosine": 0.254
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Single-lens reflex camera",
+    "p": 0.049
+   }
+  ]
+ },
+ {
+  "file": "sfx/flame-flutter-a.wav",
+  "role": "flame-flutter",
+  "label": "close candle flicker",
+  "id": 204531,
+  "title": "Candle flicker/ blown out x4",
+  "author": "peridactyloptrix",
+  "page": "https://freesound.org/people/peridactyloptrix/sounds/204531/",
+  "licence": "CC0 1.0",
+  "mode": "cut",
+  "attack_ms": 189,
+  "onset_ms": 108,
+  "peak_ms": 393,
+  "length": 1.04,
+  "z": 2.95,
+  "verdict": "plausible",
+  "p_real": 0.799,
+  "real": "real or pro-produced",
+  "lufs": -19.1,
+  "rms": -21.8,
+  "heard": [
+   {
+    "term": "a record scratch",
+    "category": "transitions",
+    "z": 3.47,
+    "cosine": 0.437
+   },
+   {
+    "term": "a rubber stretch",
+    "category": "foley",
+    "z": 2.34,
+    "cosine": 0.271
+   },
+   {
+    "term": "a phone vibration buzz",
+    "category": "ui",
+    "z": 2.34,
+    "cosine": 0.255
+   },
+   {
+    "term": "a body falling on the ground",
+    "category": "impacts",
+    "z": 2.18,
+    "cosine": 0.224
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Sound effect",
+    "p": 0.052
+   }
+  ]
+ },
+ {
+  "file": "sfx/flame-flutter-b.wav",
+  "role": "flame-flutter",
+  "label": "close candle flicker, second take",
+  "id": 204531,
+  "title": "Candle flicker/ blown out x4",
+  "author": "peridactyloptrix",
+  "page": "https://freesound.org/people/peridactyloptrix/sounds/204531/",
+  "licence": "CC0 1.0",
+  "mode": "cut",
+  "attack_ms": 65,
+  "onset_ms": 62,
+  "peak_ms": 353,
+  "length": 1.29,
+  "z": 2.89,
+  "verdict": "plausible",
+  "p_real": 0.894,
+  "real": "real or pro-produced",
+  "lufs": -15.6,
+  "rms": -18.7,
+  "heard": [
+   {
+    "term": "a record scratch",
+    "category": "transitions",
+    "z": 2.97,
+    "cosine": 0.409
+   },
+   {
+    "term": "a phone vibration buzz",
+    "category": "ui",
+    "z": 2.78,
+    "cosine": 0.34
+   },
+   {
+    "term": "a match being struck",
+    "category": "everyday",
+    "z": 2.29,
+    "cosine": 0.268
+   },
+   {
+    "term": "a rubber stretch",
+    "category": "foley",
+    "z": 2.07,
+    "cosine": 0.268
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Wind noise (microphone)",
+    "p": 0.085
+   },
+   {
+    "label": "Wind",
+    "p": 0.051
+   }
+  ]
+ },
+ {
+  "file": "sfx/flame-flutter-c.wav",
+  "role": "flame-flutter",
+  "label": "double wood wick candle flame",
+  "id": 680475,
+  "title": "Candle double wood wick flame stereo 02.wav",
+  "author": "roisin.gleeson",
+  "page": "https://freesound.org/people/roisin.gleeson/sounds/680475/",
+  "licence": "CC0 1.0",
+  "mode": "cut",
+  "attack_ms": 380,
+  "onset_ms": 111,
+  "peak_ms": 2742,
+  "length": 3.56,
+  "z": 3.01,
+  "verdict": "strong",
+  "p_real": 0.947,
+  "real": "real or pro-produced",
+  "lufs": -35.8,
+  "rms": -39.7,
+  "heard": [
+   {
+    "term": "a crackling fire",
+    "category": "ambience",
+    "z": 3.98,
+    "cosine": 0.455
+   },
+   {
+    "term": "a match being struck",
+    "category": "everyday",
+    "z": 3.14,
+    "cosine": 0.314
+   },
+   {
+    "term": "a rubber stretch",
+    "category": "foley",
+    "z": 3.03,
+    "cosine": 0.332
+   },
+   {
+    "term": "a can opening",
+    "category": "foley",
+    "z": 2.75,
+    "cosine": 0.36
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Sound effect",
+    "p": 0.098
+   },
+   {
+    "label": "Crackle",
+    "p": 0.092
+   },
+   {
+    "label": "Rain on surface",
+    "p": 0.068
+   }
+  ]
+ },
+ {
+  "file": "sfx/flame-flutter-d.wav",
+  "role": "flame-flutter",
+  "label": "double wood wick candle flame, long bed",
+  "id": 680475,
+  "title": "Candle double wood wick flame stereo 02.wav",
+  "author": "roisin.gleeson",
+  "page": "https://freesound.org/people/roisin.gleeson/sounds/680475/",
+  "licence": "CC0 1.0",
+  "mode": "bed",
+  "attack_ms": 1189,
+  "onset_ms": 70,
+  "peak_ms": 1189,
+  "length": 10.0,
+  "z": 3.34,
+  "verdict": "strong",
+  "p_real": 0.932,
+  "real": "real or pro-produced",
+  "lufs": -36.7,
+  "rms": -40.3,
+  "heard": [
+   {
+    "term": "a crackling fire",
+    "category": "ambience",
+    "z": 4.52,
+    "cosine": 0.469
+   },
+   {
+    "term": "a match being struck",
+    "category": "everyday",
+    "z": 2.98,
+    "cosine": 0.272
+   },
+   {
+    "term": "ice cubes in a glass",
+    "category": "water",
+    "z": 2.84,
+    "cosine": 0.293
+   },
+   {
+    "term": "a rubber stretch",
+    "category": "foley",
+    "z": 2.79,
+    "cosine": 0.284
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Rain on surface",
+    "p": 0.133
+   },
+   {
+    "label": "Rain",
+    "p": 0.088
+   },
+   {
+    "label": "Noise",
+    "p": 0.088
+   },
+   {
+    "label": "Raindrop",
+    "p": 0.07
+   },
+   {
+    "label": "Crackle",
+    "p": 0.063
+   }
+  ]
+ },
+ {
+  "file": "sfx/flame-buffet-a.wav",
+  "role": "flame-buffet",
+  "label": "flame in heavy wind",
+  "id": 33943,
+  "title": "flamewind.wav",
+  "author": "scarbelly25",
+  "page": "https://freesound.org/people/scarbelly25/sounds/33943/",
+  "licence": "CC0 1.0",
+  "mode": "bed",
+  "attack_ms": 407,
+  "onset_ms": 161,
+  "peak_ms": 904,
+  "length": 8.0,
+  "z": 3.5,
+  "verdict": "strong",
+  "p_real": 0.726,
+  "real": "uncertain",
+  "lufs": -15.6,
+  "rms": -17.9,
+  "heard": [
+   {
+    "term": "a crackling fire",
+    "category": "ambience",
+    "z": 3.09,
+    "cosine": 0.339
+   },
+   {
+    "term": "a gust of wind rushing past",
+    "category": "transitions",
+    "z": 2.77,
+    "cosine": 0.268
+   },
+   {
+    "term": "bubbles underwater",
+    "category": "water",
+    "z": 2.73,
+    "cosine": 0.262
+   },
+   {
+    "term": "an explosion",
+    "category": "impacts",
+    "z": 2.59,
+    "cosine": 0.207
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Explosion",
+    "p": 0.259
+   },
+   {
+    "label": "Eruption",
+    "p": 0.141
+   },
+   {
+    "label": "Burst, pop",
+    "p": 0.085
+   }
+  ]
+ },
+ {
+  "file": "sfx/flame-buffet-b.wav",
+  "role": "flame-buffet",
+  "label": "candle flickers in breath, goes out",
+  "id": 826338,
+  "title": "Candle flame flickers, blown out",
+  "author": "DeqstersLab",
+  "page": "https://freesound.org/people/DeqstersLab/sounds/826338/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 497,
+  "onset_ms": 397,
+  "peak_ms": 1338,
+  "length": 2.25,
+  "z": 3.34,
+  "verdict": "strong",
+  "p_real": 0.984,
+  "real": "real or pro-produced",
+  "lufs": -19.3,
+  "rms": -17.7,
+  "heard": [
+   {
+    "term": "a fast whoosh",
+    "category": "transitions",
+    "z": 3.23,
+    "cosine": 0.4
+   },
+   {
+    "term": "a stick swung fast through the air",
+    "category": "transitions",
+    "z": 2.9,
+    "cosine": 0.359
+   },
+   {
+    "term": "a swoosh passing by",
+    "category": "transitions",
+    "z": 2.61,
+    "cosine": 0.321
+   },
+   {
+    "term": "a soft air whoosh",
+    "category": "transitions",
+    "z": 2.41,
+    "cosine": 0.288
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Sound effect",
+    "p": 0.147
+   },
+   {
+    "label": "Scratch",
+    "p": 0.052
+   }
+  ]
+ },
+ {
+  "file": "sfx/flame-buffet-c.wav",
+  "role": "flame-buffet",
+  "label": "breath on mic that sounds like a flamethrower",
+  "id": 440694,
+  "title": "wind.mp3",
+  "author": "Topschool",
+  "page": "https://freesound.org/people/Topschool/sounds/440694/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 568,
+  "onset_ms": 18,
+  "peak_ms": 1704,
+  "length": 2.89,
+  "z": 3.62,
+  "verdict": "strong",
+  "p_real": 0.913,
+  "real": "real or pro-produced",
+  "lufs": -15.0,
+  "rms": -16.3,
+  "heard": [
+   {
+    "term": "a gust of wind rushing past",
+    "category": "transitions",
+    "z": 3.78,
+    "cosine": 0.333
+   },
+   {
+    "term": "a fast whoosh",
+    "category": "transitions",
+    "z": 3.14,
+    "cosine": 0.27
+   },
+   {
+    "term": "a spray can hissing",
+    "category": "everyday",
+    "z": 3.02,
+    "cosine": 0.237
+   },
+   {
+    "term": "a soft air whoosh",
+    "category": "transitions",
+    "z": 2.75,
+    "cosine": 0.219
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Waves, surf",
+    "p": 0.383
+   },
+   {
+    "label": "Ocean",
+    "p": 0.273
+   },
+   {
+    "label": "Wind",
+    "p": 0.077
+   },
+   {
+    "label": "Wind noise (microphone)",
+    "p": 0.069
+   }
+  ]
+ },
+ {
+  "file": "sfx/flame-buffet-d.wav",
+  "role": "flame-buffet",
+  "label": "aerosol flame jets",
+  "id": 739475,
+  "title": "WD-40 quarter Full - Flame thrower jets",
+  "author": "Sadiquecat",
+  "page": "https://freesound.org/people/Sadiquecat/sounds/739475/",
+  "licence": "CC0 1.0",
+  "mode": "bed",
+  "attack_ms": 734,
+  "onset_ms": 157,
+  "peak_ms": 4040,
+  "length": 6.0,
+  "z": 3.4,
+  "verdict": "strong",
+  "p_real": 0.936,
+  "real": "real or pro-produced",
+  "lufs": -18.3,
+  "rms": -20.7,
+  "heard": [
+   {
+    "term": "a spray can hissing",
+    "category": "everyday",
+    "z": 4.41,
+    "cosine": 0.315
+   },
+   {
+    "term": "a gust of wind rushing past",
+    "category": "transitions",
+    "z": 2.89,
+    "cosine": 0.189
+   },
+   {
+    "term": "a match being struck",
+    "category": "everyday",
+    "z": 2.83,
+    "cosine": 0.16
+   },
+   {
+    "term": "a crackling fire",
+    "category": "ambience",
+    "z": 2.66,
+    "cosine": 0.204
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Spray",
+    "p": 0.144
+   },
+   {
+    "label": "Explosion",
+    "p": 0.134
+   },
+   {
+    "label": "Static",
+    "p": 0.108
+   },
+   {
+    "label": "Outside, rural or natural",
+    "p": 0.054
+   },
+   {
+    "label": "Burst, pop",
+    "p": 0.05
+   }
+  ]
+ },
+ {
+  "file": "sfx/blow-1-soft-a.wav",
+  "role": "blow-1-soft",
+  "label": "blowing out candle, softer",
+  "id": 406646,
+  "title": "Blowing Out Candle_softer.wav",
+  "author": "tlcolbe",
+  "page": "https://freesound.org/people/tlcolbe/sounds/406646/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 588,
+  "onset_ms": 511,
+  "peak_ms": 599,
+  "length": 1.27,
+  "z": 3.79,
+  "verdict": "strong",
+  "p_real": 0.982,
+  "real": "real or pro-produced",
+  "lufs": -16.4,
+  "rms": -24.2,
+  "heard": [
+   {
+    "term": "a person breathing",
+    "category": "voice",
+    "z": 3.67,
+    "cosine": 0.232
+   },
+   {
+    "term": "a fast whoosh",
+    "category": "transitions",
+    "z": 3.2,
+    "cosine": 0.217
+   },
+   {
+    "term": "a spray can hissing",
+    "category": "everyday",
+    "z": 3.17,
+    "cosine": 0.194
+   },
+   {
+    "term": "a soft air whoosh",
+    "category": "transitions",
+    "z": 3.15,
+    "cosine": 0.203
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Snort",
+    "p": 0.161
+   },
+   {
+    "label": "Gasp",
+    "p": 0.093
+   },
+   {
+    "label": "Sneeze",
+    "p": 0.079
+   }
+  ]
+ },
+ {
+  "file": "sfx/blow-1-soft-b.wav",
+  "role": "blow-1-soft",
+  "label": "blowing out candle, shorter",
+  "id": 406647,
+  "title": "Blowing Out Candle_shorter.wav",
+  "author": "tlcolbe",
+  "page": "https://freesound.org/people/tlcolbe/sounds/406647/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 514,
+  "onset_ms": 481,
+  "peak_ms": 598,
+  "length": 1.07,
+  "z": 3.37,
+  "verdict": "strong",
+  "p_real": 0.992,
+  "real": "real or pro-produced",
+  "lufs": -19.3,
+  "rms": -25.4,
+  "heard": [
+   {
+    "term": "a soft air whoosh",
+    "category": "transitions",
+    "z": 3.5,
+    "cosine": 0.226
+   },
+   {
+    "term": "a fast whoosh",
+    "category": "transitions",
+    "z": 3.36,
+    "cosine": 0.223
+   },
+   {
+    "term": "a person breathing",
+    "category": "voice",
+    "z": 3.19,
+    "cosine": 0.178
+   },
+   {
+    "term": "a swoosh passing by",
+    "category": "transitions",
+    "z": 2.8,
+    "cosine": 0.168
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Gasp",
+    "p": 0.59
+   },
+   {
+    "label": "Snort",
+    "p": 0.121
+   },
+   {
+    "label": "Breathing",
+    "p": 0.082
+   },
+   {
+    "label": "Sneeze",
+    "p": 0.055
+   }
+  ]
+ },
+ {
+  "file": "sfx/blow-2-medium-a.wav",
+  "role": "blow-2-medium",
+  "label": "blowing out candle, medium",
+  "id": 406642,
+  "title": "Blowing Out Candle_medium.wav",
+  "author": "tlcolbe",
+  "page": "https://freesound.org/people/tlcolbe/sounds/406642/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 83,
+  "onset_ms": 44,
+  "peak_ms": 123,
+  "length": 0.8,
+  "z": 3.23,
+  "verdict": "strong",
+  "p_real": 0.994,
+  "real": "real or pro-produced",
+  "lufs": -16.8,
+  "rms": -21.1,
+  "heard": [
+   {
+    "term": "a person breathing",
+    "category": "voice",
+    "z": 3.67,
+    "cosine": 0.225
+   },
+   {
+    "term": "a soft air whoosh",
+    "category": "transitions",
+    "z": 3.42,
+    "cosine": 0.221
+   },
+   {
+    "term": "a fast whoosh",
+    "category": "transitions",
+    "z": 3.16,
+    "cosine": 0.207
+   },
+   {
+    "term": "a swoosh passing by",
+    "category": "transitions",
+    "z": 2.95,
+    "cosine": 0.185
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Gasp",
+    "p": 0.652
+   },
+   {
+    "label": "Snort",
+    "p": 0.108
+   }
+  ]
+ },
+ {
+  "file": "sfx/blow-2-medium-b.wav",
+  "role": "blow-2-medium",
+  "label": "blowing out candle, airy",
+  "id": 406648,
+  "title": "Blowing Out Candle_more airy.wav",
+  "author": "tlcolbe",
+  "page": "https://freesound.org/people/tlcolbe/sounds/406648/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 79,
+  "onset_ms": 36,
+  "peak_ms": 111,
+  "length": 0.66,
+  "z": 2.99,
+  "verdict": "plausible",
+  "p_real": 0.987,
+  "real": "real or pro-produced",
+  "lufs": -16.0,
+  "rms": -21.5,
+  "heard": [
+   {
+    "term": "a fast whoosh",
+    "category": "transitions",
+    "z": 3.48,
+    "cosine": 0.282
+   },
+   {
+    "term": "a soft air whoosh",
+    "category": "transitions",
+    "z": 3.21,
+    "cosine": 0.245
+   },
+   {
+    "term": "a swoosh passing by",
+    "category": "transitions",
+    "z": 3.11,
+    "cosine": 0.243
+   },
+   {
+    "term": "a spray can hissing",
+    "category": "everyday",
+    "z": 3.07,
+    "cosine": 0.221
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Gasp",
+    "p": 0.304
+   },
+   {
+    "label": "Snort",
+    "p": 0.08
+   }
+  ]
+ },
+ {
+  "file": "sfx/blow-3-hard-a.wav",
+  "role": "blow-3-hard",
+  "label": "blowing out candle, bigger breath",
+  "id": 406645,
+  "title": "Blowing Out Candle_bigger breath.wav",
+  "author": "tlcolbe",
+  "page": "https://freesound.org/people/tlcolbe/sounds/406645/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 77,
+  "onset_ms": 29,
+  "peak_ms": 111,
+  "length": 0.56,
+  "z": 3.83,
+  "verdict": "strong",
+  "p_real": 0.995,
+  "real": "real or pro-produced",
+  "lufs": -17.9,
+  "rms": -21.8,
+  "heard": [
+   {
+    "term": "a fast whoosh",
+    "category": "transitions",
+    "z": 3.14,
+    "cosine": 0.224
+   },
+   {
+    "term": "a soft air whoosh",
+    "category": "transitions",
+    "z": 2.76,
+    "cosine": 0.176
+   },
+   {
+    "term": "a swoosh passing by",
+    "category": "transitions",
+    "z": 2.49,
+    "cosine": 0.157
+   },
+   {
+    "term": "a spray can hissing",
+    "category": "everyday",
+    "z": 2.42,
+    "cosine": 0.132
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Gasp",
+    "p": 0.235
+   },
+   {
+    "label": "Snort",
+    "p": 0.121
+   }
+  ]
+ },
+ {
+  "file": "sfx/blow-3-hard-b.wav",
+  "role": "blow-3-hard",
+  "label": "blowing out candle, harsh",
+  "id": 406643,
+  "title": "Blowing Out Candle_harsh.wav",
+  "author": "tlcolbe",
+  "page": "https://freesound.org/people/tlcolbe/sounds/406643/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 82,
+  "onset_ms": 32,
+  "peak_ms": 121,
+  "length": 1.48,
+  "z": 4.09,
+  "verdict": "strong",
+  "p_real": 0.996,
+  "real": "real or pro-produced",
+  "lufs": -18.6,
+  "rms": -26.3,
+  "heard": [
+   {
+    "term": "a person breathing",
+    "category": "voice",
+    "z": 3.35,
+    "cosine": 0.189
+   },
+   {
+    "term": "a soft air whoosh",
+    "category": "transitions",
+    "z": 2.89,
+    "cosine": 0.165
+   },
+   {
+    "term": "a spray can hissing",
+    "category": "everyday",
+    "z": 2.82,
+    "cosine": 0.149
+   },
+   {
+    "term": "a fast whoosh",
+    "category": "transitions",
+    "z": 2.42,
+    "cosine": 0.13
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Gasp",
+    "p": 0.513
+   },
+   {
+    "label": "Sneeze",
+    "p": 0.059
+   }
+  ]
+ },
+ {
+  "file": "sfx/blow-4-long-a.wav",
+  "role": "blow-4-long",
+  "label": "person blowing out long",
+  "id": 720067,
+  "title": "Blowing air long",
+  "author": "yehdawgo",
+  "page": "https://freesound.org/people/yehdawgo/sounds/720067/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 2333,
+  "onset_ms": 9,
+  "peak_ms": 2333,
+  "length": 4.64,
+  "z": 5.27,
+  "verdict": "strong",
+  "p_real": 0.949,
+  "real": "real or pro-produced",
+  "lufs": -15.0,
+  "rms": -21.4,
+  "heard": [
+   {
+    "term": "a spray can hissing",
+    "category": "everyday",
+    "z": 3.75,
+    "cosine": 0.278
+   },
+   {
+    "term": "a gust of wind rushing past",
+    "category": "transitions",
+    "z": 3.3,
+    "cosine": 0.253
+   },
+   {
+    "term": "a person breathing",
+    "category": "voice",
+    "z": 3.11,
+    "cosine": 0.211
+   },
+   {
+    "term": "a toilet flushing",
+    "category": "everyday",
+    "z": 2.72,
+    "cosine": 0.18
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Snort",
+    "p": 0.628
+   },
+   {
+    "label": "Breathing",
+    "p": 0.44
+   },
+   {
+    "label": "Gasp",
+    "p": 0.194
+   },
+   {
+    "label": "Speech",
+    "p": 0.053
+   }
+  ]
+ },
+ {
+  "file": "sfx/blow-4-long-b.wav",
+  "role": "blow-4-long",
+  "label": "mouth blow, wind-like",
+  "id": 689632,
+  "title": "Blow2.wav",
+  "author": "4Cairnz",
+  "page": "https://freesound.org/people/4Cairnz/sounds/689632/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 271,
+  "onset_ms": 65,
+  "peak_ms": 423,
+  "length": 1.72,
+  "z": 5.83,
+  "verdict": "strong",
+  "p_real": 0.974,
+  "real": "real or pro-produced",
+  "lufs": -15.7,
+  "rms": -22.2,
+  "heard": [
+   {
+    "term": "a spray can hissing",
+    "category": "everyday",
+    "z": 4.2,
+    "cosine": 0.289
+   },
+   {
+    "term": "a balloon squeak",
+    "category": "foley",
+    "z": 3.24,
+    "cosine": 0.196
+   },
+   {
+    "term": "a gust of wind rushing past",
+    "category": "transitions",
+    "z": 3.17,
+    "cosine": 0.209
+   },
+   {
+    "term": "a person breathing",
+    "category": "voice",
+    "z": 3.06,
+    "cosine": 0.174
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Sound effect",
+    "p": 0.115
+   }
+  ]
+ },
+ {
+  "file": "sfx/blow-4-long-c.wav",
+  "role": "blow-4-long",
+  "label": "blowing out candle, bigger breath",
+  "id": 406645,
+  "title": "Blowing Out Candle_bigger breath.wav",
+  "author": "tlcolbe",
+  "page": "https://freesound.org/people/tlcolbe/sounds/406645/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 77,
+  "onset_ms": 29,
+  "peak_ms": 111,
+  "length": 0.56,
+  "z": 4.53,
+  "verdict": "strong",
+  "p_real": 0.995,
+  "real": "real or pro-produced",
+  "lufs": -17.9,
+  "rms": -21.8,
+  "heard": [
+   {
+    "term": "a fast whoosh",
+    "category": "transitions",
+    "z": 3.14,
+    "cosine": 0.224
+   },
+   {
+    "term": "a soft air whoosh",
+    "category": "transitions",
+    "z": 2.76,
+    "cosine": 0.176
+   },
+   {
+    "term": "a swoosh passing by",
+    "category": "transitions",
+    "z": 2.49,
+    "cosine": 0.157
+   },
+   {
+    "term": "a spray can hissing",
+    "category": "everyday",
+    "z": 2.42,
+    "cosine": 0.132
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Gasp",
+    "p": 0.235
+   },
+   {
+    "label": "Snort",
+    "p": 0.121
+   }
+  ]
+ },
+ {
+  "file": "sfx/extinguish-hiss-a.wav",
+  "role": "extinguish-hiss",
+  "label": "candle extinguished by hand",
+  "id": 499020,
+  "title": "04_Extinguishing of candle.wav",
+  "author": "16FThumaF",
+  "page": "https://freesound.org/people/16FThumaF/sounds/499020/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 45,
+  "onset_ms": 17,
+  "peak_ms": 256,
+  "length": 3.84,
+  "z": 3.18,
+  "verdict": "strong",
+  "p_real": 0.98,
+  "real": "real or pro-produced",
+  "lufs": -28.6,
+  "rms": -37.1,
+  "heard": [
+   {
+    "term": "a match being struck",
+    "category": "everyday",
+    "z": 3.51,
+    "cosine": 0.332
+   },
+   {
+    "term": "a phone vibration buzz",
+    "category": "ui",
+    "z": 2.81,
+    "cosine": 0.275
+   },
+   {
+    "term": "a rubber stretch",
+    "category": "foley",
+    "z": 2.64,
+    "cosine": 0.275
+   },
+   {
+    "term": "a spray can hissing",
+    "category": "everyday",
+    "z": 2.64,
+    "cosine": 0.255
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Fart",
+    "p": 0.024
+   }
+  ]
+ },
+ {
+  "file": "sfx/extinguish-hiss-b.wav",
+  "role": "extinguish-hiss",
+  "label": "fire doused with water, hiss",
+  "id": 461080,
+  "title": "1.15_extinguish-fire.wav",
+  "author": "15GKovacovaJulie",
+  "page": "https://freesound.org/people/15GKovacovaJulie/sounds/461080/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 179,
+  "onset_ms": 177,
+  "peak_ms": 377,
+  "length": 4.88,
+  "z": 3.97,
+  "verdict": "strong",
+  "p_real": 0.978,
+  "real": "real or pro-produced",
+  "lufs": -34.9,
+  "rms": -41.3,
+  "heard": [
+   {
+    "term": "a crackling fire",
+    "category": "ambience",
+    "z": 5.2,
+    "cosine": 0.506
+   },
+   {
+    "term": "a match being struck",
+    "category": "everyday",
+    "z": 3.35,
+    "cosine": 0.282
+   },
+   {
+    "term": "a rubber stretch",
+    "category": "foley",
+    "z": 2.93,
+    "cosine": 0.273
+   },
+   {
+    "term": "a record scratch",
+    "category": "transitions",
+    "z": 2.72,
+    "cosine": 0.284
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Tearing",
+    "p": 0.098
+   },
+   {
+    "label": "Crackle",
+    "p": 0.072
+   }
+  ]
+ },
+ {
+  "file": "sfx/extinguish-hiss-c.wav",
+  "role": "extinguish-hiss",
+  "label": "ember put out in water",
+  "id": 155660,
+  "title": "cig_extinguish.wav",
+  "author": "the_semen_incident",
+  "page": "https://freesound.org/people/the_semen_incident/sounds/155660/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 51,
+  "onset_ms": 12,
+  "peak_ms": 60,
+  "length": 0.94,
+  "z": 3.81,
+  "verdict": "strong",
+  "p_real": 0.966,
+  "real": "real or pro-produced",
+  "lufs": -22.5,
+  "rms": -27.5,
+  "heard": [
+   {
+    "term": "a crackling fire",
+    "category": "ambience",
+    "z": 3.86,
+    "cosine": 0.306
+   },
+   {
+    "term": "a match being struck",
+    "category": "everyday",
+    "z": 3.68,
+    "cosine": 0.228
+   },
+   {
+    "term": "a spray can hissing",
+    "category": "everyday",
+    "z": 3.67,
+    "cosine": 0.236
+   },
+   {
+    "term": "an apple falling on grass",
+    "category": "nature",
+    "z": 2.97,
+    "cosine": 0.187
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Crackle",
+    "p": 0.127
+   },
+   {
+    "label": "Burst, pop",
+    "p": 0.052
+   }
+  ]
+ },
+ {
+  "file": "sfx/embers-a.wav",
+  "role": "embers",
+  "label": "bonfire close-up with hiss",
+  "id": 86342,
+  "title": "Bonfire CU with hiss.aif",
+  "author": "surrey_film",
+  "page": "https://freesound.org/people/surrey_film/sounds/86342/",
+  "licence": "CC0 1.0",
+  "mode": "bed",
+  "attack_ms": 531,
+  "onset_ms": 202,
+  "peak_ms": 3012,
+  "length": 10.0,
+  "z": 3.85,
+  "verdict": "strong",
+  "p_real": 0.97,
+  "real": "real or pro-produced",
+  "lufs": -35.7,
+  "rms": -38.9,
+  "heard": [
+   {
+    "term": "a crackling fire",
+    "category": "ambience",
+    "z": 5.44,
+    "cosine": 0.485
+   },
+   {
+    "term": "a match being struck",
+    "category": "everyday",
+    "z": 3.27,
+    "cosine": 0.252
+   },
+   {
+    "term": "an apple falling on grass",
+    "category": "nature",
+    "z": 2.75,
+    "cosine": 0.236
+   },
+   {
+    "term": "rain on a window",
+    "category": "ambience",
+    "z": 2.09,
+    "cosine": 0.219
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Rain on surface",
+    "p": 0.463
+   },
+   {
+    "label": "Rain",
+    "p": 0.441
+   },
+   {
+    "label": "Fire",
+    "p": 0.276
+   },
+   {
+    "label": "Raindrop",
+    "p": 0.227
+   }
+  ]
+ },
+ {
+  "file": "sfx/embers-b.wav",
+  "role": "embers",
+  "label": "fireplace embers",
+  "id": 459391,
+  "title": "FIRE - 1",
+  "author": "SamuelGremaud",
+  "page": "https://freesound.org/people/SamuelGremaud/sounds/459391/",
+  "licence": "CC0 1.0",
+  "mode": "bed",
+  "attack_ms": 539,
+  "onset_ms": 69,
+  "peak_ms": 2527,
+  "length": 10.0,
+  "z": 3.8,
+  "verdict": "strong",
+  "p_real": 0.985,
+  "real": "real or pro-produced",
+  "lufs": -29.2,
+  "rms": -21.9,
+  "heard": [
+   {
+    "term": "a crackling fire",
+    "category": "ambience",
+    "z": 4.8,
+    "cosine": 0.472
+   },
+   {
+    "term": "a match being struck",
+    "category": "everyday",
+    "z": 2.46,
+    "cosine": 0.2
+   },
+   {
+    "term": "a small object dropping on a table",
+    "category": "foley",
+    "z": 1.94,
+    "cosine": 0.179
+   },
+   {
+    "term": "a heavy thud",
+    "category": "impacts",
+    "z": 1.83,
+    "cosine": 0.139
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Fire",
+    "p": 0.126
+   },
+   {
+    "label": "Boiling",
+    "p": 0.097
+   }
+  ]
+ },
+ {
+  "file": "sfx/embers-c.wav",
+  "role": "embers",
+  "label": "candle and lamp, quiet crackle",
+  "id": 734665,
+  "title": "Candle & oil lamps - Lighting",
+  "author": "Vrymaa",
+  "page": "https://freesound.org/people/Vrymaa/sounds/734665/",
+  "licence": "CC0 1.0",
+  "mode": "bed",
+  "attack_ms": 7089,
+  "onset_ms": 3285,
+  "peak_ms": 7089,
+  "length": 8.0,
+  "z": 1.6,
+  "verdict": "no match",
+  "p_real": 0.95,
+  "real": "real or pro-produced",
+  "lufs": -32.2,
+  "rms": -36.9,
+  "heard": [
+   {
+    "term": "a spray can hissing",
+    "category": "everyday",
+    "z": 4.37,
+    "cosine": 0.434
+   },
+   {
+    "term": "a kettle whistling",
+    "category": "everyday",
+    "z": 3.34,
+    "cosine": 0.288
+   },
+   {
+    "term": "a can opening",
+    "category": "foley",
+    "z": 3.31,
+    "cosine": 0.405
+   },
+   {
+    "term": "a balloon squeak",
+    "category": "foley",
+    "z": 3.11,
+    "cosine": 0.307
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Crackle",
+    "p": 0.109
+   },
+   {
+    "label": "Scrape",
+    "p": 0.088
+   }
+  ]
+ },
+ {
+  "file": "sfx/heartbeat-a.wav",
+  "role": "heartbeat",
+  "label": "resting heartbeat",
+  "id": 550860,
+  "title": "Resting heartbeat",
+  "author": "under_the_hood",
+  "page": "https://freesound.org/people/under_the_hood/sounds/550860/",
+  "licence": "CC0 1.0",
+  "mode": "bed",
+  "attack_ms": 805,
+  "onset_ms": 217,
+  "peak_ms": 4230,
+  "length": 10.0,
+  "z": 4.4,
+  "verdict": "strong",
+  "p_real": 0.873,
+  "real": "real or pro-produced",
+  "lufs": -26.3,
+  "rms": -20.8,
+  "heard": [
+   {
+    "term": "a heartbeat",
+    "category": "everyday",
+    "z": 4.4,
+    "cosine": 0.424
+   },
+   {
+    "term": "a deep cinematic boom",
+    "category": "impacts",
+    "z": 2.74,
+    "cosine": 0.25
+   },
+   {
+    "term": "a deep sub bass",
+    "category": "instruments",
+    "z": 2.7,
+    "cosine": 0.284
+   },
+   {
+    "term": "a sub bass drop",
+    "category": "impacts",
+    "z": 2.6,
+    "cosine": 0.264
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Heart sounds, heartbeat",
+    "p": 0.949
+   },
+   {
+    "label": "Throbbing",
+    "p": 0.635
+   },
+   {
+    "label": "Hum",
+    "p": 0.321
+   },
+   {
+    "label": "Heart murmur",
+    "p": 0.163
+   }
+  ]
+ },
+ {
+  "file": "sfx/heartbeat-b.wav",
+  "role": "heartbeat",
+  "label": "heartbeat through stethoscope mic",
+  "id": 582200,
+  "title": "Heartbeat 48000 1.wav",
+  "author": "brynisagoof",
+  "page": "https://freesound.org/people/brynisagoof/sounds/582200/",
+  "licence": "CC0 1.0",
+  "mode": "bed",
+  "attack_ms": 126,
+  "onset_ms": 75,
+  "peak_ms": 8017,
+  "length": 10.0,
+  "z": 3.39,
+  "verdict": "strong",
+  "p_real": 0.41,
+  "real": "uncertain",
+  "lufs": -26.0,
+  "rms": -12.2,
+  "heard": [
+   {
+    "term": "a deep sub bass",
+    "category": "instruments",
+    "z": 3.59,
+    "cosine": 0.383
+   },
+   {
+    "term": "a sub bass drop",
+    "category": "impacts",
+    "z": 3.43,
+    "cosine": 0.357
+   },
+   {
+    "term": "a heartbeat",
+    "category": "everyday",
+    "z": 3.39,
+    "cosine": 0.357
+   },
+   {
+    "term": "a kick drum",
+    "category": "impacts",
+    "z": 2.49,
+    "cosine": 0.249
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Heart sounds, heartbeat",
+    "p": 0.938
+   },
+   {
+    "label": "Throbbing",
+    "p": 0.604
+   },
+   {
+    "label": "Hum",
+    "p": 0.367
+   },
+   {
+    "label": "Heart murmur",
+    "p": 0.111
+   }
+  ]
+ },
+ {
+  "file": "sfx/heartbeat-c.wav",
+  "role": "heartbeat",
+  "label": "low-passed real heartbeat",
+  "id": 570983,
+  "title": "180514 Heartbeat real TRP low freq loop.flac",
+  "author": "TRP",
+  "page": "https://freesound.org/people/TRP/sounds/570983/",
+  "licence": "CC0 1.0",
+  "mode": "bed",
+  "attack_ms": 794,
+  "onset_ms": 218,
+  "peak_ms": 8023,
+  "length": 10.0,
+  "z": 4.48,
+  "verdict": "strong",
+  "p_real": 0.934,
+  "real": "real or pro-produced",
+  "lufs": -23.6,
+  "rms": -23.0,
+  "heard": [
+   {
+    "term": "a heartbeat",
+    "category": "everyday",
+    "z": 4.48,
+    "cosine": 0.432
+   },
+   {
+    "term": "a punchy kick drum pattern",
+    "category": "instruments",
+    "z": 2.83,
+    "cosine": 0.234
+   },
+   {
+    "term": "a kick drum",
+    "category": "impacts",
+    "z": 2.75,
+    "cosine": 0.253
+   },
+   {
+    "term": "a deep cinematic boom",
+    "category": "impacts",
+    "z": 2.67,
+    "cosine": 0.243
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Heart sounds, heartbeat",
+    "p": 0.879
+   },
+   {
+    "label": "Throbbing",
+    "p": 0.188
+   },
+   {
+    "label": "Heart murmur",
+    "p": 0.171
+   },
+   {
+    "label": "Hum",
+    "p": 0.054
+   }
+  ]
+ },
+ {
+  "file": "sfx/suck-reverse-a.wav",
+  "role": "suck-reverse",
+  "label": "backwards whoosh",
+  "id": 446010,
+  "title": "Backwards Whoosh",
+  "author": "SlavicMagic",
+  "page": "https://freesound.org/people/SlavicMagic/sounds/446010/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 430,
+  "onset_ms": 161,
+  "peak_ms": 434,
+  "length": 0.57,
+  "z": 4.44,
+  "verdict": "strong",
+  "p_real": 0.937,
+  "real": "real or pro-produced",
+  "lufs": -20.6,
+  "rms": -19.2,
+  "heard": [
+   {
+    "term": "a fast whoosh",
+    "category": "transitions",
+    "z": 4.0,
+    "cosine": 0.397
+   },
+   {
+    "term": "a deep cinematic whoosh",
+    "category": "transitions",
+    "z": 3.7,
+    "cosine": 0.357
+   },
+   {
+    "term": "a swoosh passing by",
+    "category": "transitions",
+    "z": 3.45,
+    "cosine": 0.334
+   },
+   {
+    "term": "a soft air whoosh",
+    "category": "transitions",
+    "z": 3.43,
+    "cosine": 0.324
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Whoosh, swoosh, swish",
+    "p": 0.135
+   },
+   {
+    "label": "Explosion",
+    "p": 0.092
+   },
+   {
+    "label": "Sound effect",
+    "p": 0.051
+   }
+  ]
+ },
+ {
+  "file": "sfx/suck-reverse-b.wav",
+  "role": "suck-reverse",
+  "label": "reversed stick whooshes",
+  "id": 802450,
+  "title": "Stick - Reverse Whooshes",
+  "author": "Sadiquecat",
+  "page": "https://freesound.org/people/Sadiquecat/sounds/802450/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 99,
+  "onset_ms": 56,
+  "peak_ms": 121,
+  "length": 0.34,
+  "z": 3.58,
+  "verdict": "strong",
+  "p_real": 0.901,
+  "real": "real or pro-produced",
+  "lufs": -25.8,
+  "rms": -17.4,
+  "heard": [
+   {
+    "term": "a fast whoosh",
+    "category": "transitions",
+    "z": 4.45,
+    "cosine": 0.379
+   },
+   {
+    "term": "a stick swung fast through the air",
+    "category": "transitions",
+    "z": 3.91,
+    "cosine": 0.323
+   },
+   {
+    "term": "cloth whipping through the air",
+    "category": "transitions",
+    "z": 3.47,
+    "cosine": 0.267
+   },
+   {
+    "term": "a swoosh passing by",
+    "category": "transitions",
+    "z": 3.39,
+    "cosine": 0.268
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Heart sounds, heartbeat",
+    "p": 0.183
+   },
+   {
+    "label": "Heart murmur",
+    "p": 0.06
+   }
+  ]
+ },
+ {
+  "file": "sfx/suck-reverse-c.wav",
+  "role": "suck-reverse",
+  "label": "deep close inhale",
+  "id": 608216,
+  "title": "Inhale.wav",
+  "author": "guitargeorge-2",
+  "page": "https://freesound.org/people/guitargeorge-2/sounds/608216/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 360,
+  "onset_ms": 111,
+  "peak_ms": 361,
+  "length": 1.12,
+  "z": 4.07,
+  "verdict": "strong",
+  "p_real": 0.994,
+  "real": "real or pro-produced",
+  "lufs": -15.2,
+  "rms": -22.6,
+  "heard": [
+   {
+    "term": "a person breathing",
+    "category": "voice",
+    "z": 3.03,
+    "cosine": 0.208
+   },
+   {
+    "term": "a spray can hissing",
+    "category": "everyday",
+    "z": 2.96,
+    "cosine": 0.211
+   },
+   {
+    "term": "crisp hi-hats",
+    "category": "instruments",
+    "z": 2.73,
+    "cosine": 0.227
+   },
+   {
+    "term": "a mouth pop",
+    "category": "foley",
+    "z": 2.58,
+    "cosine": 0.239
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Gasp",
+    "p": 0.648
+   },
+   {
+    "label": "Sigh",
+    "p": 0.433
+   },
+   {
+    "label": "Snort",
+    "p": 0.08
+   }
+  ]
+ },
+ {
+  "file": "sfx/suck-reverse-d.wav",
+  "role": "suck-reverse",
+  "label": "reversed whoosh",
+  "id": 802453,
+  "title": "Stick - Whoosh 11 (Reverse)",
+  "author": "Sadiquecat",
+  "page": "https://freesound.org/people/Sadiquecat/sounds/802453/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 179,
+  "onset_ms": 104,
+  "peak_ms": 189,
+  "length": 0.43,
+  "z": 3.54,
+  "verdict": "strong",
+  "p_real": 0.922,
+  "real": "real or pro-produced",
+  "lufs": -17.4,
+  "rms": -19.4,
+  "heard": [
+   {
+    "term": "a fast whoosh",
+    "category": "transitions",
+    "z": 4.54,
+    "cosine": 0.406
+   },
+   {
+    "term": "a stick swung fast through the air",
+    "category": "transitions",
+    "z": 3.54,
+    "cosine": 0.296
+   },
+   {
+    "term": "a swoosh passing by",
+    "category": "transitions",
+    "z": 3.46,
+    "cosine": 0.284
+   },
+   {
+    "term": "a whip pan transition",
+    "category": "transitions",
+    "z": 2.88,
+    "cosine": 0.278
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Zipper (clothing)",
+    "p": 0.553
+   },
+   {
+    "label": "Sound effect",
+    "p": 0.077
+   },
+   {
+    "label": "Whoosh, swoosh, swish",
+    "p": 0.052
+   }
+  ]
+ },
+ {
+  "file": "sfx/fireball-a.wav",
+  "role": "fireball",
+  "label": "large fireball ignition, layered fire recordings",
+  "id": 186932,
+  "title": "fire_explosion.wav",
+  "author": "ReadeOnly",
+  "page": "https://freesound.org/people/ReadeOnly/sounds/186932/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 1577,
+  "onset_ms": 315,
+  "peak_ms": 1577,
+  "length": 3.67,
+  "z": 6.54,
+  "verdict": "strong",
+  "p_real": 0.986,
+  "real": "real or pro-produced",
+  "lufs": -9.6,
+  "rms": -12.8,
+  "heard": [
+   {
+    "term": "an explosion",
+    "category": "impacts",
+    "z": 3.58,
+    "cosine": 0.278
+   },
+   {
+    "term": "a deep cinematic whoosh",
+    "category": "transitions",
+    "z": 3.09,
+    "cosine": 0.27
+   },
+   {
+    "term": "a deep cinematic boom",
+    "category": "impacts",
+    "z": 2.76,
+    "cosine": 0.221
+   },
+   {
+    "term": "a fast whoosh",
+    "category": "transitions",
+    "z": 2.67,
+    "cosine": 0.235
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Explosion",
+    "p": 0.864
+   },
+   {
+    "label": "Burst, pop",
+    "p": 0.435
+   },
+   {
+    "label": "Eruption",
+    "p": 0.108
+   }
+  ]
+ },
+ {
+  "file": "sfx/fireball-b.wav",
+  "role": "fireball",
+  "label": "fireball burst",
+  "id": 105016,
+  "title": "JM_FX_Fireball 01.wav",
+  "author": "Julien_Matthey",
+  "page": "https://freesound.org/people/Julien_Matthey/sounds/105016/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 247,
+  "onset_ms": 78,
+  "peak_ms": 494,
+  "length": 1.69,
+  "z": 5.52,
+  "verdict": "strong",
+  "p_real": 0.797,
+  "real": "real or pro-produced",
+  "lufs": -14.6,
+  "rms": -18.4,
+  "heard": [
+   {
+    "term": "a fast whoosh",
+    "category": "transitions",
+    "z": 4.33,
+    "cosine": 0.376
+   },
+   {
+    "term": "a swoosh passing by",
+    "category": "transitions",
+    "z": 3.79,
+    "cosine": 0.32
+   },
+   {
+    "term": "a deep cinematic whoosh",
+    "category": "transitions",
+    "z": 3.56,
+    "cosine": 0.293
+   },
+   {
+    "term": "a downlifter falling sweep",
+    "category": "transitions",
+    "z": 3.07,
+    "cosine": 0.273
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Whoosh, swoosh, swish",
+    "p": 0.468
+   },
+   {
+    "label": "Sound effect",
+    "p": 0.178
+   },
+   {
+    "label": "Bang",
+    "p": 0.135
+   },
+   {
+    "label": "Explosion",
+    "p": 0.097
+   },
+   {
+    "label": "Burst, pop",
+    "p": 0.075
+   }
+  ]
+ },
+ {
+  "file": "sfx/fireball-c.wav",
+  "role": "fireball",
+  "label": "fireball whoosh pass",
+  "id": 522705,
+  "title": "Fireball, Woosh, Pass, fast",
+  "author": "julianmateo_",
+  "page": "https://freesound.org/people/julianmateo_/sounds/522705/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 288,
+  "onset_ms": 147,
+  "peak_ms": 1182,
+  "length": 3.8,
+  "z": 5.87,
+  "verdict": "strong",
+  "p_real": 0.967,
+  "real": "real or pro-produced",
+  "lufs": -13.5,
+  "rms": -16.6,
+  "heard": [
+   {
+    "term": "a fast whoosh",
+    "category": "transitions",
+    "z": 3.86,
+    "cosine": 0.346
+   },
+   {
+    "term": "a swoosh passing by",
+    "category": "transitions",
+    "z": 3.3,
+    "cosine": 0.288
+   },
+   {
+    "term": "a big drum hit",
+    "category": "impacts",
+    "z": 3.27,
+    "cosine": 0.258
+   },
+   {
+    "term": "a deep cinematic whoosh",
+    "category": "transitions",
+    "z": 3.23,
+    "cosine": 0.276
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Explosion",
+    "p": 0.39
+   },
+   {
+    "label": "Whoosh, swoosh, swish",
+    "p": 0.157
+   },
+   {
+    "label": "Burst, pop",
+    "p": 0.104
+   },
+   {
+    "label": "Sound effect",
+    "p": 0.093
+   }
+  ]
+ },
+ {
+  "file": "sfx/fireball-d.wav",
+  "role": "fireball",
+  "label": "fireball explosion",
+  "id": 431174,
+  "title": "Fireball Explosion.wav",
+  "author": "Blankened",
+  "page": "https://freesound.org/people/Blankened/sounds/431174/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 2,
+  "onset_ms": 1,
+  "peak_ms": 68,
+  "length": 0.97,
+  "z": 4.85,
+  "verdict": "strong",
+  "p_real": 0.897,
+  "real": "real or pro-produced",
+  "lufs": -18.6,
+  "rms": -17.9,
+  "heard": [
+   {
+    "term": "an explosion",
+    "category": "impacts",
+    "z": 3.38,
+    "cosine": 0.29
+   },
+   {
+    "term": "an apple falling on grass",
+    "category": "nature",
+    "z": 3.05,
+    "cosine": 0.299
+   },
+   {
+    "term": "a big drum hit",
+    "category": "impacts",
+    "z": 2.97,
+    "cosine": 0.264
+   },
+   {
+    "term": "a punchy impact hit",
+    "category": "impacts",
+    "z": 2.91,
+    "cosine": 0.225
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Explosion",
+    "p": 0.284
+   },
+   {
+    "label": "Sound effect",
+    "p": 0.183
+   },
+   {
+    "label": "Burst, pop",
+    "p": 0.121
+   },
+   {
+    "label": "Bang",
+    "p": 0.103
+   }
+  ]
+ },
+ {
+  "file": "sfx/fire-roar-a.wav",
+  "role": "fire-roar",
+  "label": "roaring house fire",
+  "id": 196619,
+  "title": "Roaring House Fire Wall Fall In.wav",
+  "author": "7778",
+  "page": "https://freesound.org/people/7778/sounds/196619/",
+  "licence": "CC0 1.0",
+  "mode": "bed",
+  "attack_ms": 290,
+  "onset_ms": 68,
+  "peak_ms": 3223,
+  "length": 12.0,
+  "z": 5.92,
+  "verdict": "strong",
+  "p_real": 0.897,
+  "real": "real or pro-produced",
+  "lufs": -16.9,
+  "rms": -17.6,
+  "heard": [
+   {
+    "term": "a crackling fire",
+    "category": "ambience",
+    "z": 4.8,
+    "cosine": 0.46
+   },
+   {
+    "term": "bubbles underwater",
+    "category": "water",
+    "z": 3.55,
+    "cosine": 0.312
+   },
+   {
+    "term": "being underwater",
+    "category": "water",
+    "z": 2.81,
+    "cosine": 0.263
+   },
+   {
+    "term": "an explosion",
+    "category": "impacts",
+    "z": 2.69,
+    "cosine": 0.198
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Rain on surface",
+    "p": 0.284
+   },
+   {
+    "label": "Rain",
+    "p": 0.234
+   },
+   {
+    "label": "Raindrop",
+    "p": 0.169
+   },
+   {
+    "label": "Eruption",
+    "p": 0.096
+   },
+   {
+    "label": "Fire",
+    "p": 0.084
+   }
+  ]
+ },
+ {
+  "file": "sfx/fire-roar-b.wav",
+  "role": "fire-roar",
+  "label": "fireplace burning",
+  "id": 508844,
+  "title": "Fireplace Burning",
+  "author": "AugustSandberg",
+  "page": "https://freesound.org/people/AugustSandberg/sounds/508844/",
+  "licence": "CC0 1.0",
+  "mode": "bed",
+  "attack_ms": 6741,
+  "onset_ms": 111,
+  "peak_ms": 6741,
+  "length": 12.0,
+  "z": 5.61,
+  "verdict": "strong",
+  "p_real": 0.988,
+  "real": "real or pro-produced",
+  "lufs": -33.3,
+  "rms": -33.6,
+  "heard": [
+   {
+    "term": "a crackling fire",
+    "category": "ambience",
+    "z": 5.24,
+    "cosine": 0.478
+   },
+   {
+    "term": "a match being struck",
+    "category": "everyday",
+    "z": 2.49,
+    "cosine": 0.202
+   },
+   {
+    "term": "bubbles underwater",
+    "category": "water",
+    "z": 2.32,
+    "cosine": 0.21
+   },
+   {
+    "term": "an explosion",
+    "category": "impacts",
+    "z": 2.11,
+    "cosine": 0.154
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Fire",
+    "p": 0.175
+   },
+   {
+    "label": "Crumpling, crinkling",
+    "p": 0.103
+   },
+   {
+    "label": "Crack",
+    "p": 0.094
+   },
+   {
+    "label": "Inside, small room",
+    "p": 0.075
+   },
+   {
+    "label": "Noise",
+    "p": 0.065
+   }
+  ]
+ },
+ {
+  "file": "sfx/fire-roar-c.wav",
+  "role": "fire-roar",
+  "label": "log fire with chimney roar",
+  "id": 363091,
+  "title": "Fire Crackle with Roaring Chimney",
+  "author": "TheWoodlandNomad",
+  "page": "https://freesound.org/people/TheWoodlandNomad/sounds/363091/",
+  "licence": "CC0 1.0",
+  "mode": "bed",
+  "attack_ms": 9749,
+  "onset_ms": 59,
+  "peak_ms": 9749,
+  "length": 12.0,
+  "z": 5.32,
+  "verdict": "strong",
+  "p_real": 0.988,
+  "real": "real or pro-produced",
+  "lufs": -34.3,
+  "rms": -33.6,
+  "heard": [
+   {
+    "term": "a crackling fire",
+    "category": "ambience",
+    "z": 5.04,
+    "cosine": 0.509
+   },
+   {
+    "term": "a match being struck",
+    "category": "everyday",
+    "z": 2.98,
+    "cosine": 0.27
+   },
+   {
+    "term": "fireworks exploding",
+    "category": "everyday",
+    "z": 2.48,
+    "cosine": 0.208
+   },
+   {
+    "term": "an explosion",
+    "category": "impacts",
+    "z": 2.08,
+    "cosine": 0.174
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Fire",
+    "p": 0.227
+   },
+   {
+    "label": "Eruption",
+    "p": 0.061
+   }
+  ]
+ },
+ {
+  "file": "sfx/gas-whoomph-a.wav",
+  "role": "gas-whoomph",
+  "label": "gas stove catching",
+  "id": 740092,
+  "title": "turning on gas stove 2",
+  "author": "FOSSarts",
+  "page": "https://freesound.org/people/FOSSarts/sounds/740092/",
+  "licence": "CC0 1.0",
+  "mode": "cut",
+  "attack_ms": 258,
+  "onset_ms": 43,
+  "peak_ms": 258,
+  "length": 1.25,
+  "z": 4.08,
+  "verdict": "strong",
+  "p_real": 0.997,
+  "real": "real or pro-produced",
+  "lufs": -27.5,
+  "rms": -37.6,
+  "heard": [
+   {
+    "term": "a spacebar press",
+    "category": "keyboard",
+    "z": 3.43,
+    "cosine": 0.379
+   },
+   {
+    "term": "a soft key release click",
+    "category": "keyboard",
+    "z": 3.27,
+    "cosine": 0.306
+   },
+   {
+    "term": "a spray can hissing",
+    "category": "everyday",
+    "z": 3.11,
+    "cosine": 0.264
+   },
+   {
+    "term": "an enter key press",
+    "category": "keyboard",
+    "z": 2.82,
+    "cosine": 0.337
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Sigh",
+    "p": 0.613
+   },
+   {
+    "label": "Gasp",
+    "p": 0.448
+   }
+  ]
+ },
+ {
+  "file": "sfx/gas-whoomph-b.wav",
+  "role": "gas-whoomph",
+  "label": "gas burner igniting",
+  "id": 108842,
+  "title": "Burner1.wav",
+  "author": "orestes910",
+  "page": "https://freesound.org/people/orestes910/sounds/108842/",
+  "licence": "CC0 1.0",
+  "mode": "cut",
+  "attack_ms": 1523,
+  "onset_ms": 340,
+  "peak_ms": 1523,
+  "length": 2.25,
+  "z": 4.15,
+  "verdict": "strong",
+  "p_real": 0.867,
+  "real": "real or pro-produced",
+  "lufs": -24.6,
+  "rms": -28.4,
+  "heard": [
+   {
+    "term": "a spray can hissing",
+    "category": "everyday",
+    "z": 3.07,
+    "cosine": 0.219
+   },
+   {
+    "term": "a snare roll",
+    "category": "instruments",
+    "z": 2.89,
+    "cosine": 0.194
+   },
+   {
+    "term": "a balloon squeak",
+    "category": "foley",
+    "z": 2.82,
+    "cosine": 0.189
+   },
+   {
+    "term": "a body falling on the ground",
+    "category": "impacts",
+    "z": 2.63,
+    "cosine": 0.166
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Explosion",
+    "p": 0.077
+   },
+   {
+    "label": "Fireworks",
+    "p": 0.06
+   }
+  ]
+ },
+ {
+  "file": "sfx/gas-whoomph-c.wav",
+  "role": "gas-whoomph",
+  "label": "kitchen gas burner ignition",
+  "id": 169449,
+  "title": "gas_burner_ignition.WAV",
+  "author": "jbrushwood",
+  "page": "https://freesound.org/people/jbrushwood/sounds/169449/",
+  "licence": "CC0 1.0",
+  "mode": "cut",
+  "attack_ms": 668,
+  "onset_ms": 526,
+  "peak_ms": 668,
+  "length": 1.93,
+  "z": 5.23,
+  "verdict": "strong",
+  "p_real": 0.988,
+  "real": "real or pro-produced",
+  "lufs": -22.7,
+  "rms": -29.7,
+  "heard": [
+   {
+    "term": "a spray can hissing",
+    "category": "everyday",
+    "z": 4.43,
+    "cosine": 0.287
+   },
+   {
+    "term": "a can opening",
+    "category": "foley",
+    "z": 3.99,
+    "cosine": 0.321
+   },
+   {
+    "term": "a spacebar press",
+    "category": "keyboard",
+    "z": 2.6,
+    "cosine": 0.21
+   },
+   {
+    "term": "an old typewriter",
+    "category": "keyboard",
+    "z": 2.4,
+    "cosine": 0.132
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Typewriter",
+    "p": 0.12
+   },
+   {
+    "label": "Door",
+    "p": 0.073
+   },
+   {
+    "label": "Inside, small room",
+    "p": 0.065
+   }
+  ]
+ },
+ {
+  "file": "sfx/gas-whoomph-d.wav",
+  "role": "gas-whoomph",
+  "label": "gas stove turning on",
+  "id": 851594,
+  "title": "Stove",
+  "author": "BillyBalla",
+  "page": "https://freesound.org/people/BillyBalla/sounds/851594/",
+  "licence": "CC0 1.0",
+  "mode": "cut",
+  "attack_ms": 383,
+  "onset_ms": 51,
+  "peak_ms": 1718,
+  "length": 2.09,
+  "z": 3.69,
+  "verdict": "strong",
+  "p_real": 0.972,
+  "real": "real or pro-produced",
+  "lufs": -12.6,
+  "rms": -19.2,
+  "heard": [
+   {
+    "term": "a spray can hissing",
+    "category": "everyday",
+    "z": 4.06,
+    "cosine": 0.229
+   },
+   {
+    "term": "a kalimba note",
+    "category": "chimes",
+    "z": 2.87,
+    "cosine": 0.165
+   },
+   {
+    "term": "a person breathing",
+    "category": "voice",
+    "z": 2.81,
+    "cosine": 0.106
+   },
+   {
+    "term": "a balloon squeak",
+    "category": "foley",
+    "z": 2.68,
+    "cosine": 0.1
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Snort",
+    "p": 0.468
+   },
+   {
+    "label": "Hiss",
+    "p": 0.158
+   },
+   {
+    "label": "Breathing",
+    "p": 0.135
+   },
+   {
+    "label": "Snake",
+    "p": 0.124
+   }
+  ]
+ },
+ {
+  "file": "sfx/gas-whoomph-e.wav",
+  "role": "gas-whoomph",
+  "label": "gas stove starter clicks and woof",
+  "id": 625755,
+  "title": "Stove turning on.wav",
+  "author": "blizzardlady",
+  "page": "https://freesound.org/people/blizzardlady/sounds/625755/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 170,
+  "onset_ms": 170,
+  "peak_ms": 171,
+  "length": 2.5,
+  "z": 4.54,
+  "verdict": "strong",
+  "p_real": 0.991,
+  "real": "real or pro-produced",
+  "lufs": -28.1,
+  "rms": -35.4,
+  "heard": [
+   {
+    "term": "a spacebar press",
+    "category": "keyboard",
+    "z": 2.59,
+    "cosine": 0.373
+   },
+   {
+    "term": "an old typewriter",
+    "category": "keyboard",
+    "z": 2.54,
+    "cosine": 0.307
+   },
+   {
+    "term": "a printer printing",
+    "category": "everyday",
+    "z": 2.45,
+    "cosine": 0.291
+   },
+   {
+    "term": "a spray can hissing",
+    "category": "everyday",
+    "z": 2.26,
+    "cosine": 0.249
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Typewriter",
+    "p": 0.357
+   },
+   {
+    "label": "Sound effect",
+    "p": 0.06
+   },
+   {
+    "label": "Speech",
+    "p": 0.058
+   }
+  ]
+ },
+ {
+  "file": "sfx/rocket-a.wav",
+  "role": "rocket",
+  "label": "HIMARS rocket launch",
+  "id": 854472,
+  "title": "M142 HIMARS Rocket Launch 4",
+  "author": "qubodup",
+  "page": "https://freesound.org/people/qubodup/sounds/854472/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 62,
+  "onset_ms": 6,
+  "peak_ms": 1167,
+  "length": 4.31,
+  "z": 4.55,
+  "verdict": "strong",
+  "p_real": 0.975,
+  "real": "real or pro-produced",
+  "lufs": -12.4,
+  "rms": -16.0,
+  "heard": [
+   {
+    "term": "an explosion",
+    "category": "impacts",
+    "z": 3.46,
+    "cosine": 0.248
+   },
+   {
+    "term": "a big braam",
+    "category": "impacts",
+    "z": 2.57,
+    "cosine": 0.237
+   },
+   {
+    "term": "fireworks exploding",
+    "category": "everyday",
+    "z": 2.5,
+    "cosine": 0.16
+   },
+   {
+    "term": "a thunder clap",
+    "category": "everyday",
+    "z": 2.31,
+    "cosine": 0.203
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Explosion",
+    "p": 0.54
+   },
+   {
+    "label": "Burst, pop",
+    "p": 0.164
+   },
+   {
+    "label": "Eruption",
+    "p": 0.125
+   },
+   {
+    "label": "Sound effect",
+    "p": 0.05
+   }
+  ]
+ },
+ {
+  "file": "sfx/rocket-b.wav",
+  "role": "rocket",
+  "label": "rocket launch built from fighter jet recordings",
+  "id": 803852,
+  "title": "Rocket launch",
+  "author": "Sanderboah",
+  "page": "https://freesound.org/people/Sanderboah/sounds/803852/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 15,
+  "onset_ms": 5,
+  "peak_ms": 13000,
+  "length": 20.0,
+  "z": 4.12,
+  "verdict": "strong",
+  "p_real": 0.761,
+  "real": "uncertain",
+  "lufs": -14.7,
+  "rms": -16.0,
+  "heard": [
+   {
+    "term": "a gust of wind rushing past",
+    "category": "transitions",
+    "z": 2.94,
+    "cosine": 0.344
+   },
+   {
+    "term": "a crackling fire",
+    "category": "ambience",
+    "z": 2.81,
+    "cosine": 0.366
+   },
+   {
+    "term": "fireworks exploding",
+    "category": "everyday",
+    "z": 2.78,
+    "cosine": 0.284
+   },
+   {
+    "term": "bubbles underwater",
+    "category": "water",
+    "z": 2.5,
+    "cosine": 0.293
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Vehicle",
+    "p": 0.331
+   },
+   {
+    "label": "Eruption",
+    "p": 0.184
+   },
+   {
+    "label": "Boat, Water vehicle",
+    "p": 0.14
+   },
+   {
+    "label": "Motorboat, speedboat",
+    "p": 0.131
+   },
+   {
+    "label": "Rain on surface",
+    "p": 0.112
+   }
+  ]
+ },
+ {
+  "file": "sfx/rocket-c.wav",
+  "role": "rocket",
+  "label": "model rocket blast-off",
+  "id": 730041,
+  "title": "hobby rocket blastoff",
+  "author": "reg7783",
+  "page": "https://freesound.org/people/reg7783/sounds/730041/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 498,
+  "onset_ms": 314,
+  "peak_ms": 594,
+  "length": 8.0,
+  "z": 4.65,
+  "verdict": "strong",
+  "p_real": 0.932,
+  "real": "real or pro-produced",
+  "lufs": -12.1,
+  "rms": -22.9,
+  "heard": [
+   {
+    "term": "fireworks exploding",
+    "category": "everyday",
+    "z": 4.01,
+    "cosine": 0.299
+   },
+   {
+    "term": "an explosion",
+    "category": "impacts",
+    "z": 3.29,
+    "cosine": 0.238
+   },
+   {
+    "term": "a spray can hissing",
+    "category": "everyday",
+    "z": 2.87,
+    "cosine": 0.229
+   },
+   {
+    "term": "a match being struck",
+    "category": "everyday",
+    "z": 2.84,
+    "cosine": 0.217
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Explosion",
+    "p": 0.108
+   },
+   {
+    "label": "Static",
+    "p": 0.102
+   },
+   {
+    "label": "Burst, pop",
+    "p": 0.091
+   },
+   {
+    "label": "Whoosh, swoosh, swish",
+    "p": 0.065
+   }
+  ]
+ },
+ {
+  "file": "sfx/rocket-d.wav",
+  "role": "rocket",
+  "label": "jet afterburner, quick onset",
+  "id": 829068,
+  "title": "Afterburner (Close, Screamer, Quick Onset)",
+  "author": "JSK_Productions",
+  "page": "https://freesound.org/people/JSK_Productions/sounds/829068/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 1386,
+  "onset_ms": 900,
+  "peak_ms": 2058,
+  "length": 8.0,
+  "z": 3.96,
+  "verdict": "strong",
+  "p_real": 0.933,
+  "real": "real or pro-produced",
+  "lufs": -15.3,
+  "rms": -21.6,
+  "heard": [
+   {
+    "term": "a downlifter falling sweep",
+    "category": "transitions",
+    "z": 3.34,
+    "cosine": 0.294
+   },
+   {
+    "term": "a fast whoosh",
+    "category": "transitions",
+    "z": 3.0,
+    "cosine": 0.239
+   },
+   {
+    "term": "a gust of wind rushing past",
+    "category": "transitions",
+    "z": 2.96,
+    "cosine": 0.229
+   },
+   {
+    "term": "an airplane flying overhead",
+    "category": "ambience",
+    "z": 2.85,
+    "cosine": 0.206
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Artillery fire",
+    "p": 0.215
+   },
+   {
+    "label": "Gunshot, gunfire",
+    "p": 0.104
+   },
+   {
+    "label": "Scrape",
+    "p": 0.088
+   },
+   {
+    "label": "Explosion",
+    "p": 0.075
+   },
+   {
+    "label": "Sound effect",
+    "p": 0.066
+   }
+  ]
+ },
+ {
+  "file": "sfx/sub-impact-a.wav",
+  "role": "sub-impact",
+  "label": "dark timpani hit",
+  "id": 573245,
+  "title": "Dark Timpani 1.wav",
+  "author": "Sorinious_Genious",
+  "page": "https://freesound.org/people/Sorinious_Genious/sounds/573245/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 8,
+  "onset_ms": 5,
+  "peak_ms": 9,
+  "length": 1.1,
+  "z": 2.85,
+  "verdict": "plausible",
+  "p_real": 0.704,
+  "real": "uncertain",
+  "lufs": -22.6,
+  "rms": -22.4,
+  "heard": [
+   {
+    "term": "a big drum hit",
+    "category": "impacts",
+    "z": 4.14,
+    "cosine": 0.313
+   },
+   {
+    "term": "a snare hit",
+    "category": "impacts",
+    "z": 2.92,
+    "cosine": 0.19
+   },
+   {
+    "term": "a kick drum",
+    "category": "impacts",
+    "z": 2.85,
+    "cosine": 0.206
+   },
+   {
+    "term": "a punchy kick drum pattern",
+    "category": "instruments",
+    "z": 2.34,
+    "cosine": 0.135
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Bang",
+    "p": 0.709
+   },
+   {
+    "label": "Sound effect",
+    "p": 0.283
+   },
+   {
+    "label": "Music",
+    "p": 0.16
+   },
+   {
+    "label": "Explosion",
+    "p": 0.117
+   },
+   {
+    "label": "Burst, pop",
+    "p": 0.101
+   }
+  ]
+ },
+ {
+  "file": "sfx/sub-impact-b.wav",
+  "role": "sub-impact",
+  "label": "deep impact",
+  "id": 441593,
+  "title": "Deep Impact",
+  "author": "Poligonstudio",
+  "page": "https://freesound.org/people/Poligonstudio/sounds/441593/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 49,
+  "onset_ms": 10,
+  "peak_ms": 66,
+  "length": 6.0,
+  "z": 4.29,
+  "verdict": "strong",
+  "p_real": 0.991,
+  "real": "real or pro-produced",
+  "lufs": -24.2,
+  "rms": -22.8,
+  "heard": [
+   {
+    "term": "a big drum hit",
+    "category": "impacts",
+    "z": 3.95,
+    "cosine": 0.427
+   },
+   {
+    "term": "a deep cinematic boom",
+    "category": "impacts",
+    "z": 3.83,
+    "cosine": 0.421
+   },
+   {
+    "term": "a cinematic hit with a long tail",
+    "category": "impacts",
+    "z": 3.69,
+    "cosine": 0.394
+   },
+   {
+    "term": "a heavy thud",
+    "category": "impacts",
+    "z": 2.95,
+    "cosine": 0.322
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Rumble",
+    "p": 0.272
+   },
+   {
+    "label": "Sound effect",
+    "p": 0.148
+   },
+   {
+    "label": "Bang",
+    "p": 0.14
+   },
+   {
+    "label": "Music",
+    "p": 0.1
+   },
+   {
+    "label": "Door",
+    "p": 0.099
+   }
+  ]
+ },
+ {
+  "file": "sfx/sub-impact-c.wav",
+  "role": "sub-impact",
+  "label": "layered kick hit",
+  "id": 886288,
+  "title": "Community kick",
+  "author": "Sadiquecat",
+  "page": "https://freesound.org/people/Sadiquecat/sounds/886288/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 2,
+  "onset_ms": 1,
+  "peak_ms": 39,
+  "length": 0.54,
+  "z": 3.06,
+  "verdict": "strong",
+  "p_real": 0.555,
+  "real": "uncertain",
+  "lufs": -20.2,
+  "rms": -19.6,
+  "heard": [
+   {
+    "term": "a punchy impact hit",
+    "category": "impacts",
+    "z": 4.07,
+    "cosine": 0.258
+   },
+   {
+    "term": "a kick drum",
+    "category": "impacts",
+    "z": 3.78,
+    "cosine": 0.27
+   },
+   {
+    "term": "a punchy kick drum pattern",
+    "category": "instruments",
+    "z": 3.71,
+    "cosine": 0.237
+   },
+   {
+    "term": "a snare hit",
+    "category": "impacts",
+    "z": 3.58,
+    "cosine": 0.227
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Bang",
+    "p": 0.698
+   },
+   {
+    "label": "Sound effect",
+    "p": 0.297
+   },
+   {
+    "label": "Burst, pop",
+    "p": 0.088
+   }
+  ]
+ },
+ {
+  "file": "sfx/sub-impact-d.wav",
+  "role": "sub-impact",
+  "label": "massive hit",
+  "id": 500654,
+  "title": "Massive Hit 1.wav",
+  "author": "Reg1n0ld",
+  "page": "https://freesound.org/people/Reg1n0ld/sounds/500654/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 48,
+  "onset_ms": 15,
+  "peak_ms": 328,
+  "length": 4.78,
+  "z": 3.57,
+  "verdict": "strong",
+  "p_real": 0.938,
+  "real": "real or pro-produced",
+  "lufs": -13.8,
+  "rms": -16.7,
+  "heard": [
+   {
+    "term": "a cinematic hit with a long tail",
+    "category": "impacts",
+    "z": 4.03,
+    "cosine": 0.387
+   },
+   {
+    "term": "a deep cinematic boom",
+    "category": "impacts",
+    "z": 3.45,
+    "cosine": 0.344
+   },
+   {
+    "term": "an explosion",
+    "category": "impacts",
+    "z": 2.88,
+    "cosine": 0.264
+   },
+   {
+    "term": "a big drum hit",
+    "category": "impacts",
+    "z": 2.84,
+    "cosine": 0.279
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Music",
+    "p": 0.584
+   },
+   {
+    "label": "Sound effect",
+    "p": 0.263
+   },
+   {
+    "label": "Bang",
+    "p": 0.14
+   },
+   {
+    "label": "Sonar",
+    "p": 0.073
+   },
+   {
+    "label": "Whoosh, swoosh, swish",
+    "p": 0.065
+   }
+  ]
+ },
+ {
+  "file": "sfx/impact-tail-a.wav",
+  "role": "impact-tail",
+  "label": "metal resonant impact, long tail",
+  "id": 697752,
+  "title": "METLImpt_Metal Resonant Impact With Long Tail_SDFY_Metal Resonant_01.wav",
+  "author": "SoundDesignForYou",
+  "page": "https://freesound.org/people/SoundDesignForYou/sounds/697752/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 15,
+  "onset_ms": 9,
+  "peak_ms": 20,
+  "length": 2.51,
+  "z": 5.33,
+  "verdict": "strong",
+  "p_real": 0.989,
+  "real": "real or pro-produced",
+  "lufs": -18.2,
+  "rms": -22.3,
+  "heard": [
+   {
+    "term": "a metallic clang",
+    "category": "impacts",
+    "z": 3.26,
+    "cosine": 0.279
+   },
+   {
+    "term": "a cinematic hit with a long tail",
+    "category": "impacts",
+    "z": 2.91,
+    "cosine": 0.217
+   },
+   {
+    "term": "a triangle hit",
+    "category": "chimes",
+    "z": 2.8,
+    "cosine": 0.212
+   },
+   {
+    "term": "a big drum hit",
+    "category": "impacts",
+    "z": 2.78,
+    "cosine": 0.21
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Sound effect",
+    "p": 0.158
+   }
+  ]
+ },
+ {
+  "file": "sfx/impact-tail-b.wav",
+  "role": "impact-tail",
+  "label": "metal resonant impact",
+  "id": 697753,
+  "title": "METLImpt_Metal Resonant Impact With Long Tail_SDFY_Metal Resonant_02.wav",
+  "author": "SoundDesignForYou",
+  "page": "https://freesound.org/people/SoundDesignForYou/sounds/697753/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 12,
+  "onset_ms": 9,
+  "peak_ms": 14,
+  "length": 1.74,
+  "z": 4.72,
+  "verdict": "strong",
+  "p_real": 0.982,
+  "real": "real or pro-produced",
+  "lufs": -22.2,
+  "rms": -25.5,
+  "heard": [
+   {
+    "term": "a metallic clang",
+    "category": "impacts",
+    "z": 2.94,
+    "cosine": 0.22
+   },
+   {
+    "term": "a metal scrape",
+    "category": "foley",
+    "z": 2.91,
+    "cosine": 0.19
+   },
+   {
+    "term": "a triangle hit",
+    "category": "chimes",
+    "z": 2.63,
+    "cosine": 0.171
+   },
+   {
+    "term": "a big drum hit",
+    "category": "impacts",
+    "z": 2.55,
+    "cosine": 0.163
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Sound effect",
+    "p": 0.263
+   },
+   {
+    "label": "Whoosh, swoosh, swish",
+    "p": 0.102
+   }
+  ]
+ },
+ {
+  "file": "sfx/impact-tail-c.wav",
+  "role": "impact-tail",
+  "label": "deep gong hit",
+  "id": 235459,
+  "title": "Gong_Hits_slow.wav",
+  "author": "jcdecha",
+  "page": "https://freesound.org/people/jcdecha/sounds/235459/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 106,
+  "onset_ms": 61,
+  "peak_ms": 121,
+  "length": 6.37,
+  "z": 2.93,
+  "verdict": "plausible",
+  "p_real": 0.988,
+  "real": "real or pro-produced",
+  "lufs": -16.7,
+  "rms": -17.9,
+  "heard": [
+   {
+    "term": "a cymbal roll",
+    "category": "instruments",
+    "z": 2.91,
+    "cosine": 0.332
+   },
+   {
+    "term": "a reverse cymbal swell",
+    "category": "transitions",
+    "z": 2.51,
+    "cosine": 0.308
+   },
+   {
+    "term": "a big drum hit",
+    "category": "impacts",
+    "z": 2.46,
+    "cosine": 0.255
+   },
+   {
+    "term": "a deep cinematic boom",
+    "category": "impacts",
+    "z": 2.44,
+    "cosine": 0.26
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Gong",
+    "p": 0.283
+   },
+   {
+    "label": "Music",
+    "p": 0.085
+   }
+  ]
+ },
+ {
+  "file": "sfx/impact-tail-d.wav",
+  "role": "impact-tail",
+  "label": "deep hollow metal impact",
+  "id": 462818,
+  "title": "HUTCH HD SFX 2014 0144",
+  "author": "leonelmail",
+  "page": "https://freesound.org/people/leonelmail/sounds/462818/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 18,
+  "onset_ms": 11,
+  "peak_ms": 66,
+  "length": 1.77,
+  "z": 3.47,
+  "verdict": "strong",
+  "p_real": 0.982,
+  "real": "real or pro-produced",
+  "lufs": -21.0,
+  "rms": -21.7,
+  "heard": [
+   {
+    "term": "a big drum hit",
+    "category": "impacts",
+    "z": 3.82,
+    "cosine": 0.365
+   },
+   {
+    "term": "a kick drum",
+    "category": "impacts",
+    "z": 3.29,
+    "cosine": 0.315
+   },
+   {
+    "term": "a deep cinematic boom",
+    "category": "impacts",
+    "z": 3.18,
+    "cosine": 0.299
+   },
+   {
+    "term": "a cinematic hit with a long tail",
+    "category": "impacts",
+    "z": 2.96,
+    "cosine": 0.261
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Bang",
+    "p": 0.503
+   },
+   {
+    "label": "Timpani",
+    "p": 0.228
+   },
+   {
+    "label": "Sound effect",
+    "p": 0.215
+   },
+   {
+    "label": "Music",
+    "p": 0.21
+   },
+   {
+    "label": "Drum",
+    "p": 0.073
+   }
+  ]
+ },
+ {
+  "file": "sfx/paper-a.wav",
+  "role": "paper",
+  "label": "unrolling parchment paper",
+  "id": 503663,
+  "title": "Unrolling parchment paper in a garage",
+  "author": "RavenWolfProds",
+  "page": "https://freesound.org/people/RavenWolfProds/sounds/503663/",
+  "licence": "CC0 1.0",
+  "mode": "bed",
+  "attack_ms": 535,
+  "onset_ms": 102,
+  "peak_ms": 3405,
+  "length": 8.0,
+  "z": 5.31,
+  "verdict": "strong",
+  "p_real": 0.961,
+  "real": "real or pro-produced",
+  "lufs": -25.8,
+  "rms": -30.4,
+  "heard": [
+   {
+    "term": "paper rustling",
+    "category": "foley",
+    "z": 4.98,
+    "cosine": 0.437
+   },
+   {
+    "term": "cloth rustling",
+    "category": "foley",
+    "z": 3.13,
+    "cosine": 0.264
+   },
+   {
+    "term": "a page turning",
+    "category": "foley",
+    "z": 3.08,
+    "cosine": 0.272
+   },
+   {
+    "term": "walking through dry leaves",
+    "category": "nature",
+    "z": 2.94,
+    "cosine": 0.218
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Crumpling, crinkling",
+    "p": 0.333
+   },
+   {
+    "label": "Crackle",
+    "p": 0.132
+   },
+   {
+    "label": "Inside, small room",
+    "p": 0.068
+   }
+  ]
+ },
+ {
+  "file": "sfx/paper-b.wav",
+  "role": "paper",
+  "label": "old heavy parchment handled",
+  "id": 112579,
+  "title": "Old Heavy Parchment.wav",
+  "author": "Dredile",
+  "page": "https://freesound.org/people/Dredile/sounds/112579/",
+  "licence": "CC0 1.0",
+  "mode": "bed",
+  "attack_ms": 202,
+  "onset_ms": 100,
+  "peak_ms": 1330,
+  "length": 6.0,
+  "z": 4.37,
+  "verdict": "strong",
+  "p_real": 0.937,
+  "real": "real or pro-produced",
+  "lufs": -19.5,
+  "rms": -27.8,
+  "heard": [
+   {
+    "term": "paper rustling",
+    "category": "foley",
+    "z": 4.12,
+    "cosine": 0.345
+   },
+   {
+    "term": "a page turning",
+    "category": "foley",
+    "z": 4.1,
+    "cosine": 0.362
+   },
+   {
+    "term": "an old typewriter",
+    "category": "keyboard",
+    "z": 3.03,
+    "cosine": 0.25
+   },
+   {
+    "term": "dominoes falling",
+    "category": "foley",
+    "z": 2.91,
+    "cosine": 0.238
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Typewriter",
+    "p": 0.083
+   },
+   {
+    "label": "Crack",
+    "p": 0.055
+   }
+  ]
+ },
+ {
+  "file": "sfx/paper-c.wav",
+  "role": "paper",
+  "label": "unrolling scroll",
+  "id": 202107,
+  "title": "Unrolling Scroll.wav",
+  "author": "spookymodem",
+  "page": "https://freesound.org/people/spookymodem/sounds/202107/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 1236,
+  "onset_ms": 25,
+  "peak_ms": 1236,
+  "length": 2.97,
+  "z": 4.16,
+  "verdict": "strong",
+  "p_real": 0.995,
+  "real": "real or pro-produced",
+  "lufs": -18.5,
+  "rms": -24.5,
+  "heard": [
+   {
+    "term": "paper rustling",
+    "category": "foley",
+    "z": 3.2,
+    "cosine": 0.3
+   },
+   {
+    "term": "walking through dry leaves",
+    "category": "nature",
+    "z": 3.06,
+    "cosine": 0.261
+   },
+   {
+    "term": "scissors cutting",
+    "category": "foley",
+    "z": 2.93,
+    "cosine": 0.275
+   },
+   {
+    "term": "a record scratch",
+    "category": "transitions",
+    "z": 2.62,
+    "cosine": 0.255
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Zipper (clothing)",
+    "p": 0.186
+   },
+   {
+    "label": "Scrape",
+    "p": 0.132
+   },
+   {
+    "label": "Tearing",
+    "p": 0.126
+   }
+  ]
+ },
+ {
+  "file": "sfx/paper-d.wav",
+  "role": "paper",
+  "label": "roll of paper unfurled",
+  "id": 522185,
+  "title": "Unfurling Paper.m4a",
+  "author": "ForgetfulGardener",
+  "page": "https://freesound.org/people/ForgetfulGardener/sounds/522185/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 54,
+  "onset_ms": 24,
+  "peak_ms": 3457,
+  "length": 4.41,
+  "z": 4.86,
+  "verdict": "strong",
+  "p_real": 0.943,
+  "real": "real or pro-produced",
+  "lufs": -25.0,
+  "rms": -31.0,
+  "heard": [
+   {
+    "term": "paper rustling",
+    "category": "foley",
+    "z": 4.15,
+    "cosine": 0.382
+   },
+   {
+    "term": "walking through dry leaves",
+    "category": "nature",
+    "z": 2.96,
+    "cosine": 0.234
+   },
+   {
+    "term": "leaves rustling",
+    "category": "nature",
+    "z": 2.66,
+    "cosine": 0.218
+   },
+   {
+    "term": "an old typewriter",
+    "category": "keyboard",
+    "z": 2.66,
+    "cosine": 0.223
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Crumpling, crinkling",
+    "p": 0.236
+   },
+   {
+    "label": "Inside, small room",
+    "p": 0.118
+   },
+   {
+    "label": "Crackle",
+    "p": 0.072
+   }
+  ]
+ },
+ {
+  "file": "sfx/arc-a.wav",
+  "role": "arc",
+  "label": "Tesla coil sparking and humming",
+  "id": 675760,
+  "title": "S16-18 Tesla coil sparking and humming.wav",
+  "author": "craigsmith",
+  "page": "https://freesound.org/people/craigsmith/sounds/675760/",
+  "licence": "CC0 1.0",
+  "mode": "bed",
+  "attack_ms": 165,
+  "onset_ms": 39,
+  "peak_ms": 3395,
+  "length": 8.0,
+  "z": 3.47,
+  "verdict": "strong",
+  "p_real": 0.602,
+  "real": "uncertain",
+  "lufs": -7.7,
+  "rms": -14.0,
+  "heard": [
+   {
+    "term": "a spray can hissing",
+    "category": "everyday",
+    "z": 3.58,
+    "cosine": 0.289
+   },
+   {
+    "term": "a power drill",
+    "category": "everyday",
+    "z": 2.7,
+    "cosine": 0.18
+   },
+   {
+    "term": "a vacuum cleaner",
+    "category": "everyday",
+    "z": 2.68,
+    "cosine": 0.189
+   },
+   {
+    "term": "a balloon squeak",
+    "category": "foley",
+    "z": 2.52,
+    "cosine": 0.165
+   }
+  ],
+  "audioset": [
+   {
+    "label": "White noise",
+    "p": 0.047
+   }
+  ]
+ },
+ {
+  "file": "sfx/arc-b.wav",
+  "role": "arc",
+  "label": "high-voltage discharge",
+  "id": 415962,
+  "title": "high-voltage-discharge-2.wav",
+  "author": "follytowers",
+  "page": "https://freesound.org/people/follytowers/sounds/415962/",
+  "licence": "CC0 1.0",
+  "mode": "bed",
+  "attack_ms": 5754,
+  "onset_ms": 108,
+  "peak_ms": 5754,
+  "length": 8.0,
+  "z": 4.07,
+  "verdict": "strong",
+  "p_real": 0.769,
+  "real": "uncertain",
+  "lufs": -17.3,
+  "rms": -21.2,
+  "heard": [
+   {
+    "term": "an error buzz",
+    "category": "ui",
+    "z": 3.65,
+    "cosine": 0.317
+   },
+   {
+    "term": "a phone vibration buzz",
+    "category": "ui",
+    "z": 3.21,
+    "cosine": 0.266
+   },
+   {
+    "term": "a digital glitch",
+    "category": "ui",
+    "z": 2.65,
+    "cosine": 0.279
+   },
+   {
+    "term": "a rubber stretch",
+    "category": "foley",
+    "z": 2.37,
+    "cosine": 0.208
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Electric shaver, electric razor",
+    "p": 0.249
+   },
+   {
+    "label": "Mechanisms",
+    "p": 0.193
+   },
+   {
+    "label": "Ratchet, pawl",
+    "p": 0.153
+   },
+   {
+    "label": "Speech",
+    "p": 0.059
+   }
+  ]
+ },
+ {
+  "file": "sfx/arc-c.wav",
+  "role": "arc",
+  "label": "electric arcs and static",
+  "id": 245942,
+  "title": "Electricity static .wav",
+  "author": "sophiehall3535",
+  "page": "https://freesound.org/people/sophiehall3535/sounds/245942/",
+  "licence": "CC0 1.0",
+  "mode": "bed",
+  "attack_ms": 5885,
+  "onset_ms": 344,
+  "peak_ms": 5885,
+  "length": 8.0,
+  "z": 4.28,
+  "verdict": "strong",
+  "p_real": 0.588,
+  "real": "uncertain",
+  "lufs": -25.4,
+  "rms": -30.8,
+  "heard": [
+   {
+    "term": "a phone vibration buzz",
+    "category": "ui",
+    "z": 3.49,
+    "cosine": 0.289
+   },
+   {
+    "term": "an error buzz",
+    "category": "ui",
+    "z": 2.91,
+    "cosine": 0.243
+   },
+   {
+    "term": "insects buzzing",
+    "category": "nature",
+    "z": 2.73,
+    "cosine": 0.222
+   },
+   {
+    "term": "a digital glitch",
+    "category": "ui",
+    "z": 2.66,
+    "cosine": 0.266
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Sound effect",
+    "p": 0.132
+   },
+   {
+    "label": "Noise",
+    "p": 0.113
+   },
+   {
+    "label": "Music",
+    "p": 0.062
+   }
+  ]
+ },
+ {
+  "file": "sfx/sun-rumble-a.wav",
+  "role": "sun-rumble",
+  "label": "deep trembling rumble",
+  "id": 184313,
+  "title": "Cinematic Deep Rumble",
+  "author": "swiftoid",
+  "page": "https://freesound.org/people/swiftoid/sounds/184313/",
+  "licence": "CC0 1.0",
+  "mode": "bed",
+  "attack_ms": 452,
+  "onset_ms": 45,
+  "peak_ms": 12278,
+  "length": 15.0,
+  "z": 3.71,
+  "verdict": "strong",
+  "p_real": 0.773,
+  "real": "real or pro-produced",
+  "lufs": -16.1,
+  "rms": -15.4,
+  "heard": [
+   {
+    "term": "a deep sub bass",
+    "category": "instruments",
+    "z": 3.38,
+    "cosine": 0.429
+   },
+   {
+    "term": "a low rumble",
+    "category": "impacts",
+    "z": 3.28,
+    "cosine": 0.381
+   },
+   {
+    "term": "a sub bass drop",
+    "category": "impacts",
+    "z": 2.68,
+    "cosine": 0.342
+   },
+   {
+    "term": "an electrical hum",
+    "category": "ambience",
+    "z": 2.51,
+    "cosine": 0.282
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Rumble",
+    "p": 0.909
+   },
+   {
+    "label": "Vehicle",
+    "p": 0.06
+   }
+  ]
+ },
+ {
+  "file": "sfx/sun-rumble-b.wav",
+  "role": "sun-rumble",
+  "label": "long thunder roll with rain",
+  "id": 641055,
+  "title": "thunder and gentle rain_01.flac",
+  "author": "wwstudioswastaken",
+  "page": "https://freesound.org/people/wwstudioswastaken/sounds/641055/",
+  "licence": "CC0 1.0",
+  "mode": "bed",
+  "attack_ms": 12244,
+  "onset_ms": 72,
+  "peak_ms": 12244,
+  "length": 15.0,
+  "z": 0.99,
+  "verdict": "no match",
+  "p_real": 0.973,
+  "real": "real or pro-produced",
+  "lufs": -30.2,
+  "rms": -31.3,
+  "heard": [
+   {
+    "term": "a thunderstorm",
+    "category": "ambience",
+    "z": 3.58,
+    "cosine": 0.374
+   },
+   {
+    "term": "a thunder clap",
+    "category": "everyday",
+    "z": 3.11,
+    "cosine": 0.317
+   },
+   {
+    "term": "heavy rain",
+    "category": "ambience",
+    "z": 2.97,
+    "cosine": 0.337
+   },
+   {
+    "term": "rain on a window",
+    "category": "ambience",
+    "z": 2.86,
+    "cosine": 0.313
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Rain",
+    "p": 0.624
+   },
+   {
+    "label": "Raindrop",
+    "p": 0.616
+   },
+   {
+    "label": "Rain on surface",
+    "p": 0.511
+   },
+   {
+    "label": "Bird",
+    "p": 0.233
+   },
+   {
+    "label": "Thunderstorm",
+    "p": 0.145
+   }
+  ]
+ },
+ {
+  "file": "sfx/sun-rumble-c.wav",
+  "role": "sun-rumble",
+  "label": "volcano explosion and rumble",
+  "id": 675740,
+  "title": "S35-11 Volcano explosion with debris; lava. rumble; 2 versions.wav",
+  "author": "craigsmith",
+  "page": "https://freesound.org/people/craigsmith/sounds/675740/",
+  "licence": "CC0 1.0",
+  "mode": "shot",
+  "attack_ms": 48,
+  "onset_ms": 19,
+  "peak_ms": 8989,
+  "length": 16.0,
+  "z": 1.69,
+  "verdict": "no match",
+  "p_real": 0.777,
+  "real": "real or pro-produced",
+  "lufs": -15.0,
+  "rms": -17.7,
+  "heard": [
+   {
+    "term": "an explosion",
+    "category": "impacts",
+    "z": 3.88,
+    "cosine": 0.396
+   },
+   {
+    "term": "fireworks exploding",
+    "category": "everyday",
+    "z": 3.02,
+    "cosine": 0.3
+   },
+   {
+    "term": "a deep cinematic boom",
+    "category": "impacts",
+    "z": 2.41,
+    "cosine": 0.258
+   },
+   {
+    "term": "a downlifter falling sweep",
+    "category": "transitions",
+    "z": 2.04,
+    "cosine": 0.261
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Eruption",
+    "p": 0.668
+   },
+   {
+    "label": "Explosion",
+    "p": 0.303
+   },
+   {
+    "label": "Burst, pop",
+    "p": 0.075
+   }
+  ]
+ },
+ {
+  "file": "sfx/room-tone-a.wav",
+  "role": "room-tone",
+  "label": "quiet bedroom room tone",
+  "id": 329569,
+  "title": "Roomtone Bedroom Yew",
+  "author": "leonelmail",
+  "page": "https://freesound.org/people/leonelmail/sounds/329569/",
+  "licence": "CC0 1.0",
+  "mode": "bed",
+  "attack_ms": 209,
+  "onset_ms": 50,
+  "peak_ms": 5749,
+  "length": 15.0,
+  "z": 1.78,
+  "verdict": "no match",
+  "p_real": 0.654,
+  "real": "uncertain",
+  "lufs": -20.1,
+  "rms": -17.8,
+  "heard": [
+   {
+    "term": "a computer fan hum",
+    "category": "ambience",
+    "z": 3.38,
+    "cosine": 0.323
+   },
+   {
+    "term": "a waterfall",
+    "category": "water",
+    "z": 3.09,
+    "cosine": 0.358
+   },
+   {
+    "term": "a vacuum cleaner",
+    "category": "everyday",
+    "z": 2.94,
+    "cosine": 0.288
+   },
+   {
+    "term": "a microwave beep",
+    "category": "everyday",
+    "z": 2.61,
+    "cosine": 0.271
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Pink noise",
+    "p": 0.177
+   },
+   {
+    "label": "White noise",
+    "p": 0.112
+   },
+   {
+    "label": "Waterfall",
+    "p": 0.091
+   },
+   {
+    "label": "Speech",
+    "p": 0.088
+   },
+   {
+    "label": "Inside, small room",
+    "p": 0.076
+   }
+  ]
+ },
+ {
+  "file": "sfx/room-tone-b.wav",
+  "role": "room-tone",
+  "label": "medium-quiet room tone",
+  "id": 454166,
+  "title": "room tone medium quiet Pablo's condo.flac",
+  "author": "kyles",
+  "page": "https://freesound.org/people/kyles/sounds/454166/",
+  "licence": "CC0 1.0",
+  "mode": "bed",
+  "attack_ms": 852,
+  "onset_ms": 90,
+  "peak_ms": 852,
+  "length": 12.0,
+  "z": 1.86,
+  "verdict": "no match",
+  "p_real": 0.668,
+  "real": "uncertain",
+  "lufs": -18.3,
+  "rms": -19.4,
+  "heard": [
+   {
+    "term": "a computer fan hum",
+    "category": "ambience",
+    "z": 3.71,
+    "cosine": 0.359
+   },
+   {
+    "term": "a waterfall",
+    "category": "water",
+    "z": 3.23,
+    "cosine": 0.375
+   },
+   {
+    "term": "a vacuum cleaner",
+    "category": "everyday",
+    "z": 2.67,
+    "cosine": 0.266
+   },
+   {
+    "term": "a microwave beep",
+    "category": "everyday",
+    "z": 2.46,
+    "cosine": 0.262
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Air conditioning",
+    "p": 0.227
+   },
+   {
+    "label": "Ship",
+    "p": 0.213
+   },
+   {
+    "label": "Vehicle",
+    "p": 0.163
+   },
+   {
+    "label": "Boat, Water vehicle",
+    "p": 0.103
+   },
+   {
+    "label": "White noise",
+    "p": 0.07
+   }
+  ]
+ },
+ {
+  "file": "sfx/room-tone-c.wav",
+  "role": "room-tone",
+  "label": "quiet large room",
+  "id": 393678,
+  "title": "Quiet room nothing specific nacht mc3 29-09-2009.wav",
+  "author": "hz37",
+  "page": "https://freesound.org/people/hz37/sounds/393678/",
+  "licence": "CC0 1.0",
+  "mode": "bed",
+  "attack_ms": 190,
+  "onset_ms": 47,
+  "peak_ms": 542,
+  "length": 15.0,
+  "z": 1.77,
+  "verdict": "no match",
+  "p_real": 0.7,
+  "real": "uncertain",
+  "lufs": -14.9,
+  "rms": -15.8,
+  "heard": [
+   {
+    "term": "a computer fan hum",
+    "category": "ambience",
+    "z": 3.32,
+    "cosine": 0.331
+   },
+   {
+    "term": "a vacuum cleaner",
+    "category": "everyday",
+    "z": 2.65,
+    "cosine": 0.272
+   },
+   {
+    "term": "an electrical hum",
+    "category": "ambience",
+    "z": 2.42,
+    "cosine": 0.231
+   },
+   {
+    "term": "a waterfall",
+    "category": "water",
+    "z": 2.27,
+    "cosine": 0.288
+   }
+  ],
+  "audioset": [
+   {
+    "label": "Aircraft",
+    "p": 0.233
+   },
+   {
+    "label": "Vehicle",
+    "p": 0.195
+   },
+   {
+    "label": "Air conditioning",
+    "p": 0.142
+   },
+   {
+    "label": "Fixed-wing aircraft, airplane",
+    "p": 0.141
+   },
+   {
+    "label": "White noise",
+    "p": 0.093
+   }
+  ]
+ },
+ {
+  "file": "sfx/hype-tick-1.wav",
+  "role": "tick",
+  "title": "Relay 2",
+  "author": "JoontheFloof",
+  "page": "https://freesound.org/people/JoontheFloof/sounds/740252/",
+  "licence": "CC0 1.0",
+  "onset_ms": 0.83,
+  "attack_ms": 6.2,
+  "peak_ms": 6.2,
+  "length": 0.048
+ },
+ {
+  "file": "sfx/hype-tock-1.wav",
+  "role": "tock",
+  "title": "Relay 2",
+  "author": "JoontheFloof",
+  "page": "https://freesound.org/people/JoontheFloof/sounds/740252/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "attack_ms": 7.4,
+  "peak_ms": 7.4,
+  "length": 0.057
+ },
+ {
+  "file": "sfx/hype-tick-2.wav",
+  "role": "tick",
+  "title": "Desk lamp switch",
+  "author": "jsbarrett",
+  "page": "https://freesound.org/people/jsbarrett/sounds/395125/",
+  "licence": "CC0 1.0",
+  "onset_ms": 0.92,
+  "attack_ms": 1.8,
+  "peak_ms": 1.8,
+  "length": 0.06
+ },
+ {
+  "file": "sfx/hype-tock-2.wav",
+  "role": "tock",
+  "title": "Desk lamp switch",
+  "author": "jsbarrett",
+  "page": "https://freesound.org/people/jsbarrett/sounds/395125/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "attack_ms": 2.2,
+  "peak_ms": 2.2,
+  "length": 0.075
+ },
+ {
+  "file": "sfx/hype-cut-stone-2.wav",
+  "role": "cut-stone",
+  "title": "Single Rock hitting wood 4.wav",
+  "author": "worthahep88",
+  "page": "https://freesound.org/people/worthahep88/sounds/319227/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "attack_ms": 1.9,
+  "peak_ms": 1.9,
+  "length": 0.077
+ },
+ {
+  "file": "sfx/hype-cut-stone-3.wav",
+  "role": "cut-stone",
+  "title": "Single Rock hitting wood 2.wav",
+  "author": "worthahep88",
+  "page": "https://freesound.org/people/worthahep88/sounds/319228/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "attack_ms": 1.2,
+  "peak_ms": 1.2,
+  "length": 0.069
+ },
+ {
+  "file": "sfx/hype-cut-shutter-2.wav",
+  "role": "cut-shutter",
+  "title": "35mm Film Camera Shutter With Motorised Winder (3)",
+  "author": "Fission9",
+  "page": "https://freesound.org/people/Fission9/sounds/693869/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "attack_ms": 145.2,
+  "peak_ms": 145.2,
+  "length": 0.245
+ },
+ {
+  "file": "sfx/hype-cut-shutter-3.wav",
+  "role": "cut-shutter",
+  "title": "Nice Camera click.wav",
+  "author": "mmaruska",
+  "page": "https://freesound.org/people/mmaruska/sounds/167556/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "attack_ms": 82.1,
+  "peak_ms": 82.1,
+  "length": 0.244
+ },
+ {
+  "file": "sfx/hype-suck-1.wav",
+  "role": "suck",
+  "title": "oddworld_ReverseBang.wav",
+  "author": "Oddworld",
+  "page": "https://freesound.org/people/Oddworld/sounds/75329/",
+  "licence": "CC0 1.0",
+  "onset_ms": 701.08,
+  "attack_ms": 1293.0,
+  "peak_ms": 1293.0,
+  "length": 1.299
+ },
+ {
+  "file": "sfx/hype-suck-2.wav",
+  "role": "suck",
+  "title": "Rev Cymb 18 reverb.wav",
+  "author": "JarredGibb",
+  "page": "https://freesound.org/people/JarredGibb/sounds/244868/",
+  "licence": "CC0 1.0",
+  "onset_ms": 215.9,
+  "attack_ms": 1259.1,
+  "peak_ms": 1259.1,
+  "length": 1.268
+ },
+ {
+  "file": "sfx/hype-suck-3.wav",
+  "role": "suck",
+  "title": "Whosh - Reversed/Reverbed breath",
+  "author": "PrdiChlp",
+  "page": "https://freesound.org/people/PrdiChlp/sounds/181889/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1003.17,
+  "attack_ms": 1334.4,
+  "peak_ms": 1334.4,
+  "length": 1.37
+ },
+ {
+  "file": "sfx/hype-drop-3.wav",
+  "role": "drop",
+  "title": "Cinematic Hit Bass (title)",
+  "author": "xkeril",
+  "page": "https://freesound.org/people/xkeril/sounds/671306/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "attack_ms": 2.7,
+  "peak_ms": 2.7,
+  "length": 4.0
+ },
+ {
+  "file": "sfx/hype-slash-2.wav",
+  "role": "slash",
+  "title": "2 knives clash.wav",
+  "author": "KJ_Lolli",
+  "page": "https://freesound.org/people/KJ_Lolli/sounds/521731/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "attack_ms": 51.8,
+  "peak_ms": 51.8,
+  "length": 0.409
+ },
+ {
+  "file": "sfx/hype-slash-3.wav",
+  "role": "slash",
+  "title": "Sword Contact (with swipe)",
+  "author": "ultraaxvii",
+  "page": "https://freesound.org/people/ultraaxvii/sounds/591155/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "attack_ms": 218.4,
+  "peak_ms": 218.4,
+  "length": 0.585
+ },
+ {
+  "file": "sfx/hype-stomp-l-2.wav",
+  "role": "stomp-l",
+  "title": "Big robot footstep 004",
+  "author": "AudioPapkin",
+  "page": "https://freesound.org/people/AudioPapkin/sounds/813055/",
+  "licence": "CC0 1.0",
+  "onset_ms": 0.42,
+  "attack_ms": 16.8,
+  "peak_ms": 16.8,
+  "length": 0.816
+ },
+ {
+  "file": "sfx/hype-stomp-r-3.wav",
+  "role": "stomp-r",
+  "title": "Robot Foodstep Layer 3",
+  "author": "CAT-FOX_ALEX",
+  "page": "https://freesound.org/people/CAT-FOX_ALEX/sounds/879288/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "attack_ms": 6.8,
+  "peak_ms": 6.8,
+  "length": 0.409
+ },
+ {
+  "file": "sfx/hype-whoosh-1.wav",
+  "role": "whoosh",
+  "title": "Deep whosh - Short",
+  "author": "Khrinx",
+  "page": "https://freesound.org/people/Khrinx/sounds/523978/",
+  "licence": "CC0 1.0",
+  "onset_ms": 32.0,
+  "attack_ms": 530.7,
+  "peak_ms": 530.7,
+  "length": 1.6
+ },
+ {
+  "file": "sfx/hype-whoosh-2.wav",
+  "role": "whoosh",
+  "title": "Sfx Whoosh Deep Vent 1 7",
+  "author": "Sheyvan",
+  "page": "https://freesound.org/people/Sheyvan/sounds/569427/",
+  "licence": "CC0 1.0",
+  "onset_ms": 40.25,
+  "attack_ms": 254.2,
+  "peak_ms": 254.2,
+  "length": 1.6
+ },
+ {
+  "file": "sfx/hype-whoosh-3.wav",
+  "role": "whoosh",
+  "title": "Dark Whoosh",
+  "author": "The-Sacha-Rush",
+  "page": "https://freesound.org/people/The-Sacha-Rush/sounds/657795/",
+  "licence": "CC0 1.0",
+  "onset_ms": 41.96,
+  "attack_ms": 645.9,
+  "peak_ms": 645.9,
+  "length": 1.42
+ },
+ {
+  "file": "sfx/hype-shimmer-1.wav",
+  "role": "shimmer",
+  "title": "cymbal-reversed-glassy-resonance.wav",
+  "author": "burnttoys",
+  "page": "https://freesound.org/people/burnttoys/sounds/9523/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1423.96,
+  "attack_ms": 2412.0,
+  "peak_ms": 2412.0,
+  "length": 2.82
+ },
+ {
+  "file": "sfx/hype-storm-1.wav",
+  "role": "storm",
+  "title": "Typewriter Typing 04 + TypingFast.wav",
+  "author": "nvmbky + joseserrano555",
+  "page": "https://freesound.org/people/nvmbky/sounds/801121/ + https://freesound.org/people/joseserrano555/sounds/547651/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "attack_ms": 4570.0,
+  "peak_ms": 4570.0,
+  "length": 5.1
+ }
+]

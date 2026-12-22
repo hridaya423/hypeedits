@@ -1,0 +1,1445 @@
+[
+ {
+  "id": "w01",
+  "file": "clips/w01-eclipse-diamond-ring.mp4",
+  "what": "Total solar eclipse, diamond-ring flash bursting off the black moon",
+  "tags": [
+   "eclipse",
+   "sun",
+   "moon",
+   "ring",
+   "flare",
+   "burst"
+  ],
+  "source_url": "https://images.nasa.gov/details/TIME%20WARP%20TOTAL%20SOLAR%20ECLIPSE%20TIMELAPSE_HD",
+  "licence": "Public domain (US government work, NASA)",
+  "credit": "NASA",
+  "best_frame": 12,
+  "circle": [
+   0.5,
+   0.5,
+   0.245
+  ],
+  "dark": true,
+  "motion": "burst",
+  "rating": 5
+ },
+ {
+  "id": "w02",
+  "file": "clips/w02-eclipse-corona.mp4",
+  "what": "Black moon disc with white corona and pink prominences",
+  "tags": [
+   "eclipse",
+   "corona",
+   "moon",
+   "circle"
+  ],
+  "source_url": "https://images.nasa.gov/details/TIME%20WARP%20TOTAL%20SOLAR%20ECLIPSE%20TIMELAPSE_HD",
+  "licence": "Public domain (US government work, NASA)",
+  "credit": "NASA",
+  "best_frame": 2,
+  "circle": [
+   0.5,
+   0.5,
+   0.265
+  ],
+  "dark": true,
+  "motion": "still",
+  "rating": 4
+ },
+ {
+  "id": "w03",
+  "file": "clips/w03-sun-disk.mp4",
+  "what": "Boiling orange sun disc on black",
+  "tags": [
+   "sun",
+   "boil",
+   "plasma",
+   "disc"
+  ],
+  "source_url": "https://images.nasa.gov/details/GSFC_20160426_SDO_m12224_SolarFlare_4K",
+  "licence": "Public domain (US government work, NASA)",
+  "credit": "NASA Goddard / SDO",
+  "best_frame": 2,
+  "circle": [
+   0.5,
+   0.5,
+   0.24
+  ],
+  "dark": true,
+  "motion": "spin",
+  "rating": 4
+ },
+ {
+  "id": "w04",
+  "file": "clips/w04-solar-flare.mp4",
+  "what": "Solar limb with flare flashing and plasma loops erupting",
+  "tags": [
+   "sun",
+   "flare",
+   "erupt",
+   "plasma"
+  ],
+  "source_url": "https://images.nasa.gov/details/GSFC_20160426_SDO_m12224_SolarFlare_4K",
+  "licence": "Public domain (US government work, NASA)",
+  "credit": "NASA Goddard / SDO",
+  "best_frame": 2,
+  "circle": null,
+  "dark": true,
+  "motion": "burst",
+  "rating": 4
+ },
+ {
+  "id": "w05",
+  "file": "clips/w05-earth-disc.mp4",
+  "what": "Full Earth disc centred on black",
+  "tags": [
+   "earth",
+   "planet",
+   "globe",
+   "spin"
+  ],
+  "source_url": "https://images.nasa.gov/details/GSFC_20170822_Total_m12690_Eclipse",
+  "licence": "Public domain (US government work, NASA)",
+  "credit": "NASA Goddard / DSCOVR EPIC",
+  "best_frame": 2,
+  "circle": [
+   0.5,
+   0.53,
+   0.32
+  ],
+  "dark": true,
+  "motion": "still",
+  "rating": 4
+ },
+ {
+  "id": "w06",
+  "file": "clips/w06-engine-ignition.mp4",
+  "what": "RS-25 rocket engine igniting on test stand, fire floods the flame trench",
+  "tags": [
+   "ignite",
+   "fire",
+   "burst",
+   "rocket",
+   "engine"
+  ],
+  "source_url": "https://images.nasa.gov/details/SSC_2021-12-15_RS-25_Engine_Test",
+  "licence": "Public domain (US government work, NASA)",
+  "credit": "NASA Stennis",
+  "best_frame": 12,
+  "circle": null,
+  "dark": true,
+  "motion": "burst",
+  "rating": 5
+ },
+ {
+  "id": "w08",
+  "file": "clips/w08-laser-guide-star.mp4",
+  "what": "Telescope fires an orange laser beam into the starry sky",
+  "tags": [
+   "laser",
+   "telescope",
+   "strike",
+   "sky",
+   "stars"
+  ],
+  "source_url": "https://www.eso.org/public/videos/paotrailer-notext/",
+  "licence": "CC BY 4.0",
+  "credit": "ESO",
+  "best_frame": 2,
+  "circle": null,
+  "dark": true,
+  "motion": "up",
+  "rating": 5
+ },
+ {
+  "id": "w09",
+  "file": "clips/w09-telescope-dome-night.mp4",
+  "what": "Telescope enclosure silhouette turning under the Milky Way",
+  "tags": [
+   "telescope",
+   "dome",
+   "stars",
+   "turn"
+  ],
+  "source_url": "https://www.eso.org/public/videos/paotrailer-notext/",
+  "licence": "CC BY 4.0",
+  "credit": "ESO",
+  "best_frame": 2,
+  "circle": null,
+  "dark": true,
+  "motion": "spin",
+  "rating": 3
+ },
+ {
+  "id": "w10",
+  "file": "clips/w10-radio-dishes-night.mp4",
+  "what": "Array of radio dishes slewing under the night sky",
+  "tags": [
+   "dish",
+   "antenna",
+   "turn",
+   "radio",
+   "stars"
+  ],
+  "source_url": "https://www.eso.org/public/videos/almatrailer-notext/",
+  "licence": "CC BY 4.0",
+  "credit": "ESO / ALMA",
+  "best_frame": 2,
+  "circle": null,
+  "dark": true,
+  "motion": "spin",
+  "rating": 4
+ },
+ {
+  "id": "w11",
+  "file": "clips/w11-spiral-galaxies.mp4",
+  "what": "Interacting spiral galaxies in red and blue",
+  "tags": [
+   "galaxy",
+   "spiral",
+   "spin",
+   "space"
+  ],
+  "source_url": "https://www.eso.org/public/videos/almatrailer-notext/",
+  "licence": "CC BY 4.0",
+  "credit": "ESO / ALMA",
+  "best_frame": 2,
+  "circle": null,
+  "dark": true,
+  "motion": "in",
+  "rating": 4
+ },
+ {
+  "id": "w12",
+  "file": "clips/w12-galaxy-face-on.mp4",
+  "what": "Face-on spiral galaxy glowing on black",
+  "tags": [
+   "galaxy",
+   "spiral",
+   "stars",
+   "zoom"
+  ],
+  "source_url": "https://www.eso.org/public/videos/eso2110a/",
+  "licence": "CC BY 4.0",
+  "credit": "ESO",
+  "best_frame": 2,
+  "circle": [
+   0.5,
+   0.5,
+   0.28
+  ],
+  "dark": true,
+  "motion": "in",
+  "rating": 4
+ },
+ {
+  "id": "w13",
+  "file": "clips/w13-black-hole-disc.mp4",
+  "what": "Black hole with lensed accretion ring (visualisation)",
+  "tags": [
+   "blackhole",
+   "ring",
+   "disc",
+   "spin"
+  ],
+  "source_url": "https://images.nasa.gov/details/JPL-20250409-NUSTARf-0001-Hunting_Hidden_Black_Holes_2160cc",
+  "licence": "Public domain (US government work, NASA)",
+  "credit": "NASA/JPL-Caltech",
+  "best_frame": 2,
+  "circle": [
+   0.5,
+   0.52,
+   0.18
+  ],
+  "dark": true,
+  "motion": "spin",
+  "rating": 5
+ },
+ {
+  "id": "w14",
+  "file": "clips/w14-black-hole-whirl.mp4",
+  "what": "White accretion disc whirling round a black sphere (visualisation)",
+  "tags": [
+   "blackhole",
+   "disc",
+   "whirl",
+   "spin"
+  ],
+  "source_url": "https://images.nasa.gov/details/JPL-20250409-NUSTARf-0001-Hunting_Hidden_Black_Holes_2160cc",
+  "licence": "Public domain (US government work, NASA)",
+  "credit": "NASA/JPL-Caltech",
+  "best_frame": 2,
+  "circle": [
+   0.5,
+   0.47,
+   0.14
+  ],
+  "dark": true,
+  "motion": "spin",
+  "rating": 5
+ },
+ {
+  "id": "w15",
+  "file": "clips/w15-booster-landing.mp4",
+  "what": "Rocket booster descends on its flame and lands in a burst of dust",
+  "tags": [
+   "rocket",
+   "land",
+   "descend",
+   "fire"
+  ],
+  "source_url": "https://commons.wikimedia.org/wiki/File:Falcon_9_Flight_99_first_stage_landing_(KSC-20201121-MH-MAT01-0001).webm",
+  "licence": "Public domain (NASA, per Commons file page)",
+  "credit": "NASA (Wikimedia Commons)",
+  "best_frame": 2,
+  "circle": null,
+  "dark": false,
+  "motion": "down",
+  "rating": 5
+ },
+ {
+  "id": "w16",
+  "file": "clips/w16-microgravity-fireball.mp4",
+  "what": "Spherical flame blazing then breaking into glowing sparks on black",
+  "tags": [
+   "flame",
+   "sphere",
+   "ignite",
+   "sparks"
+  ],
+  "source_url": "https://images.nasa.gov/details/jsc2021m000185_Cool_Flames_Created_Aboard_International_Space_Station",
+  "licence": "Public domain (US government work, NASA)",
+  "credit": "NASA",
+  "best_frame": 3,
+  "circle": [
+   0.5,
+   0.47,
+   0.09
+  ],
+  "dark": true,
+  "motion": "burst",
+  "rating": 4
+ },
+ {
+  "id": "w17",
+  "file": "clips/w17-blue-flame-bowl.mp4",
+  "what": "Blue microgravity flame flips and spins on black",
+  "tags": [
+   "flame",
+   "blue",
+   "spin",
+   "burn"
+  ],
+  "source_url": "https://images.nasa.gov/details/SoFIE-GEL",
+  "licence": "Public domain (US government work, NASA)",
+  "credit": "NASA",
+  "best_frame": 6,
+  "circle": [
+   0.5,
+   0.45,
+   0.2
+  ],
+  "dark": true,
+  "motion": "spin",
+  "rating": 4
+ },
+ {
+  "id": "w18",
+  "file": "clips/w18-planet-impact.mp4",
+  "what": "Simulated giant impact: a world smashes into the young Earth",
+  "tags": [
+   "planet",
+   "collide",
+   "impact",
+   "burst"
+  ],
+  "source_url": "https://images.nasa.gov/details/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p",
+  "licence": "Public domain (US government work, NASA)",
+  "credit": "NASA Ames / Durham University",
+  "best_frame": 8,
+  "circle": null,
+  "dark": true,
+  "motion": "burst",
+  "rating": 5
+ },
+ {
+  "id": "w19",
+  "file": "clips/w19-debris-stream.mp4",
+  "what": "Molten debris tail whips off a glowing planet (simulation)",
+  "tags": [
+   "planet",
+   "debris",
+   "stretch",
+   "fling"
+  ],
+  "source_url": "https://images.nasa.gov/details/ARC-20221004-AAV3443-MoonOrigin-Social-NASAWeb-1080p",
+  "licence": "Public domain (US government work, NASA)",
+  "credit": "NASA Ames / Durham University",
+  "best_frame": 8,
+  "circle": null,
+  "dark": true,
+  "motion": "spin",
+  "rating": 4
+ },
+ {
+  "id": "w20",
+  "file": "clips/w20-capsule-cover-jettison.mp4",
+  "what": "High-speed black and white: capsule cover blasts off, netting and cords flying",
+  "tags": [
+   "burst",
+   "deploy",
+   "eject",
+   "capsule"
+  ],
+  "source_url": "https://images.nasa.gov/details/High%20Speed%20of%20FBC%20Deployment",
+  "licence": "Public domain (US government work, NASA)",
+  "credit": "NASA Glenn",
+  "best_frame": 6,
+  "circle": null,
+  "dark": true,
+  "motion": "up",
+  "rating": 4
+ },
+ {
+  "id": "w21",
+  "file": "clips/w21-friction-weld-ring.mp4",
+  "what": "Welding head working round a huge aluminium ring",
+  "tags": [
+   "weld",
+   "machine",
+   "ring",
+   "spindle",
+   "rotate"
+  ],
+  "source_url": "https://images.nasa.gov/details/MAF_20210209_Artemis%20III%20ORION%20PV1%20Weld",
+  "licence": "Public domain (US government work, NASA)",
+  "credit": "NASA Michoud",
+  "best_frame": 2,
+  "circle": null,
+  "dark": false,
+  "motion": "spin",
+  "rating": 3
+ },
+ {
+  "id": "w22",
+  "file": "clips/w22-weld-head-macro.mp4",
+  "what": "Robotic weld head tracking along a numbered metal ring",
+  "tags": [
+   "weld",
+   "robot",
+   "tool",
+   "machine"
+  ],
+  "source_url": "https://images.nasa.gov/details/MAF_20210209_Artemis%20III%20ORION%20PV1%20Weld",
+  "licence": "Public domain (US government work, NASA)",
+  "credit": "NASA Michoud",
+  "best_frame": 2,
+  "circle": null,
+  "dark": false,
+  "motion": "left",
+  "rating": 3
+ },
+ {
+  "id": "w23",
+  "file": "clips/w23-weld-line-robot.mp4",
+  "what": "Automated welding fixture, long row of clamps",
+  "tags": [
+   "weld",
+   "fixture",
+   "machine",
+   "factory"
+  ],
+  "source_url": "https://images.nasa.gov/details/20250801_Orion_ArtV-FinalWeld_VoY",
+  "licence": "Public domain (US government work, NASA)",
+  "credit": "NASA Michoud",
+  "best_frame": 2,
+  "circle": null,
+  "dark": false,
+  "motion": "right",
+  "rating": 3
+ },
+ {
+  "id": "w24",
+  "file": "clips/w24-rotor-vortex-sim.mp4",
+  "what": "Supercomputer flow simulation: rainbow vortex churning under a rotor ring",
+  "tags": [
+   "vortex",
+   "simulation",
+   "swirl",
+   "data"
+  ],
+  "source_url": "https://images.nasa.gov/details/NHQ20201221ARMD",
+  "licence": "Public domain (US government work, NASA)",
+  "credit": "NASA Ames",
+  "best_frame": 4,
+  "circle": null,
+  "dark": false,
+  "motion": "spin",
+  "rating": 3
+ },
+ {
+  "id": "w25",
+  "file": "clips/w25-plume-sim.mp4",
+  "what": "Fiery particle plume erupting along a nozzle (flow simulation)",
+  "tags": [
+   "plume",
+   "particles",
+   "burst",
+   "simulation"
+  ],
+  "source_url": "https://images.nasa.gov/details/NHQ20201221ARMD",
+  "licence": "Public domain (US government work, NASA)",
+  "credit": "NASA Ames",
+  "best_frame": 4,
+  "circle": null,
+  "dark": false,
+  "motion": "left",
+  "rating": 3
+ },
+ {
+  "id": "w27",
+  "file": "clips/w27-sparkler-burst.mp4",
+  "what": "Sparklers erupting into a star of sparks in the dark",
+  "tags": [
+   "sparks",
+   "burst",
+   "ignite",
+   "hands"
+  ],
+  "source_url": "https://cdn.coverr.co/videos/coverr-lighting-up-a-sparkler-6510/1080p.mp4",
+  "licence": "Coverr License (free, https://coverr.co/license)",
+  "credit": "Coverr",
+  "best_frame": 2,
+  "circle": [
+   0.5,
+   0.55,
+   0.2
+  ],
+  "dark": true,
+  "motion": "burst",
+  "rating": 4
+ },
+ {
+  "id": "w28",
+  "file": "clips/w28-crowd-crossing.mp4",
+  "what": "Crowd streaming over a zebra crossing seen from above",
+  "tags": [
+   "crowd",
+   "walk",
+   "crossing",
+   "city"
+  ],
+  "source_url": "https://cdn.coverr.co/videos/coverr-people-crossing-the-street-on-gedinimo-avenue-5358/1080p.mp4",
+  "licence": "Coverr License (free, https://coverr.co/license)",
+  "credit": "Coverr",
+  "best_frame": 2,
+  "circle": null,
+  "dark": false,
+  "motion": "left",
+  "rating": 3
+ },
+ {
+  "id": "w29",
+  "file": "clips/w29-tunnel-exit-arch.mp4",
+  "what": "Cars racing out of a dark tunnel into a bright round arch",
+  "tags": [
+   "tunnel",
+   "exit",
+   "rush",
+   "cars",
+   "arch"
+  ],
+  "source_url": "https://mixkit.co/free-stock-video/driving-in-a-dark-tunnel-2026/",
+  "licence": "Mixkit Stock Video Free License",
+  "credit": "Mixkit",
+  "best_frame": 2,
+  "circle": [
+   0.5,
+   0.62,
+   0.2
+  ],
+  "dark": true,
+  "motion": "in",
+  "rating": 5
+ },
+ {
+  "id": "w30",
+  "file": "clips/w30-moto-tunnel.mp4",
+  "what": "Motorbike tearing through an orange tunnel, helmet in frame",
+  "tags": [
+   "tunnel",
+   "speed",
+   "rush",
+   "motorbike"
+  ],
+  "source_url": "https://mixkit.co/free-stock-video/motorbike-racing-through-tunnels-4136/",
+  "licence": "Mixkit Stock Video Free License",
+  "credit": "Mixkit",
+  "best_frame": 2,
+  "circle": null,
+  "dark": true,
+  "motion": "in",
+  "rating": 5
+ },
+ {
+  "id": "w31",
+  "file": "clips/w31-moto-burst-to-daylight.mp4",
+  "what": "Motorbike bursts out of the tunnel into white daylight",
+  "tags": [
+   "tunnel",
+   "burst",
+   "exit",
+   "speed",
+   "light"
+  ],
+  "source_url": "https://mixkit.co/free-stock-video/motorbike-racing-through-tunnels-4136/",
+  "licence": "Mixkit Stock Video Free License",
+  "credit": "Mixkit",
+  "best_frame": 8,
+  "circle": [
+   0.55,
+   0.4,
+   0.15
+  ],
+  "dark": false,
+  "motion": "in",
+  "rating": 5
+ },
+ {
+  "id": "w32",
+  "file": "clips/w32-night-drive-hyperlapse.mp4",
+  "what": "Hyperlapse driving a night road, vanishing point centred",
+  "tags": [
+   "drive",
+   "hyperlapse",
+   "road",
+   "lights",
+   "rush"
+  ],
+  "source_url": "https://mixkit.co/free-stock-video/driving-through-a-night-city-42038/",
+  "licence": "Mixkit Stock Video Free License",
+  "credit": "Mixkit",
+  "best_frame": 2,
+  "circle": null,
+  "dark": true,
+  "motion": "in",
+  "rating": 5
+ },
+ {
+  "id": "w33",
+  "file": "clips/w33-dashboard-night-rush.mp4",
+  "what": "Night traffic rushing at the windscreen over a lit dashboard",
+  "tags": [
+   "drive",
+   "hyperlapse",
+   "car",
+   "city"
+  ],
+  "source_url": "https://mixkit.co/free-stock-video/view-from-inside-a-car-in-night-traffic-42039/",
+  "licence": "Mixkit Stock Video Free License",
+  "credit": "Mixkit",
+  "best_frame": 2,
+  "circle": null,
+  "dark": true,
+  "motion": "in",
+  "rating": 4
+ },
+ {
+  "id": "w34",
+  "file": "clips/w34-roundabout-from-above.mp4",
+  "what": "Night roundabout from straight above, a ring of lights",
+  "tags": [
+   "roundabout",
+   "circle",
+   "traffic",
+   "aerial",
+   "spin"
+  ],
+  "source_url": "https://mixkit.co/free-stock-video/top-view-of-the-traffic-around-a-roundabout-50998/",
+  "licence": "Mixkit Stock Video Free License",
+  "credit": "Mixkit",
+  "best_frame": 2,
+  "circle": [
+   0.5,
+   0.5,
+   0.2
+  ],
+  "dark": true,
+  "motion": "spin",
+  "rating": 4
+ },
+ {
+  "id": "w35",
+  "file": "clips/w35-junction-light-trails.mp4",
+  "what": "Lit highway junction from above with traffic streaming round",
+  "tags": [
+   "highway",
+   "junction",
+   "traffic",
+   "aerial",
+   "trails"
+  ],
+  "source_url": "https://mixkit.co/free-stock-video/traffic-of-a-roundabout-during-one-night-42040/",
+  "licence": "Mixkit Stock Video Free License",
+  "credit": "Mixkit",
+  "best_frame": 2,
+  "circle": [
+   0.5,
+   0.5,
+   0.22
+  ],
+  "dark": true,
+  "motion": "spin",
+  "rating": 5
+ },
+ {
+  "id": "w36",
+  "file": "clips/w36-city-grid-night.mp4",
+  "what": "Vast city grid glittering at night from high above",
+  "tags": [
+   "city",
+   "grid",
+   "night",
+   "aerial",
+   "lights"
+  ],
+  "source_url": "https://mixkit.co/free-stock-video/aerial-view-of-the-nightlife-of-a-huge-city-42041/",
+  "licence": "Mixkit Stock Video Free License",
+  "credit": "Mixkit",
+  "best_frame": 2,
+  "circle": null,
+  "dark": true,
+  "motion": "in",
+  "rating": 4
+ },
+ {
+  "id": "w37",
+  "file": "clips/w37-shibuya-scramble.mp4",
+  "what": "Huge crowd flooding a scramble crossing",
+  "tags": [
+   "crowd",
+   "crossing",
+   "swarm",
+   "city",
+   "walk"
+  ],
+  "source_url": "https://mixkit.co/free-stock-video/crowds-of-people-cross-a-street-junction-4401/",
+  "licence": "Mixkit Stock Video Free License",
+  "credit": "Mixkit",
+  "best_frame": 2,
+  "circle": null,
+  "dark": false,
+  "motion": "burst",
+  "rating": 4
+ },
+ {
+  "id": "w38",
+  "file": "clips/w38-plane-window-clouds.mp4",
+  "what": "Jet window: engine and wing over a sea of cloud",
+  "tags": [
+   "plane",
+   "jet",
+   "clouds",
+   "fly",
+   "window"
+  ],
+  "source_url": "https://mixkit.co/free-stock-video/sky-through-a-plane-window-4368/",
+  "licence": "Mixkit Stock Video Free License",
+  "credit": "Mixkit",
+  "best_frame": 2,
+  "circle": null,
+  "dark": false,
+  "motion": "in",
+  "rating": 3
+ },
+ {
+  "id": "w39",
+  "file": "clips/w39-clouds-boiling.mp4",
+  "what": "Cumulus towers churning in time-lapse",
+  "tags": [
+   "clouds",
+   "timelapse",
+   "billow",
+   "sky"
+  ],
+  "source_url": "https://mixkit.co/free-stock-video/white-clouds-moving-across-a-clear-blue-sky-quickly-51105/",
+  "licence": "Mixkit Stock Video Free License",
+  "credit": "Mixkit",
+  "best_frame": 2,
+  "circle": null,
+  "dark": false,
+  "motion": "up",
+  "rating": 3
+ },
+ {
+  "id": "w40",
+  "file": "clips/w40-spark-fountain.mp4",
+  "what": "Golden spark fountain shooting up on black",
+  "tags": [
+   "sparks",
+   "shower",
+   "burst",
+   "fire"
+  ],
+  "source_url": "https://mixkit.co/free-stock-video/white-and-yellow-sparks-from-fireworks-683/",
+  "licence": "Mixkit Stock Video Free License",
+  "credit": "Mixkit",
+  "best_frame": 2,
+  "circle": null,
+  "dark": true,
+  "motion": "up",
+  "rating": 4
+ },
+ {
+  "id": "w41",
+  "file": "clips/w41-fireworks-burst.mp4",
+  "what": "Golden fireworks bursting across the whole black frame",
+  "tags": [
+   "fireworks",
+   "burst",
+   "explode",
+   "sparks"
+  ],
+  "source_url": "https://mixkit.co/free-stock-video/fireworks-at-night-sky-4064/",
+  "licence": "Mixkit Stock Video Free License",
+  "credit": "Mixkit",
+  "best_frame": 2,
+  "circle": null,
+  "dark": true,
+  "motion": "burst",
+  "rating": 5
+ },
+ {
+  "id": "w42",
+  "file": "clips/w42-firework-over-crowd.mp4",
+  "what": "Giant white firework flaring over silhouetted beach crowd",
+  "tags": [
+   "fireworks",
+   "flare",
+   "crowd",
+   "silhouette"
+  ],
+  "source_url": "https://mixkit.co/free-stock-video/fireworks-illuminating-the-beach-sky-4157/",
+  "licence": "Mixkit Stock Video Free License",
+  "credit": "Mixkit",
+  "best_frame": 2,
+  "circle": [
+   0.57,
+   0.25,
+   0.15
+  ],
+  "dark": true,
+  "motion": "burst",
+  "rating": 4
+ },
+ {
+  "id": "w43",
+  "file": "clips/w43-ink-bloom-circle.mp4",
+  "what": "Black ink blooming into a fuzzy disc on white",
+  "tags": [
+   "ink",
+   "bloom",
+   "spread",
+   "circle"
+  ],
+  "source_url": "https://mixkit.co/free-stock-video/single-black-splatter-470/",
+  "licence": "Mixkit Stock Video Free License",
+  "credit": "Mixkit",
+  "best_frame": 8,
+  "circle": [
+   0.5,
+   0.52,
+   0.25
+  ],
+  "dark": false,
+  "motion": "burst",
+  "rating": 5
+ },
+ {
+  "id": "w44",
+  "file": "clips/w44-ink-splat.mp4",
+  "what": "Black ink drops bursting outward on white",
+  "tags": [
+   "ink",
+   "splat",
+   "spread",
+   "burst"
+  ],
+  "source_url": "https://mixkit.co/free-stock-video/black-ink-splashing-505/",
+  "licence": "Mixkit Stock Video Free License",
+  "credit": "Mixkit",
+  "best_frame": 8,
+  "circle": null,
+  "dark": false,
+  "motion": "burst",
+  "rating": 4
+ },
+ {
+  "id": "w45",
+  "file": "clips/w45-ink-mirror-bloom.mp4",
+  "what": "Symmetrical ink blot exploding until the frame goes black",
+  "tags": [
+   "ink",
+   "bloom",
+   "symmetry",
+   "black",
+   "wipe"
+  ],
+  "source_url": "https://mixkit.co/free-stock-video/black-ink-on-white-background-489/",
+  "licence": "Mixkit Stock Video Free License",
+  "credit": "Mixkit",
+  "best_frame": 6,
+  "circle": null,
+  "dark": false,
+  "motion": "out",
+  "rating": 4
+ },
+ {
+  "id": "w46",
+  "file": "clips/w46-water-splash.mp4",
+  "what": "Drops striking water, splash crowns",
+  "tags": [
+   "water",
+   "drop",
+   "splash",
+   "crown"
+  ],
+  "source_url": "https://mixkit.co/free-stock-video/water-drops-creating-ripples-106/",
+  "licence": "Mixkit Stock Video Free License",
+  "credit": "Mixkit",
+  "best_frame": 2,
+  "circle": null,
+  "dark": false,
+  "motion": "burst",
+  "rating": 3
+ },
+ {
+  "id": "w47",
+  "file": "clips/w47-code-scroll-dark.mp4",
+  "what": "Macro of code typing in the dark (editor autocomplete visible)",
+  "tags": [
+   "code",
+   "scroll",
+   "type",
+   "screen"
+  ],
+  "source_url": "https://mixkit.co/free-stock-video/software-developer-working-on-code-screen-close-up-1728/",
+  "licence": "Mixkit Stock Video Free License",
+  "credit": "Mixkit",
+  "best_frame": 2,
+  "circle": null,
+  "dark": true,
+  "motion": "up",
+  "rating": 3
+ },
+ {
+  "id": "w48",
+  "file": "clips/w48-eye-blink.mp4",
+  "what": "Macro human eye with screen reflection, blinking",
+  "tags": [
+   "eye",
+   "iris",
+   "blink",
+   "look"
+  ],
+  "source_url": "https://mixkit.co/free-stock-video/eye-of-a-woman-looking-at-a-tablet-41180/",
+  "licence": "Mixkit Stock Video Free License",
+  "credit": "Mixkit",
+  "best_frame": 2,
+  "circle": [
+   0.53,
+   0.48,
+   0.09
+  ],
+  "dark": false,
+  "motion": "still",
+  "rating": 4
+ },
+ {
+  "id": "w49",
+  "file": "clips/w49-milky-way.mp4",
+  "what": "Dense Milky Way star field",
+  "tags": [
+   "stars",
+   "galaxy",
+   "milkyway",
+   "sky"
+  ],
+  "source_url": "https://mixkit.co/free-stock-video/stars-in-space-background-1610/",
+  "licence": "Mixkit Stock Video Free License",
+  "credit": "Mixkit",
+  "best_frame": 2,
+  "circle": null,
+  "dark": true,
+  "motion": "left",
+  "rating": 3
+ },
+ {
+  "id": "w50",
+  "file": "clips/w50-highway-rush.mp4",
+  "what": "Empty highway curve rushing into the low sun",
+  "tags": [
+   "highway",
+   "road",
+   "drive",
+   "speed",
+   "sun"
+  ],
+  "source_url": "https://mixkit.co/free-stock-video/gliding-along-a-quiet-asphalt-road-at-dawn-the-soft-52452/",
+  "licence": "Mixkit Stock Video Free License",
+  "credit": "Mixkit",
+  "best_frame": 2,
+  "circle": null,
+  "dark": false,
+  "motion": "in",
+  "rating": 3
+ },
+ {
+  "id": "w51",
+  "file": "clips/w51-mars-parachute-bloom.mp4",
+  "what": "Red and white parachute snaps open into a disc above Mars lander",
+  "tags": [
+   "parachute",
+   "open",
+   "inflate",
+   "burst",
+   "mars",
+   "lander"
+  ],
+  "source_url": "https://images.nasa.gov/details/JPL-20210222-M2020f-0001-Perseverance%20Rover%E2%80%99s%20Descent%20and%20Touchdown%20on%20Mars",
+  "licence": "Public domain (US government work, NASA)",
+  "credit": "NASA/JPL-Caltech",
+  "best_frame": 20,
+  "circle": [
+   0.51,
+   0.52,
+   0.17
+  ],
+  "dark": false,
+  "motion": "burst",
+  "rating": 5
+ },
+ {
+  "id": "w52",
+  "file": "clips/w52-mars-parachute-disc.mp4",
+  "what": "Round striped parachute canopy turning, seen from the descending craft",
+  "tags": [
+   "parachute",
+   "circle",
+   "spin",
+   "mars",
+   "descent"
+  ],
+  "source_url": "https://images.nasa.gov/details/JPL-20210222-M2020f-0001-Perseverance%20Rover%E2%80%99s%20Descent%20and%20Touchdown%20on%20Mars",
+  "licence": "Public domain (US government work, NASA)",
+  "credit": "NASA/JPL-Caltech",
+  "best_frame": 2,
+  "circle": [
+   0.45,
+   0.55,
+   0.25
+  ],
+  "dark": false,
+  "motion": "spin",
+  "rating": 5
+ },
+ {
+  "id": "w53",
+  "file": "clips/w53-star-transit-planet.mp4",
+  "what": "Blazing star disc with a black planet crossing it (artist animation)",
+  "tags": [
+   "star",
+   "sun",
+   "planet",
+   "transit",
+   "circle"
+  ],
+  "source_url": "https://www.eso.org/public/videos/eso1502a/",
+  "licence": "CC BY 4.0",
+  "credit": "ESO",
+  "best_frame": 2,
+  "circle": [
+   0.5,
+   0.5,
+   0.35
+  ],
+  "dark": true,
+  "motion": "right",
+  "rating": 4
+ },
+ {
+  "id": "w54",
+  "file": "clips/w54-star-trails-observatory.mp4",
+  "what": "Star trails wheeling over a telescope array with coloured lights",
+  "tags": [
+   "star",
+   "trails",
+   "turn",
+   "night",
+   "telescope"
+  ],
+  "source_url": "https://www.eso.org/public/videos/eso1502a/",
+  "licence": "CC BY 4.0",
+  "credit": "ESO",
+  "best_frame": 2,
+  "circle": null,
+  "dark": true,
+  "motion": "spin",
+  "rating": 4
+ },
+ {
+  "id": "w55",
+  "file": "clips/w55-telescope-structure.mp4",
+  "what": "Giant telescope mount swinging inside its dome",
+  "tags": [
+   "telescope",
+   "machine",
+   "rotate",
+   "structure"
+  ],
+  "source_url": "https://www.eso.org/public/videos/paotrailer-notext/",
+  "licence": "CC BY 4.0",
+  "credit": "ESO",
+  "best_frame": 2,
+  "circle": null,
+  "dark": false,
+  "motion": "spin",
+  "rating": 3
+ },
+ {
+  "id": "w56",
+  "file": "clips/w56-server-aisle.mp4",
+  "what": "Aisle of open supercomputer racks dense with cables",
+  "tags": [
+   "server",
+   "rack",
+   "datacenter",
+   "corridor"
+  ],
+  "source_url": "https://images.nasa.gov/details/ARC-20190821-AAV3214-ModularSupercomputer-BRollResource-NASAWeb",
+  "licence": "Public domain (US government work, NASA)",
+  "credit": "NASA Ames",
+  "best_frame": 2,
+  "circle": null,
+  "dark": false,
+  "motion": "in",
+  "rating": 4
+ },
+ {
+  "id": "w57",
+  "file": "clips/w57-server-wall.mp4",
+  "what": "Wall of supercomputer racks, hundreds of cables",
+  "tags": [
+   "server",
+   "rack",
+   "wall",
+   "supercomputer"
+  ],
+  "source_url": "https://images.nasa.gov/details/ARC-20190821-AAV3214-ModularSupercomputer-BRollResource-NASAWeb",
+  "licence": "Public domain (US government work, NASA)",
+  "credit": "NASA Ames",
+  "best_frame": 2,
+  "circle": null,
+  "dark": false,
+  "motion": "left",
+  "rating": 4
+ },
+ {
+  "id": "w58",
+  "file": "clips/w58-cable-run.mp4",
+  "what": "Close run of teal and black data cables",
+  "tags": [
+   "cables",
+   "fibre",
+   "data",
+   "server"
+  ],
+  "source_url": "https://images.nasa.gov/details/ARC-20190821-AAV3214-ModularSupercomputer-BRollResource-NASAWeb",
+  "licence": "Public domain (US government work, NASA)",
+  "credit": "NASA Ames",
+  "best_frame": 2,
+  "circle": null,
+  "dark": false,
+  "motion": "in",
+  "rating": 3
+ },
+ {
+  "id": "w59",
+  "file": "clips/w59-motherboard.mp4",
+  "what": "Compute blade: processors, memory sticks and copper heat pipes",
+  "tags": [
+   "circuit",
+   "board",
+   "chip",
+   "processor",
+   "macro"
+  ],
+  "source_url": "https://images.nasa.gov/details/ARC-20190821-AAV3214-ModularSupercomputer-BRollResource-NASAWeb",
+  "licence": "Public domain (US government work, NASA)",
+  "credit": "NASA Ames",
+  "best_frame": 2,
+  "circle": null,
+  "dark": false,
+  "motion": "still",
+  "rating": 4
+ },
+ {
+  "id": "w60",
+  "file": "clips/w60-board-macro-focus.mp4",
+  "what": "Macro across a compute board with shifting focus",
+  "tags": [
+   "circuit",
+   "board",
+   "chip",
+   "macro",
+   "focus"
+  ],
+  "source_url": "https://images.nasa.gov/details/ARC-20190821-AAV3214-ModularSupercomputer-BRollResource-NASAWeb",
+  "licence": "Public domain (US government work, NASA)",
+  "credit": "NASA Ames",
+  "best_frame": 2,
+  "circle": null,
+  "dark": false,
+  "motion": "in",
+  "rating": 3
+ },
+ {
+  "id": "w61",
+  "file": "clips/w61-arcjet-shield.mp4",
+  "what": "Heat shield sample glowing violet in arc-jet plasma",
+  "tags": [
+   "plasma",
+   "arcjet",
+   "glow",
+   "heat",
+   "shield"
+  ],
+  "source_url": "https://images.nasa.gov/details/ARC-20210211-AAV3306-Mars2020-AmesContributions-ResourceReel-NASAWeb",
+  "licence": "Public domain (US government work, NASA)",
+  "credit": "NASA Ames",
+  "best_frame": 2,
+  "circle": null,
+  "dark": true,
+  "motion": "left",
+  "rating": 4
+ },
+ {
+  "id": "w62",
+  "file": "clips/w62-arcjet-blue-core.mp4",
+  "what": "Arc jet beam striking a blue-hot disc in a dark chamber",
+  "tags": [
+   "plasma",
+   "arcjet",
+   "beam",
+   "strike",
+   "glow"
+  ],
+  "source_url": "https://images.nasa.gov/details/ARC-20210211-AAV3306-Mars2020-AmesContributions-ResourceReel-NASAWeb",
+  "licence": "Public domain (US government work, NASA)",
+  "credit": "NASA Ames",
+  "best_frame": 2,
+  "circle": [
+   0.5,
+   0.55,
+   0.08
+  ],
+  "dark": true,
+  "motion": "down",
+  "rating": 4
+ },
+ {
+  "id": "w63",
+  "file": "clips/w63-highspeed-blast.mp4",
+  "what": "Black and white high-speed blast bursting from a mortar",
+  "tags": [
+   "blast",
+   "explode",
+   "fire",
+   "burst",
+   "highspeed"
+  ],
+  "source_url": "https://images.nasa.gov/details/ARC-20210211-AAV3306-Mars2020-AmesContributions-ResourceReel-NASAWeb",
+  "licence": "Public domain (US government work, NASA)",
+  "credit": "NASA Ames",
+  "best_frame": 2,
+  "circle": null,
+  "dark": true,
+  "motion": "burst",
+  "rating": 4
+ },
+ {
+  "id": "w64",
+  "file": "clips/w64-projectile-shockwave.mp4",
+  "what": "Schlieren: projectile punches out a debris bloom",
+  "tags": [
+   "impact",
+   "projectile",
+   "burst",
+   "shockwave",
+   "shatter"
+  ],
+  "source_url": "https://images.nasa.gov/details/jsc2021m000811_WSTF-Hypervelocity_Impact_Testing",
+  "licence": "Public domain (US government work, NASA)",
+  "credit": "NASA White Sands",
+  "best_frame": 2,
+  "circle": [
+   0.42,
+   0.4,
+   0.2
+  ],
+  "dark": false,
+  "motion": "burst",
+  "rating": 4
+ },
+ {
+  "id": "w65",
+  "file": "clips/w65-impact-shockwave.mp4",
+  "what": "Schlieren: hypervelocity impact throwing a dark shock arc",
+  "tags": [
+   "impact",
+   "explode",
+   "shockwave",
+   "strike"
+  ],
+  "source_url": "https://images.nasa.gov/details/jsc2021m000811_WSTF-Hypervelocity_Impact_Testing",
+  "licence": "Public domain (US government work, NASA)",
+  "credit": "NASA White Sands",
+  "best_frame": 2,
+  "circle": null,
+  "dark": false,
+  "motion": "burst",
+  "rating": 5
+ },
+ {
+  "id": "w66",
+  "file": "clips/w66-impact-plume.mp4",
+  "what": "High-speed impact: debris cloud erupting out the back of a target",
+  "tags": [
+   "impact",
+   "shatter",
+   "debris",
+   "burst"
+  ],
+  "source_url": "https://images.nasa.gov/details/jsc2021m000811_WSTF-Hypervelocity_Impact_Testing",
+  "licence": "Public domain (US government work, NASA)",
+  "credit": "NASA White Sands",
+  "best_frame": 2,
+  "circle": null,
+  "dark": true,
+  "motion": "right",
+  "rating": 5
+ },
+ {
+  "id": "w67",
+  "file": "clips/w67-gun-bore.mp4",
+  "what": "Staring down a spinning gun bore, concentric rings",
+  "tags": [
+   "barrel",
+   "bore",
+   "tunnel",
+   "rings",
+   "spin",
+   "circle"
+  ],
+  "source_url": "https://images.nasa.gov/details/jsc2021m000811_WSTF-Hypervelocity_Impact_Testing",
+  "licence": "Public domain (US government work, NASA)",
+  "credit": "NASA White Sands",
+  "best_frame": 2,
+  "circle": [
+   0.5,
+   0.45,
+   0.3
+  ],
+  "dark": true,
+  "motion": "in",
+  "rating": 5
+ },
+ {
+  "id": "w68",
+  "file": "clips/w68-flying-robot-face.mp4",
+  "what": "Cube-shaped free-flying robot, round lit nozzle facing camera",
+  "tags": [
+   "robot",
+   "drone",
+   "hover",
+   "circle",
+   "face"
+  ],
+  "source_url": "https://images.nasa.gov/details/ARC-20190417-AAV3185-AstrobeeResource-BRoll-NASAWeb",
+  "licence": "Public domain (US government work, NASA)",
+  "credit": "NASA Ames",
+  "best_frame": 2,
+  "circle": [
+   0.55,
+   0.48,
+   0.13
+  ],
+  "dark": false,
+  "motion": "in",
+  "rating": 4
+ },
+ {
+  "id": "w69",
+  "file": "clips/w69-flying-robot-tumble.mp4",
+  "what": "Free-flying robot tumbling on its test rig",
+  "tags": [
+   "robot",
+   "drone",
+   "rotate",
+   "tumble"
+  ],
+  "source_url": "https://images.nasa.gov/details/ARC-20190417-AAV3185-AstrobeeResource-BRoll-NASAWeb",
+  "licence": "Public domain (US government work, NASA)",
+  "credit": "NASA Ames",
+  "best_frame": 2,
+  "circle": null,
+  "dark": false,
+  "motion": "spin",
+  "rating": 3
+ },
+ {
+  "id": "w70",
+  "file": "clips/w70-robot-swarm.mp4",
+  "what": "Three free-flying robots hovering in a white module (animation)",
+  "tags": [
+   "robot",
+   "drones",
+   "swarm",
+   "fly"
+  ],
+  "source_url": "https://images.nasa.gov/details/ARC-20190417-AAV3185-AstrobeeResource-BRoll-NASAWeb",
+  "licence": "Public domain (US government work, NASA)",
+  "credit": "NASA Ames (animation)",
+  "best_frame": 2,
+  "circle": null,
+  "dark": false,
+  "motion": "right",
+  "rating": 3
+ },
+ {
+  "id": "w71",
+  "file": "clips/w71-robot-electronics-hands.mp4",
+  "what": "Gloved hands wiring an open robot core full of circuit boards",
+  "tags": [
+   "circuit",
+   "board",
+   "electronics",
+   "hands",
+   "solder",
+   "robot"
+  ],
+  "source_url": "https://images.nasa.gov/details/ARC-20190417-AAV3185-AstrobeeResource-BRoll-NASAWeb",
+  "licence": "Public domain (US government work, NASA)",
+  "credit": "NASA Ames",
+  "best_frame": 2,
+  "circle": [
+   0.6,
+   0.3,
+   0.14
+  ],
+  "dark": false,
+  "motion": "still",
+  "rating": 3
+ }
+]

@@ -1,0 +1,28 @@
+.DS_Store
+.synced
+node_modules/
+.hyperframes/
+__pycache__/
+venv/
+out/
+*.bak
+
+# Third-party music, recordings and footage: licensed for use in the films, not for redistribution.
+# Sources are listed in each film's CREDITS.md.
+*.wav
+*.mp3
+*.ogg
+*.m4a
+*.mp4
+clips/
+raw/
+
+# Baked frames. The scripts in sim/, blender/ and film/tools/ make them.
+*/film/assets/*
+!*/film/assets/fonts/
+*/film/assets/fonts/*
+!*/film/assets/fonts/Figtree.woff2
+!*/film/assets/fonts/JetBrainsMono.woff2
+singularity/blender/robot/*/
+singularity/blender/table/*.png
+singularity/footage/**/*.jpg

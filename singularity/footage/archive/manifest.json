@@ -1,0 +1,1797 @@
+[
+ {
+  "id": "A01",
+  "file": "clips/A01-fireball-dome.mp4",
+  "what": "Huge nuclear fireball dome over desert floor",
+  "tags": [
+   "nuclear",
+   "fireball",
+   "glow",
+   "swell",
+   "dome",
+   "sun"
+  ],
+  "source_url": "https://archive.org/details/gov.doe.0800017",
+  "licence": "Public domain / CC0 1.0 (item licenceurl on archive.org; US DOE government work)",
+  "credit": "U.S. Department of Energy, nuclear test film",
+  "best_frame": 6,
+  "circle": [
+   0.51,
+   0.53,
+   0.4
+  ],
+  "dark": true,
+  "motion": "burst",
+  "rating": 5
+ },
+ {
+  "id": "A02",
+  "file": "clips/A02-fireball-smoke-trails.mp4",
+  "what": "Night nuclear fireball rolling into mushroom with smoke rocket trails",
+  "tags": [
+   "nuclear",
+   "mushroom",
+   "fireball",
+   "rise",
+   "night"
+  ],
+  "source_url": "https://archive.org/details/gov.doe.0800017",
+  "licence": "Public domain / CC0 1.0 (item licenceurl on archive.org; US DOE government work)",
+  "credit": "U.S. Department of Energy, nuclear test film",
+  "best_frame": 6,
+  "circle": null,
+  "dark": true,
+  "motion": "burst",
+  "rating": 5
+ },
+ {
+  "id": "A03",
+  "file": "clips/A03-fireball-horizon-rise.mp4",
+  "what": "White-hot fireball bursting up from bottom of frame",
+  "tags": [
+   "nuclear",
+   "fireball",
+   "rise",
+   "flash",
+   "horizon"
+  ],
+  "source_url": "https://archive.org/details/gov.doe.0800017",
+  "licence": "Public domain / CC0 1.0 (item licenceurl on archive.org; US DOE government work)",
+  "credit": "U.S. Department of Energy, nuclear test film",
+  "best_frame": 6,
+  "circle": [
+   0.5,
+   0.93,
+   0.1
+  ],
+  "dark": true,
+  "motion": "up",
+  "rating": 4
+ },
+ {
+  "id": "A04",
+  "file": "clips/A04-ground-burst-spikes.mp4",
+  "what": "Underground nuclear burst throwing spikes of earth",
+  "tags": [
+   "explosion",
+   "burst",
+   "dirt",
+   "spikes",
+   "erupt"
+  ],
+  "source_url": "https://archive.org/details/gov.doe.0800017",
+  "licence": "Public domain / CC0 1.0 (item licenceurl on archive.org; US DOE government work)",
+  "credit": "U.S. Department of Energy, nuclear test film",
+  "best_frame": 6,
+  "circle": null,
+  "dark": false,
+  "motion": "burst",
+  "rating": 4
+ },
+ {
+  "id": "A05",
+  "file": "clips/A05-ring-cloud.mp4",
+  "what": "Perfect ring-shaped nuclear cloud in the sky",
+  "tags": [
+   "nuclear",
+   "ring",
+   "cloud",
+   "circle",
+   "smoke",
+   "torus"
+  ],
+  "source_url": "https://archive.org/details/gov.doe.0800017",
+  "licence": "Public domain / CC0 1.0 (item licenceurl on archive.org; US DOE government work)",
+  "credit": "U.S. Department of Energy, nuclear test film",
+  "best_frame": 6,
+  "circle": [
+   0.45,
+   0.5,
+   0.27
+  ],
+  "dark": false,
+  "motion": "burst",
+  "rating": 5
+ },
+ {
+  "id": "A06",
+  "file": "clips/A06-shaft-rings-tunnel.mp4",
+  "what": "Looking into a corrugated steel shaft, concentric rings",
+  "tags": [
+   "tunnel",
+   "rings",
+   "shaft",
+   "circle",
+   "steel"
+  ],
+  "source_url": "https://archive.org/details/gov.doe.0800017",
+  "licence": "Public domain / CC0 1.0 (item licenceurl on archive.org; US DOE government work)",
+  "credit": "U.S. Department of Energy, nuclear test film",
+  "best_frame": 6,
+  "circle": [
+   0.5,
+   0.85,
+   0.3
+  ],
+  "dark": true,
+  "motion": "still",
+  "rating": 3
+ },
+ {
+  "id": "A07",
+  "file": "clips/A07-blast-hits-jeeps.mp4",
+  "what": "Shock wave throwing vehicles across the desert",
+  "tags": [
+   "shockwave",
+   "blast",
+   "truck",
+   "smash",
+   "dust"
+  ],
+  "source_url": "https://archive.org/details/gov.doe.0800014",
+  "licence": "Public domain / CC0 1.0 (item licenceurl on archive.org; US DOE government work)",
+  "credit": "U.S. Department of Energy, nuclear test film",
+  "best_frame": 6,
+  "circle": null,
+  "dark": true,
+  "motion": "right",
+  "rating": 5
+ },
+ {
+  "id": "A08",
+  "file": "clips/A08-blast-bends-pines.mp4",
+  "what": "Shock wave bending a pine forest",
+  "tags": [
+   "shockwave",
+   "trees",
+   "bend",
+   "forest",
+   "wind"
+  ],
+  "source_url": "https://archive.org/details/gov.doe.0800014",
+  "licence": "Public domain / CC0 1.0 (item licenceurl on archive.org; US DOE government work)",
+  "credit": "U.S. Department of Energy, nuclear test film",
+  "best_frame": 6,
+  "circle": null,
+  "dark": true,
+  "motion": "right",
+  "rating": 5
+ },
+ {
+  "id": "A09",
+  "file": "clips/A09-blast-strikes-building.mp4",
+  "what": "Shock wave smashing a structure into smoke and debris",
+  "tags": [
+   "shockwave",
+   "house",
+   "explode",
+   "debris",
+   "smoke"
+  ],
+  "source_url": "https://archive.org/details/gov.doe.0800014",
+  "licence": "Public domain / CC0 1.0 (item licenceurl on archive.org; US DOE government work)",
+  "credit": "U.S. Department of Energy, nuclear test film",
+  "best_frame": 6,
+  "circle": null,
+  "dark": true,
+  "motion": "right",
+  "rating": 5
+ },
+ {
+  "id": "A10",
+  "file": "clips/A10-blast-tears-house.mp4",
+  "what": "Blast ripping the roof off a test house",
+  "tags": [
+   "shockwave",
+   "house",
+   "collapse",
+   "roof",
+   "tear"
+  ],
+  "source_url": "https://archive.org/details/gov.doe.0800014",
+  "licence": "Public domain / CC0 1.0 (item licenceurl on archive.org; US DOE government work)",
+  "credit": "U.S. Department of Energy, nuclear test film",
+  "best_frame": 6,
+  "circle": null,
+  "dark": false,
+  "motion": "right",
+  "rating": 5
+ },
+ {
+  "id": "A11",
+  "file": "clips/A11-house-heat-flash.mp4",
+  "what": "Test house lit by the thermal flash then swallowed in smoke",
+  "tags": [
+   "house",
+   "flash",
+   "smoke",
+   "nuclear"
+  ],
+  "source_url": "https://archive.org/details/gov.doe.0800014",
+  "licence": "Public domain / CC0 1.0 (item licenceurl on archive.org; US DOE government work)",
+  "credit": "U.S. Department of Energy, nuclear test film",
+  "best_frame": 6,
+  "circle": null,
+  "dark": true,
+  "motion": "burst",
+  "rating": 4
+ },
+ {
+  "id": "A12",
+  "file": "clips/A12-blast-smoke-wall.mp4",
+  "what": "Blast wave wall of smoke hurling debris past a post",
+  "tags": [
+   "shockwave",
+   "smoke",
+   "debris",
+   "blast"
+  ],
+  "source_url": "https://archive.org/details/gov.doe.0800014",
+  "licence": "Public domain / CC0 1.0 (item licenceurl on archive.org; US DOE government work)",
+  "credit": "U.S. Department of Energy, nuclear test film",
+  "best_frame": 6,
+  "circle": null,
+  "dark": true,
+  "motion": "right",
+  "rating": 4
+ },
+ {
+  "id": "A13",
+  "file": "clips/A13-dome-shockwave-island.mp4",
+  "what": "Hemispherical fireball dome with shock ring seen from the air",
+  "tags": [
+   "nuclear",
+   "dome",
+   "shockwave",
+   "ring",
+   "island",
+   "expand"
+  ],
+  "source_url": "https://archive.org/details/gov.doe.0800019",
+  "licence": "Public domain / CC0 1.0 (item licenceurl on archive.org; US DOE government work)",
+  "credit": "U.S. Department of Energy, nuclear test film",
+  "best_frame": 6,
+  "circle": [
+   0.5,
+   0.55,
+   0.12
+  ],
+  "dark": false,
+  "motion": "burst",
+  "rating": 5
+ },
+ {
+  "id": "A14",
+  "file": "clips/A14-fireball-cloud-bands.mp4",
+  "what": "Blazing round fireball banded by condensation clouds at night",
+  "tags": [
+   "nuclear",
+   "fireball",
+   "round",
+   "glow",
+   "sphere",
+   "clouds"
+  ],
+  "source_url": "https://archive.org/details/gov.doe.0800019",
+  "licence": "Public domain / CC0 1.0 (item licenceurl on archive.org; US DOE government work)",
+  "credit": "U.S. Department of Energy, nuclear test film",
+  "best_frame": 6,
+  "circle": [
+   0.47,
+   0.45,
+   0.2
+  ],
+  "dark": true,
+  "motion": "burst",
+  "rating": 5
+ },
+ {
+  "id": "A15",
+  "file": "clips/A15-fireball-flat-halo.mp4",
+  "what": "Small fireball under a flat halo cloud over the sea",
+  "tags": [
+   "nuclear",
+   "fireball",
+   "halo",
+   "ring",
+   "sea"
+  ],
+  "source_url": "https://archive.org/details/gov.doe.0800019",
+  "licence": "Public domain / CC0 1.0 (item licenceurl on archive.org; US DOE government work)",
+  "credit": "U.S. Department of Energy, nuclear test film",
+  "best_frame": 6,
+  "circle": [
+   0.43,
+   0.72,
+   0.07
+  ],
+  "dark": true,
+  "motion": "burst",
+  "rating": 4
+ },
+ {
+  "id": "B01",
+  "file": "clips/B01-saturn5-fireball-bloom.mp4",
+  "what": "Saturn V ignition: black and orange fireball filling the frame",
+  "tags": [
+   "saturn",
+   "ignition",
+   "fireball",
+   "flame",
+   "burst"
+  ],
+  "source_url": "https://commons.wikimedia.org/wiki/File:Apollo_11_launch,_video_of_engines_at_500_fps_(camera_E-8).ogv",
+  "licence": "Public domain (NASA media usage guidelines; US government work, credit NASA)",
+  "credit": "NASA / Kennedy Space Center, camera E-8",
+  "best_frame": 6,
+  "circle": null,
+  "dark": true,
+  "motion": "burst",
+  "rating": 5
+ },
+ {
+  "id": "B02",
+  "file": "clips/B02-saturn5-engines-light.mp4",
+  "what": "Saturn V F-1 engines lighting into a white-gold blaze",
+  "tags": [
+   "saturn",
+   "engine",
+   "ignition",
+   "blaze",
+   "launch"
+  ],
+  "source_url": "https://commons.wikimedia.org/wiki/File:Apollo_11_launch,_video_of_engines_at_500_fps_(camera_E-8).ogv",
+  "licence": "Public domain (NASA media usage guidelines; US government work, credit NASA)",
+  "credit": "NASA / Kennedy Space Center, camera E-8",
+  "best_frame": 6,
+  "circle": null,
+  "dark": false,
+  "motion": "burst",
+  "rating": 5
+ },
+ {
+  "id": "B03",
+  "file": "clips/B03-saturn5-sparks-debris.mp4",
+  "what": "Sparks and debris spraying off the pad around the Saturn V",
+  "tags": [
+   "saturn",
+   "sparks",
+   "debris",
+   "smoke",
+   "pad"
+  ],
+  "source_url": "https://commons.wikimedia.org/wiki/File:Apollo_11_launch,_video_of_engines_at_500_fps_(camera_E-8).ogv",
+  "licence": "Public domain (NASA media usage guidelines; US government work, credit NASA)",
+  "credit": "NASA / Kennedy Space Center, camera E-8",
+  "best_frame": 6,
+  "circle": null,
+  "dark": true,
+  "motion": "up",
+  "rating": 4
+ },
+ {
+  "id": "B04",
+  "file": "clips/B04-sls-ignition-pad.mp4",
+  "what": "SLS engines ignite on the pad at dusk, flame and steam burst",
+  "tags": [
+   "rocket",
+   "ignition",
+   "flame",
+   "steam",
+   "pad"
+  ],
+  "source_url": "https://images.nasa.gov/details/KSC-20260401-MH-CSH01-0001-Artemis_III_Launch-M19183",
+  "licence": "Public domain (NASA media usage guidelines; US government work, credit NASA)",
+  "credit": "NASA",
+  "best_frame": 6,
+  "circle": null,
+  "dark": true,
+  "motion": "burst",
+  "rating": 4
+ },
+ {
+  "id": "B05",
+  "file": "clips/B05-sls-liftoff-pillar.mp4",
+  "what": "SLS climbing on a blinding pillar of flame",
+  "tags": [
+   "rocket",
+   "liftoff",
+   "flame",
+   "pillar",
+   "rise"
+  ],
+  "source_url": "https://images.nasa.gov/details/KSC-20260401-MH-CSH01-0001-Artemis_III_Launch-M19183",
+  "licence": "Public domain (NASA media usage guidelines; US government work, credit NASA)",
+  "credit": "NASA",
+  "best_frame": 6,
+  "circle": null,
+  "dark": true,
+  "motion": "up",
+  "rating": 5
+ },
+ {
+  "id": "B06",
+  "file": "clips/B06-sls-liftoff-wide.mp4",
+  "what": "Silhouette wide shot: rocket climbs on fire over the water",
+  "tags": [
+   "rocket",
+   "launch",
+   "rise",
+   "plume",
+   "water"
+  ],
+  "source_url": "https://images.nasa.gov/details/KSC%20ART%20II%20Cause%20Way%20Launch%20low%20angle",
+  "licence": "Public domain (NASA media usage guidelines; US government work, credit NASA)",
+  "credit": "NASA",
+  "best_frame": 6,
+  "circle": null,
+  "dark": true,
+  "motion": "up",
+  "rating": 4
+ },
+ {
+  "id": "B07",
+  "file": "clips/B07-pad-fireball-from-air.mp4",
+  "what": "Launch seen from an aircraft: a round orange-white fireball on the pad",
+  "tags": [
+   "rocket",
+   "launch",
+   "fireball",
+   "above",
+   "round",
+   "glow"
+  ],
+  "source_url": "https://images.nasa.gov/details/KSC-20221116-MH-GEB01-Artemis_I_Launch_Video_WB-57-WON_3328855",
+  "licence": "Public domain (NASA media usage guidelines; US government work, credit NASA)",
+  "credit": "NASA",
+  "best_frame": 6,
+  "circle": [
+   0.55,
+   0.55,
+   0.2
+  ],
+  "dark": true,
+  "motion": "burst",
+  "rating": 5
+ },
+ {
+  "id": "B08",
+  "file": "clips/B08-rocket-streak-from-above.mp4",
+  "what": "Rocket and plume tearing diagonally across the frame, seen from above",
+  "tags": [
+   "rocket",
+   "plume",
+   "streak",
+   "diagonal",
+   "fly"
+  ],
+  "source_url": "https://images.nasa.gov/details/KSC-20221116-MH-GEB01-Artemis_I_Launch_Video_WB-57-WON_3328855",
+  "licence": "Public domain (NASA media usage guidelines; US government work, credit NASA)",
+  "credit": "NASA",
+  "best_frame": 6,
+  "circle": null,
+  "dark": true,
+  "motion": "right",
+  "rating": 5
+ },
+ {
+  "id": "B09",
+  "file": "clips/B09-booster-separation.mp4",
+  "what": "Boosters peel away from the core, three comets in black",
+  "tags": [
+   "rocket",
+   "stage",
+   "separation",
+   "boosters",
+   "split"
+  ],
+  "source_url": "https://images.nasa.gov/details/KSC-20221116-MH-GEB01-Artemis_I_Launch_Video_WB-57-WON_3328855",
+  "licence": "Public domain (NASA media usage guidelines; US government work, credit NASA)",
+  "credit": "NASA",
+  "best_frame": 6,
+  "circle": null,
+  "dark": true,
+  "motion": "burst",
+  "rating": 5
+ },
+ {
+  "id": "B10",
+  "file": "clips/B10-infrared-rocket-twin-plumes.mp4",
+  "what": "Black and white tracking view of rocket with twin booster plumes",
+  "tags": [
+   "rocket",
+   "infrared",
+   "plume",
+   "monochrome",
+   "climb"
+  ],
+  "source_url": "https://images.nasa.gov/details/KSC-20221116-MH-GEB01-Artemis_I_Launch_Video_WB-57-WON_3328855",
+  "licence": "Public domain (NASA media usage guidelines; US government work, credit NASA)",
+  "credit": "NASA",
+  "best_frame": 6,
+  "circle": null,
+  "dark": false,
+  "motion": "up",
+  "rating": 3
+ },
+ {
+  "id": "B11",
+  "file": "clips/B11-orion-stage-separation.mp4",
+  "what": "Upper stage drops away from Orion beside the solar array",
+  "tags": [
+   "stage",
+   "separation",
+   "spacecraft",
+   "drift",
+   "split"
+  ],
+  "source_url": "https://images.nasa.gov/details/jsc2022m000272_Artemis_I_Orion_ICPS_Separation_Hi-Res",
+  "licence": "Public domain (NASA media usage guidelines; US government work, credit NASA)",
+  "credit": "NASA",
+  "best_frame": 6,
+  "circle": null,
+  "dark": true,
+  "motion": "up",
+  "rating": 4
+ },
+ {
+  "id": "C01",
+  "file": "clips/C01-reentry-plasma.mp4",
+  "what": "Re-entry seen through the capsule window: plasma streaks rush outward",
+  "tags": [
+   "reentry",
+   "plasma",
+   "streaks",
+   "window",
+   "rush"
+  ],
+  "source_url": "https://images.nasa.gov/details/art001m1203451716",
+  "licence": "Public domain (NASA media usage guidelines; US government work, credit NASA)",
+  "credit": "NASA",
+  "best_frame": 6,
+  "circle": null,
+  "dark": false,
+  "motion": "out",
+  "rating": 3
+ },
+ {
+  "id": "C02",
+  "file": "clips/C02-reentry-fireball-trail.mp4",
+  "what": "Capsule window as re-entry fire ball swirls above the Earth limb",
+  "tags": [
+   "reentry",
+   "fire",
+   "swirl",
+   "earth",
+   "window"
+  ],
+  "source_url": "https://images.nasa.gov/details/GOPR1149",
+  "licence": "Public domain (NASA media usage guidelines; US government work, credit NASA)",
+  "credit": "NASA",
+  "best_frame": 6,
+  "circle": null,
+  "dark": false,
+  "motion": "burst",
+  "rating": 3
+ },
+ {
+  "id": "C03",
+  "file": "clips/C03-orion-parachutes.mp4",
+  "what": "Three striped round parachutes snapping open overhead",
+  "tags": [
+   "parachute",
+   "open",
+   "round",
+   "striped",
+   "three"
+  ],
+  "source_url": "https://images.nasa.gov/details/art001m1203451716",
+  "licence": "Public domain (NASA media usage guidelines; US government work, credit NASA)",
+  "credit": "NASA",
+  "best_frame": 6,
+  "circle": [
+   0.3,
+   0.31,
+   0.125
+  ],
+  "dark": false,
+  "motion": "spin",
+  "rating": 4
+ },
+ {
+  "id": "C04",
+  "file": "clips/C04-sun-disc-amber.mp4",
+  "what": "Whole solar disc in amber wavelength",
+  "tags": [
+   "sun",
+   "disc",
+   "sphere",
+   "flare",
+   "solar"
+  ],
+  "source_url": "https://images.nasa.gov/details/GSFC_20160426_SDO_m12224_SolarFlare_4K",
+  "licence": "Public domain (NASA media usage guidelines; US government work, credit NASA)",
+  "credit": "NASA",
+  "best_frame": 6,
+  "circle": [
+   0.5,
+   0.5,
+   0.3
+  ],
+  "dark": true,
+  "motion": "spin",
+  "rating": 4
+ },
+ {
+  "id": "C05",
+  "file": "clips/C05-sun-disc-red.mp4",
+  "what": "Whole solar disc, red-orange wavelength, bright active regions",
+  "tags": [
+   "sun",
+   "disc",
+   "sphere",
+   "solar"
+  ],
+  "source_url": "https://images.nasa.gov/details/GSFC_20160426_SDO_m12224_SolarFlare_4K",
+  "licence": "Public domain (NASA media usage guidelines; US government work, credit NASA)",
+  "credit": "NASA",
+  "best_frame": 6,
+  "circle": [
+   0.5,
+   0.5,
+   0.3
+  ],
+  "dark": true,
+  "motion": "spin",
+  "rating": 4
+ },
+ {
+  "id": "C06",
+  "file": "clips/C06-sun-disc-teal.mp4",
+  "what": "Whole solar disc in teal ultraviolet",
+  "tags": [
+   "sun",
+   "disc",
+   "sphere",
+   "teal",
+   "solar"
+  ],
+  "source_url": "https://images.nasa.gov/details/GSFC_20160426_SDO_m12224_SolarFlare_4K",
+  "licence": "Public domain (NASA media usage guidelines; US government work, credit NASA)",
+  "credit": "NASA",
+  "best_frame": 6,
+  "circle": [
+   0.5,
+   0.5,
+   0.3
+  ],
+  "dark": true,
+  "motion": "spin",
+  "rating": 4
+ },
+ {
+  "id": "C07",
+  "file": "clips/C07-sun-flare-erupting.mp4",
+  "what": "Flare loops erupting at the solar limb, pink wavelength",
+  "tags": [
+   "solar",
+   "flare",
+   "erupt",
+   "loops",
+   "limb"
+  ],
+  "source_url": "https://images.nasa.gov/details/GSFC_20160426_SDO_m12224_SolarFlare_4K",
+  "licence": "Public domain (NASA media usage guidelines; US government work, credit NASA)",
+  "credit": "NASA",
+  "best_frame": 6,
+  "circle": null,
+  "dark": true,
+  "motion": "burst",
+  "rating": 4
+ },
+ {
+  "id": "C08",
+  "file": "clips/C08-sun-flare-flash-teal.mp4",
+  "what": "Solar flare flashing white on a teal sun",
+  "tags": [
+   "solar",
+   "flare",
+   "flash",
+   "burst",
+   "sun"
+  ],
+  "source_url": "https://images.nasa.gov/details/GSFC_20160426_SDO_m12224_SolarFlare_4K",
+  "licence": "Public domain (NASA media usage guidelines; US government work, credit NASA)",
+  "credit": "NASA",
+  "best_frame": 6,
+  "circle": null,
+  "dark": true,
+  "motion": "burst",
+  "rating": 4
+ },
+ {
+  "id": "C09",
+  "file": "clips/C09-sun-prominence-eruption.mp4",
+  "what": "Red prominence whipping off the limb of the sun",
+  "tags": [
+   "sun",
+   "prominence",
+   "eruption",
+   "limb",
+   "red"
+  ],
+  "source_url": "https://images.nasa.gov/details/GSFC_20160624_SDO_m12292_Bursts",
+  "licence": "Public domain (NASA media usage guidelines; US government work, credit NASA)",
+  "credit": "NASA",
+  "best_frame": 6,
+  "circle": null,
+  "dark": true,
+  "motion": "left",
+  "rating": 4
+ },
+ {
+  "id": "C10",
+  "file": "clips/C10-eclipse-diamond-ring.mp4",
+  "what": "Diamond ring: sun blazing from behind a dark disc (NASA animation)",
+  "tags": [
+   "eclipse",
+   "diamond",
+   "ring",
+   "flare",
+   "disc"
+  ],
+  "source_url": "https://images.nasa.gov/details/GSFC_20160624_SDO_m12292_Bursts",
+  "licence": "Public domain (NASA media usage guidelines; US government work, credit NASA)",
+  "credit": "NASA",
+  "best_frame": 6,
+  "circle": [
+   0.37,
+   0.5,
+   0.09
+  ],
+  "dark": true,
+  "motion": "right",
+  "rating": 4
+ },
+ {
+  "id": "C11",
+  "file": "clips/C11-blackhole-pair-spiral.mp4",
+  "what": "Two black holes and their gas spirals orbiting",
+  "tags": [
+   "black",
+   "hole",
+   "accretion",
+   "spiral",
+   "orbit",
+   "spin"
+  ],
+  "source_url": "https://images.nasa.gov/details/GSFC_20181002_SMBH_m13043_Simulation",
+  "licence": "Public domain (NASA media usage guidelines; US government work, credit NASA)",
+  "credit": "NASA",
+  "best_frame": 6,
+  "circle": [
+   0.5,
+   0.5,
+   0.25
+  ],
+  "dark": true,
+  "motion": "spin",
+  "rating": 5
+ },
+ {
+  "id": "C12",
+  "file": "clips/C12-blackhole-purple-vortex.mp4",
+  "what": "Purple vortex of gas round two black holes",
+  "tags": [
+   "black",
+   "hole",
+   "vortex",
+   "swirl",
+   "spiral"
+  ],
+  "source_url": "https://images.nasa.gov/details/GSFC_20181002_SMBH_m13043_Simulation",
+  "licence": "Public domain (NASA media usage guidelines; US government work, credit NASA)",
+  "credit": "NASA",
+  "best_frame": 6,
+  "circle": [
+   0.5,
+   0.4,
+   0.3
+  ],
+  "dark": true,
+  "motion": "spin",
+  "rating": 5
+ },
+ {
+  "id": "C13",
+  "file": "clips/C13-blackhole-tilted-disks.mp4",
+  "what": "Tilted orange accretion disks whirling",
+  "tags": [
+   "black",
+   "hole",
+   "accretion",
+   "disk",
+   "whirl"
+  ],
+  "source_url": "https://images.nasa.gov/details/GSFC_20181002_SMBH_m13043_Simulation",
+  "licence": "Public domain (NASA media usage guidelines; US government work, credit NASA)",
+  "credit": "NASA",
+  "best_frame": 6,
+  "circle": null,
+  "dark": true,
+  "motion": "spin",
+  "rating": 4
+ },
+ {
+  "id": "C14",
+  "file": "clips/C14-moon-approach.mp4",
+  "what": "Moon swelling toward camera as the terminator sweeps (NASA visualization)",
+  "tags": [
+   "moon",
+   "sphere",
+   "approach",
+   "grow",
+   "phase"
+  ],
+  "source_url": "https://images.nasa.gov/details/lunarflyby_1min_2160p30",
+  "licence": "Public domain (NASA media usage guidelines; US government work, credit NASA)",
+  "credit": "NASA Scientific Visualization Studio",
+  "best_frame": 6,
+  "circle": [
+   0.525,
+   0.5,
+   0.125
+  ],
+  "dark": true,
+  "motion": "in",
+  "rating": 5
+ },
+ {
+  "id": "D01",
+  "file": "clips/D01-web-press-paper-roll.mp4",
+  "what": "Giant paper roll feeding a rotary press",
+  "tags": [
+   "press",
+   "paper",
+   "roll",
+   "spin",
+   "print"
+  ],
+  "source_url": "https://archive.org/details/Printing1947",
+  "licence": "Public domain (item licenceurl/Prelinger Archives on archive.org)",
+  "credit": "Printing (1947), Prelinger Archives",
+  "best_frame": 6,
+  "circle": [
+   0.75,
+   0.47,
+   0.17
+  ],
+  "dark": true,
+  "motion": "spin",
+  "rating": 4
+ },
+ {
+  "id": "D02",
+  "file": "clips/D02-press-cylinders.mp4",
+  "what": "Rotary press cylinders turning",
+  "tags": [
+   "press",
+   "cylinder",
+   "rollers",
+   "spin"
+  ],
+  "source_url": "https://archive.org/details/Printing1947",
+  "licence": "Public domain (item licenceurl/Prelinger Archives on archive.org)",
+  "credit": "Printing (1947), Prelinger Archives",
+  "best_frame": 6,
+  "circle": null,
+  "dark": true,
+  "motion": "spin",
+  "rating": 4
+ },
+ {
+  "id": "D03",
+  "file": "clips/D03-press-web-racing.mp4",
+  "what": "Paper web racing through a rotary press",
+  "tags": [
+   "press",
+   "newspaper",
+   "conveyor",
+   "race"
+  ],
+  "source_url": "https://archive.org/details/Printing1947",
+  "licence": "Public domain (item licenceurl/Prelinger Archives on archive.org)",
+  "credit": "Printing (1947), Prelinger Archives",
+  "best_frame": 6,
+  "circle": null,
+  "dark": true,
+  "motion": "right",
+  "rating": 3
+ },
+ {
+  "id": "D04",
+  "file": "clips/D04-linotype-keys-hands.mp4",
+  "what": "Hands flying over a linotype keyboard",
+  "tags": [
+   "typesetting",
+   "keyboard",
+   "hands",
+   "type"
+  ],
+  "source_url": "https://archive.org/details/Printing1947",
+  "licence": "Public domain (item licenceurl/Prelinger Archives on archive.org)",
+  "credit": "Printing (1947), Prelinger Archives",
+  "best_frame": 6,
+  "circle": null,
+  "dark": false,
+  "motion": "down",
+  "rating": 4
+ },
+ {
+  "id": "D05",
+  "file": "clips/D05-typewriter-typebars.mp4",
+  "what": "Fan of typewriter type bars seen close",
+  "tags": [
+   "typewriter",
+   "typebars",
+   "strike",
+   "keys"
+  ],
+  "source_url": "https://archive.org/details/6115_Know_Your_Typewriter_01_47_44_00",
+  "licence": "Public domain (Prelinger Archives collection on archive.org, no licenceurl on item)",
+  "credit": "Know Your Typewriter, Prelinger Archives",
+  "best_frame": 6,
+  "circle": null,
+  "dark": true,
+  "motion": "burst",
+  "rating": 4
+ },
+ {
+  "id": "D06",
+  "file": "clips/D06-typewriter-keys-finger.mp4",
+  "what": "Finger pressing round typewriter keys in close-up",
+  "tags": [
+   "typewriter",
+   "keys",
+   "finger",
+   "strike",
+   "round"
+  ],
+  "source_url": "https://archive.org/details/6115_Know_Your_Typewriter_01_47_44_00",
+  "licence": "Public domain (Prelinger Archives collection on archive.org, no licenceurl on item)",
+  "credit": "Know Your Typewriter, Prelinger Archives",
+  "best_frame": 6,
+  "circle": [
+   0.55,
+   0.58,
+   0.14
+  ],
+  "dark": true,
+  "motion": "down",
+  "rating": 4
+ },
+ {
+  "id": "D07",
+  "file": "clips/D07-switchboard-operators.mp4",
+  "what": "Telephone switchboard operator plugging cords",
+  "tags": [
+   "switchboard",
+   "operator",
+   "cords",
+   "plug",
+   "connect"
+  ],
+  "source_url": "https://archive.org/details/Telephon1946",
+  "licence": "Public domain (item licenceurl/Prelinger Archives on archive.org)",
+  "credit": "Telephone and Telegraph (1946), Prelinger Archives",
+  "best_frame": 6,
+  "circle": null,
+  "dark": true,
+  "motion": "up",
+  "rating": 4
+ },
+ {
+  "id": "D08",
+  "file": "clips/D08-relay-racks.mp4",
+  "what": "Wall of telephone exchange relays",
+  "tags": [
+   "relay",
+   "rack",
+   "exchange",
+   "wires"
+  ],
+  "source_url": "https://archive.org/details/Telephon1946",
+  "licence": "Public domain (item licenceurl/Prelinger Archives on archive.org)",
+  "credit": "Telephone and Telegraph (1946), Prelinger Archives",
+  "best_frame": 6,
+  "circle": null,
+  "dark": true,
+  "motion": "still",
+  "rating": 3
+ },
+ {
+  "id": "D09",
+  "file": "clips/D09-telegraph-key-tap.mp4",
+  "what": "Fist hammering a telegraph key",
+  "tags": [
+   "telegraph",
+   "key",
+   "tap",
+   "hand"
+  ],
+  "source_url": "https://archive.org/details/Telephon1946",
+  "licence": "Public domain (item licenceurl/Prelinger Archives on archive.org)",
+  "credit": "Telephone and Telegraph (1946), Prelinger Archives",
+  "best_frame": 6,
+  "circle": null,
+  "dark": true,
+  "motion": "down",
+  "rating": 4
+ },
+ {
+  "id": "D10",
+  "file": "clips/D10-rotary-dial.mp4",
+  "what": "Finger spinning a rotary telephone dial",
+  "tags": [
+   "telephone",
+   "dial",
+   "spin",
+   "finger",
+   "circle"
+  ],
+  "source_url": "https://archive.org/details/Telephon1946",
+  "licence": "Public domain (item licenceurl/Prelinger Archives on archive.org)",
+  "credit": "Telephone and Telegraph (1946), Prelinger Archives",
+  "best_frame": 6,
+  "circle": [
+   0.55,
+   0.58,
+   0.1
+  ],
+  "dark": true,
+  "motion": "spin",
+  "rating": 4
+ },
+ {
+  "id": "D11",
+  "file": "clips/D11-tape-reels.mp4",
+  "what": "Two computer tape reels spinning",
+  "tags": [
+   "tape",
+   "drive",
+   "reels",
+   "spin",
+   "computer"
+  ],
+  "source_url": "https://archive.org/details/OnGuard1956",
+  "licence": "Public domain (item licenceurl/Prelinger Archives on archive.org)",
+  "credit": "On Guard! The Story of SAGE (1956), Prelinger Archives",
+  "best_frame": 6,
+  "circle": [
+   0.38,
+   0.41,
+   0.1
+  ],
+  "dark": true,
+  "motion": "spin",
+  "rating": 5
+ },
+ {
+  "id": "D12",
+  "file": "clips/D12-radar-scope-map.mp4",
+  "what": "Round radar scope with coastline and moving tracks",
+  "tags": [
+   "radar",
+   "scope",
+   "map",
+   "circle",
+   "tracks"
+  ],
+  "source_url": "https://archive.org/details/OnGuard1956",
+  "licence": "Public domain (item licenceurl/Prelinger Archives on archive.org)",
+  "credit": "On Guard! The Story of SAGE (1956), Prelinger Archives",
+  "best_frame": 6,
+  "circle": [
+   0.5,
+   0.5,
+   0.45
+  ],
+  "dark": true,
+  "motion": "still",
+  "rating": 4
+ },
+ {
+  "id": "D13",
+  "file": "clips/D13-amber-scope-round.mp4",
+  "what": "Huge round amber radar tube pushing in",
+  "tags": [
+   "radar",
+   "tube",
+   "scope",
+   "round",
+   "glow"
+  ],
+  "source_url": "https://archive.org/details/OnGuard1956",
+  "licence": "Public domain (item licenceurl/Prelinger Archives on archive.org)",
+  "credit": "On Guard! The Story of SAGE (1956), Prelinger Archives",
+  "best_frame": 6,
+  "circle": [
+   0.45,
+   0.5,
+   0.36
+  ],
+  "dark": true,
+  "motion": "in",
+  "rating": 4
+ },
+ {
+  "id": "D14",
+  "file": "clips/D14-sage-operators.mp4",
+  "what": "Silhouetted operators at glowing round scopes",
+  "tags": [
+   "control",
+   "room",
+   "operators",
+   "radar",
+   "glow"
+  ],
+  "source_url": "https://archive.org/details/OnGuard1956",
+  "licence": "Public domain (item licenceurl/Prelinger Archives on archive.org)",
+  "credit": "On Guard! The Story of SAGE (1956), Prelinger Archives",
+  "best_frame": 6,
+  "circle": null,
+  "dark": true,
+  "motion": "still",
+  "rating": 3
+ },
+ {
+  "id": "D15",
+  "file": "clips/D15-clock-twelve.mp4",
+  "what": "Clock face with second hand hitting twelve",
+  "tags": [
+   "clock",
+   "dial",
+   "hands",
+   "tick",
+   "countdown"
+  ],
+  "source_url": "https://archive.org/details/OnGuard1956",
+  "licence": "Public domain (item licenceurl/Prelinger Archives on archive.org)",
+  "credit": "On Guard! The Story of SAGE (1956), Prelinger Archives",
+  "best_frame": 6,
+  "circle": [
+   0.48,
+   0.48,
+   0.35
+  ],
+  "dark": false,
+  "motion": "spin",
+  "rating": 4
+ },
+ {
+  "id": "D16",
+  "file": "clips/D16-computer-aisle-tubes.mp4",
+  "what": "Room of vacuum-tube computer cabinets",
+  "tags": [
+   "computer",
+   "vacuum",
+   "tubes",
+   "room"
+  ],
+  "source_url": "https://archive.org/details/OnGuard1956",
+  "licence": "Public domain (item licenceurl/Prelinger Archives on archive.org)",
+  "credit": "On Guard! The Story of SAGE (1956), Prelinger Archives",
+  "best_frame": 6,
+  "circle": null,
+  "dark": true,
+  "motion": "still",
+  "rating": 3
+ },
+ {
+  "id": "D17",
+  "file": "clips/D17-punch-card-machine.mp4",
+  "what": "Cards flicking into a card machine hopper",
+  "tags": [
+   "punched",
+   "cards",
+   "machine",
+   "feed"
+  ],
+  "source_url": "https://archive.org/details/OnGuard1956",
+  "licence": "Public domain (item licenceurl/Prelinger Archives on archive.org)",
+  "credit": "On Guard! The Story of SAGE (1956), Prelinger Archives",
+  "best_frame": 6,
+  "circle": null,
+  "dark": false,
+  "motion": "down",
+  "rating": 3
+ },
+ {
+  "id": "D18",
+  "file": "clips/D18-assembly-line-frames.mp4",
+  "what": "Car chassis riding down an endless assembly line",
+  "tags": [
+   "assembly",
+   "line",
+   "chassis",
+   "factory",
+   "advance"
+  ],
+  "source_url": "https://archive.org/details/MasterHa1936_4",
+  "licence": "Public domain (item licenceurl/Prelinger Archives on archive.org)",
+  "credit": "Master Hands (1936) part 4, Prelinger Archives",
+  "best_frame": 6,
+  "circle": null,
+  "dark": true,
+  "motion": "in",
+  "rating": 5
+ },
+ {
+  "id": "D19",
+  "file": "clips/D19-brake-drum-turning.mp4",
+  "what": "Round brake drum spun on the line, dead centre",
+  "tags": [
+   "drum",
+   "wheel",
+   "round",
+   "assembly",
+   "spin"
+  ],
+  "source_url": "https://archive.org/details/MasterHa1936_4",
+  "licence": "Public domain (item licenceurl/Prelinger Archives on archive.org)",
+  "credit": "Master Hands (1936) part 4, Prelinger Archives",
+  "best_frame": 6,
+  "circle": [
+   0.52,
+   0.55,
+   0.25
+  ],
+  "dark": true,
+  "motion": "spin",
+  "rating": 5
+ },
+ {
+  "id": "D20",
+  "file": "clips/D20-car-body-descends.mp4",
+  "what": "Car body lowered onto the chassis",
+  "tags": [
+   "car",
+   "body",
+   "crane",
+   "lower",
+   "assembly"
+  ],
+  "source_url": "https://archive.org/details/MasterHa1936_4",
+  "licence": "Public domain (item licenceurl/Prelinger Archives on archive.org)",
+  "credit": "Master Hands (1936) part 4, Prelinger Archives",
+  "best_frame": 6,
+  "circle": null,
+  "dark": true,
+  "motion": "down",
+  "rating": 4
+ },
+ {
+  "id": "D21",
+  "file": "clips/D21-flywheel-spinning.mp4",
+  "what": "Huge flywheel spinning in the plant",
+  "tags": [
+   "flywheel",
+   "wheel",
+   "spin",
+   "power"
+  ],
+  "source_url": "https://archive.org/details/MasterHa1936",
+  "licence": "Public domain (item licenceurl/Prelinger Archives on archive.org)",
+  "credit": "Master Hands (1936) part 1, Prelinger Archives",
+  "best_frame": 6,
+  "circle": [
+   0.5,
+   0.45,
+   0.3
+  ],
+  "dark": true,
+  "motion": "spin",
+  "rating": 5
+ },
+ {
+  "id": "D22",
+  "file": "clips/D22-gear-rim-racing.mp4",
+  "what": "Toothed gear rim whipping round",
+  "tags": [
+   "gear",
+   "teeth",
+   "spin",
+   "machine"
+  ],
+  "source_url": "https://archive.org/details/MasterHa1936",
+  "licence": "Public domain (item licenceurl/Prelinger Archives on archive.org)",
+  "credit": "Master Hands (1936) part 1, Prelinger Archives",
+  "best_frame": 6,
+  "circle": null,
+  "dark": true,
+  "motion": "spin",
+  "rating": 4
+ },
+ {
+  "id": "D23",
+  "file": "clips/D23-pressure-gauge-needle.mp4",
+  "what": "Round gauge with needle swinging up",
+  "tags": [
+   "gauge",
+   "dial",
+   "needle",
+   "pressure",
+   "circle"
+  ],
+  "source_url": "https://archive.org/details/MasterHa1936",
+  "licence": "Public domain (item licenceurl/Prelinger Archives on archive.org)",
+  "credit": "Master Hands (1936) part 1, Prelinger Archives",
+  "best_frame": 6,
+  "circle": [
+   0.48,
+   0.45,
+   0.34
+  ],
+  "dark": true,
+  "motion": "right",
+  "rating": 4
+ },
+ {
+  "id": "D24",
+  "file": "clips/D24-forge-flames.mp4",
+  "what": "Flames bursting round a foundry furnace wheel",
+  "tags": [
+   "furnace",
+   "fire",
+   "flames",
+   "foundry"
+  ],
+  "source_url": "https://archive.org/details/MasterHa1936_2",
+  "licence": "Public domain (item licenceurl/Prelinger Archives on archive.org)",
+  "credit": "Master Hands (1936) part 2, Prelinger Archives",
+  "best_frame": 6,
+  "circle": null,
+  "dark": true,
+  "motion": "burst",
+  "rating": 4
+ },
+ {
+  "id": "D25",
+  "file": "clips/D25-ladle-pours-white-metal.mp4",
+  "what": "Round ladle pouring white-hot iron, flames leaping",
+  "tags": [
+   "molten",
+   "metal",
+   "pour",
+   "ladle",
+   "fire"
+  ],
+  "source_url": "https://archive.org/details/MasterHa1936_2",
+  "licence": "Public domain (item licenceurl/Prelinger Archives on archive.org)",
+  "credit": "Master Hands (1936) part 2, Prelinger Archives",
+  "best_frame": 6,
+  "circle": [
+   0.67,
+   0.31,
+   0.17
+  ],
+  "dark": true,
+  "motion": "down",
+  "rating": 5
+ },
+ {
+  "id": "D26",
+  "file": "clips/D26-grinder-sparks.mp4",
+  "what": "Shower of grinder sparks",
+  "tags": [
+   "sparks",
+   "grinder",
+   "burst",
+   "metal"
+  ],
+  "source_url": "https://archive.org/details/MasterHa1936_3",
+  "licence": "Public domain (item licenceurl/Prelinger Archives on archive.org)",
+  "credit": "Master Hands (1936) part 3, Prelinger Archives",
+  "best_frame": 6,
+  "circle": null,
+  "dark": true,
+  "motion": "down",
+  "rating": 4
+ },
+ {
+  "id": "D27",
+  "file": "clips/D27-molten-steel-channel.mp4",
+  "what": "White river of molten steel down a channel",
+  "tags": [
+   "molten",
+   "steel",
+   "pour",
+   "stream"
+  ],
+  "source_url": "https://archive.org/details/SteelASy1936",
+  "licence": "Public domain (item licenceurl/Prelinger Archives on archive.org)",
+  "credit": "Steel: A Symphony of Industry (1936), Prelinger Archives",
+  "best_frame": 6,
+  "circle": null,
+  "dark": true,
+  "motion": "down",
+  "rating": 5
+ },
+ {
+  "id": "D28",
+  "file": "clips/D28-steel-ladle-boiling.mp4",
+  "what": "Boiling glowing ladle of steel throwing sparks",
+  "tags": [
+   "molten",
+   "steel",
+   "ladle",
+   "boil",
+   "glow"
+  ],
+  "source_url": "https://archive.org/details/SteelASy1936",
+  "licence": "Public domain (item licenceurl/Prelinger Archives on archive.org)",
+  "credit": "Steel: A Symphony of Industry (1936), Prelinger Archives",
+  "best_frame": 6,
+  "circle": null,
+  "dark": true,
+  "motion": "burst",
+  "rating": 4
+ },
+ {
+  "id": "D29",
+  "file": "clips/D29-giant-gear-hoisted.mp4",
+  "what": "Giant round gear hoisted in a dark foundry",
+  "tags": [
+   "gear",
+   "wheel",
+   "hoist",
+   "circle",
+   "turn"
+  ],
+  "source_url": "https://archive.org/details/SteelASy1936",
+  "licence": "Public domain (item licenceurl/Prelinger Archives on archive.org)",
+  "credit": "Steel: A Symphony of Industry (1936), Prelinger Archives",
+  "best_frame": 6,
+  "circle": [
+   0.47,
+   0.53,
+   0.24
+  ],
+  "dark": true,
+  "motion": "spin",
+  "rating": 4
+ },
+ {
+  "id": "D30",
+  "file": "clips/D30-glowing-ingot-rush.mp4",
+  "what": "White-hot slab rushing along the rollers toward camera",
+  "tags": [
+   "hot",
+   "steel",
+   "slab",
+   "roll",
+   "rush"
+  ],
+  "source_url": "https://archive.org/details/SteelASy1936",
+  "licence": "Public domain (item licenceurl/Prelinger Archives on archive.org)",
+  "credit": "Steel: A Symphony of Industry (1936), Prelinger Archives",
+  "best_frame": 6,
+  "circle": null,
+  "dark": true,
+  "motion": "in",
+  "rating": 5
+ },
+ {
+  "id": "E01",
+  "file": "clips/E01-lava-fountain-night.mp4",
+  "what": "Golden lava fountain and river in black night",
+  "tags": [
+   "lava",
+   "fountain",
+   "erupt",
+   "spray",
+   "night"
+  ],
+  "source_url": "https://archive.org/details/gov.archives.arc.68933",
+  "licence": "Public domain (US Air Force film, National Archives)",
+  "credit": "US Air Force / National Archives, Volcano Eruptions (Kilauea)",
+  "best_frame": 6,
+  "circle": null,
+  "dark": true,
+  "motion": "up",
+  "rating": 5
+ },
+ {
+  "id": "E02",
+  "file": "clips/E02-lava-fountain-tall.mp4",
+  "what": "Tall column of lava jetting upward in darkness",
+  "tags": [
+   "lava",
+   "fountain",
+   "jet",
+   "erupt"
+  ],
+  "source_url": "https://archive.org/details/gov.archives.arc.68933",
+  "licence": "Public domain (US Air Force film, National Archives)",
+  "credit": "US Air Force / National Archives, Volcano Eruptions (Kilauea)",
+  "best_frame": 6,
+  "circle": null,
+  "dark": true,
+  "motion": "up",
+  "rating": 5
+ },
+ {
+  "id": "E03",
+  "file": "clips/E03-lava-curtain-day.mp4",
+  "what": "Giant red lava fountain over the crater",
+  "tags": [
+   "lava",
+   "eruption",
+   "volcano",
+   "spray"
+  ],
+  "source_url": "https://archive.org/details/gov.archives.arc.68933",
+  "licence": "Public domain (US Air Force film, National Archives)",
+  "credit": "US Air Force / National Archives, Volcano Eruptions (Kilauea)",
+  "best_frame": 6,
+  "circle": null,
+  "dark": false,
+  "motion": "up",
+  "rating": 4
+ },
+ {
+  "id": "G01",
+  "file": "clips/G01-muybridge-galloping-horse.mp4",
+  "what": "Muybridge galloping horse and rider flickering on a screen",
+  "tags": [
+   "horse",
+   "gallop",
+   "run",
+   "silhouette",
+   "motion"
+  ],
+  "source_url": "https://archive.org/details/0882_Muybridge_Motion_Picture_Experiments_13_53_57_00",
+  "licence": "Public domain (Prelinger Archives collection; Muybridge images are pre-1900)",
+  "credit": "Prelinger Archives (Muybridge motion picture experiments)",
+  "best_frame": 6,
+  "circle": null,
+  "dark": true,
+  "motion": "left",
+  "rating": 3
+ },
+ {
+  "id": "G02",
+  "file": "clips/G02-projector-reels-lens.mp4",
+  "what": "Film projector with twin spoked reels and lens",
+  "tags": [
+   "projector",
+   "reels",
+   "lens",
+   "film",
+   "spin"
+  ],
+  "source_url": "https://archive.org/details/16mmMoti1961_2",
+  "licence": "Public domain (item licenceurl on archive.org, Prelinger Archives)",
+  "credit": "US Air Force training film TF 1-5421a (1961), Prelinger Archives",
+  "best_frame": 6,
+  "circle": [
+   0.47,
+   0.14,
+   0.14
+  ],
+  "dark": true,
+  "motion": "spin",
+  "rating": 4
+ },
+ {
+  "id": "G03",
+  "file": "clips/G03-projector-film-rollers.mp4",
+  "what": "Film threading over round projector rollers close-up",
+  "tags": [
+   "projector",
+   "rollers",
+   "film",
+   "thread"
+  ],
+  "source_url": "https://archive.org/details/16mmMoti1961_2",
+  "licence": "Public domain (item licenceurl on archive.org, Prelinger Archives)",
+  "credit": "US Air Force training film TF 1-5421a (1961), Prelinger Archives",
+  "best_frame": 6,
+  "circle": null,
+  "dark": true,
+  "motion": "spin",
+  "rating": 3
+ },
+ {
+  "id": "G04",
+  "file": "clips/G04-crowd-legs-walking.mp4",
+  "what": "Legs of a crowd striding past on a sunlit pavement",
+  "tags": [
+   "crowd",
+   "legs",
+   "walk",
+   "march",
+   "street"
+  ],
+  "source_url": "https://archive.org/details/america_marching_on",
+  "licence": "Public domain (item licenceurl on archive.org, Prelinger Archives)",
+  "credit": "America Marching On, Prelinger Archives",
+  "best_frame": 6,
+  "circle": null,
+  "dark": false,
+  "motion": "left",
+  "rating": 4
+ },
+ {
+  "id": "G05",
+  "file": "clips/G05-traffic-from-above.mp4",
+  "what": "1930s cars crossing a street seen from high above",
+  "tags": [
+   "street",
+   "traffic",
+   "cars",
+   "cross",
+   "city"
+  ],
+  "source_url": "https://archive.org/details/america_marching_on",
+  "licence": "Public domain (item licenceurl on archive.org, Prelinger Archives)",
+  "credit": "America Marching On, Prelinger Archives",
+  "best_frame": 6,
+  "circle": null,
+  "dark": false,
+  "motion": "right",
+  "rating": 3
+ },
+ {
+  "id": "S01",
+  "file": "clips/S01-aurora-over-limb.mp4",
+  "what": "Green and red aurora rippling along the limb from the space station",
+  "tags": [
+   "aurora",
+   "ribbon",
+   "glow",
+   "orbit",
+   "earth"
+  ],
+  "source_url": "https://images.nasa.gov/details/jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition",
+  "licence": "Public domain (NASA media usage guidelines; US government work, credit NASA)",
+  "credit": "NASA / ISS Expedition 67-68 crews",
+  "best_frame": 6,
+  "circle": null,
+  "dark": true,
+  "motion": "right",
+  "rating": 5
+ },
+ {
+  "id": "S02",
+  "file": "clips/S02-earth-night-lights-orbit.mp4",
+  "what": "Night Earth from orbit rolling past with lights under clouds",
+  "tags": [
+   "earth",
+   "night",
+   "city",
+   "lights",
+   "orbit",
+   "rush"
+  ],
+  "source_url": "https://images.nasa.gov/details/jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition",
+  "licence": "Public domain (NASA media usage guidelines; US government work, credit NASA)",
+  "credit": "NASA / ISS Expedition 67-68 crews",
+  "best_frame": 6,
+  "circle": null,
+  "dark": true,
+  "motion": "down",
+  "rating": 4
+ },
+ {
+  "id": "S03",
+  "file": "clips/S03-orbital-dawn-flash.mp4",
+  "what": "Thin blue limb igniting into a white dawn blade",
+  "tags": [
+   "sunrise",
+   "limb",
+   "flash",
+   "dawn",
+   "orbit"
+  ],
+  "source_url": "https://images.nasa.gov/details/jsc2023m000111_Earth_in_4K_Space_Station_Expedition_67_68_Edition",
+  "licence": "Public domain (NASA media usage guidelines; US government work, credit NASA)",
+  "credit": "NASA / ISS Expedition 67-68 crews",
+  "best_frame": 14,
+  "circle": null,
+  "dark": true,
+  "motion": "burst",
+  "rating": 5
+ },
+ {
+  "id": "S04",
+  "file": "clips/S04-jupiter-globe-turning.mp4",
+  "what": "Whole Jupiter globe with the red spot turning on black",
+  "tags": [
+   "jupiter",
+   "planet",
+   "globe",
+   "spin",
+   "sphere"
+  ],
+  "source_url": "https://images.nasa.gov/details/GSFC_20190808_HST_m13279_Jupiter",
+  "licence": "Public domain (NASA media usage guidelines; US government work, credit NASA)",
+  "credit": "NASA Goddard / Hubble (credit NASA, ESA)",
+  "best_frame": 6,
+  "circle": [
+   0.5,
+   0.5,
+   0.29
+  ],
+  "dark": true,
+  "motion": "spin",
+  "rating": 4
+ },
+ {
+  "id": "W01",
+  "file": "clips/W01-wind-tunnel-vanes.mp4",
+  "what": "Huge circular wind tunnel screen with tiny figures",
+  "tags": [
+   "wind",
+   "tunnel",
+   "circle",
+   "vanes",
+   "silhouette"
+  ],
+  "source_url": "https://archive.org/details/342-usaf-24523-r1",
+  "licence": "Public domain (US Air Force work, National Archives)",
+  "credit": "US Air Force / National Archives 342-USAF-24523",
+  "best_frame": 6,
+  "circle": [
+   0.5,
+   0.5,
+   0.45
+  ],
+  "dark": true,
+  "motion": "still",
+  "rating": 4
+ },
+ {
+  "id": "W02",
+  "file": "clips/W02-tunnel-silhouettes.mp4",
+  "what": "Figures silhouetted in a round test tunnel around a model",
+  "tags": [
+   "tunnel",
+   "circle",
+   "silhouette",
+   "model"
+  ],
+  "source_url": "https://archive.org/details/342-usaf-24523-r1",
+  "licence": "Public domain (US Air Force work, National Archives)",
+  "credit": "US Air Force / National Archives 342-USAF-24523",
+  "best_frame": 6,
+  "circle": [
+   0.5,
+   0.55,
+   0.3
+  ],
+  "dark": true,
+  "motion": "still",
+  "rating": 4
+ }
+]

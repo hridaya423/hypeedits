@@ -1,0 +1,4580 @@
+[
+ {
+  "role": "tick",
+  "file": "tick-1.wav",
+  "rank": 1,
+  "source_title": "Relay 2",
+  "author": "JoontheFloof",
+  "page_url": "https://freesound.org/people/JoontheFloof/sounds/740252/",
+  "licence": "CC0 1.0",
+  "onset_ms": 0.83,
+  "soft_head": false,
+  "peak_ms": 6.2,
+  "dur": 0.048,
+  "lufs": null,
+  "rms_dbfs": -21.0,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 9746,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.884,
+   "match_query": "a small dry mechanical relay click",
+   "decoys": [
+    "a computer beep",
+    "a drum hit",
+    "a water drop"
+   ],
+   "match": "plausible",
+   "z": 2.85,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a soft key release click",
+    "a ratchet clicking"
+   ]
+  },
+  "edit": "cut at 0.180s of source",
+  "sources": [
+   {
+    "id": "fs-740252",
+    "title": "Relay 2",
+    "author": "JoontheFloof",
+    "page": "https://freesound.org/people/JoontheFloof/sounds/740252/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "tock",
+  "file": "tock-1.wav",
+  "rank": 1,
+  "source_title": "Relay 2",
+  "author": "JoontheFloof",
+  "page_url": "https://freesound.org/people/JoontheFloof/sounds/740252/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 7.4,
+  "dur": 0.057,
+  "lufs": null,
+  "rms_dbfs": -21.7,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 8195,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.898,
+   "match_query": "a small dry mechanical relay click",
+   "decoys": [
+    "a computer beep",
+    "a drum hit",
+    "a water drop"
+   ],
+   "match": "strong",
+   "z": 3.19,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a soft key release click",
+    "a ratchet clicking"
+   ]
+  },
+  "edit": "cut at 0.180s, resampled -3 semitones",
+  "sources": [
+   {
+    "id": "fs-740252",
+    "title": "Relay 2",
+    "author": "JoontheFloof",
+    "page": "https://freesound.org/people/JoontheFloof/sounds/740252/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "tick",
+  "file": "tick-2.wav",
+  "rank": 2,
+  "source_title": "Desk lamp switch",
+  "author": "jsbarrett",
+  "page_url": "https://freesound.org/people/jsbarrett/sounds/395125/",
+  "licence": "CC0 1.0",
+  "onset_ms": 0.92,
+  "soft_head": false,
+  "peak_ms": 1.8,
+  "dur": 0.06,
+  "lufs": null,
+  "rms_dbfs": -28.9,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 8868,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.974,
+   "match_query": "a small dry mechanical relay click",
+   "decoys": [
+    "a computer beep",
+    "a drum hit",
+    "a water drop"
+   ],
+   "match": "weak",
+   "z": 2.36,
+   "p_vs_decoys": 0.987,
+   "sounds_like": [
+    "a soft key release click",
+    "a single mechanical keyboard key press"
+   ]
+  },
+  "edit": "cut at 0.072s of source",
+  "sources": [
+   {
+    "id": "fs-395125",
+    "title": "Desk lamp switch",
+    "author": "jsbarrett",
+    "page": "https://freesound.org/people/jsbarrett/sounds/395125/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "tock",
+  "file": "tock-2.wav",
+  "rank": 2,
+  "source_title": "Desk lamp switch",
+  "author": "jsbarrett",
+  "page_url": "https://freesound.org/people/jsbarrett/sounds/395125/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 2.2,
+  "dur": 0.075,
+  "lufs": null,
+  "rms_dbfs": -29.0,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 7039,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.97,
+   "match_query": "a small dry mechanical relay click",
+   "decoys": [
+    "a computer beep",
+    "a drum hit",
+    "a water drop"
+   ],
+   "match": "plausible",
+   "z": 2.68,
+   "p_vs_decoys": 0.999,
+   "sounds_like": [
+    "a soft key release click",
+    "a single mechanical keyboard key press"
+   ]
+  },
+  "edit": "cut at 0.072s, resampled -4 semitones",
+  "sources": [
+   {
+    "id": "fs-395125",
+    "title": "Desk lamp switch",
+    "author": "jsbarrett",
+    "page": "https://freesound.org/people/jsbarrett/sounds/395125/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "tick",
+  "file": "tick-3.wav",
+  "rank": 3,
+  "source_title": "On or off light switch tap",
+  "author": "Mixkit",
+  "page_url": "https://mixkit.co/free-sound-effects/switch/",
+  "licence": "Mixkit Sound Effects Free License",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 1.9,
+  "dur": 0.06,
+  "lufs": null,
+  "rms_dbfs": -22.0,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 3264,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.867,
+   "match_query": "a small dry mechanical relay click",
+   "decoys": [
+    "a computer beep",
+    "a drum hit",
+    "a water drop"
+   ],
+   "match": "strong",
+   "z": 3.29,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a wooden block hit",
+    "a soft key release click"
+   ]
+  },
+  "edit": "cut at 0.000s of source",
+  "sources": [
+   {
+    "id": "mk-2585",
+    "title": "On or off light switch tap",
+    "author": "Mixkit",
+    "page": "https://mixkit.co/free-sound-effects/switch/",
+    "licence": "Mixkit Sound Effects Free License",
+    "licence_how": "https://mixkit.co/license/#sfxFree"
+   }
+  ]
+ },
+ {
+  "role": "tock",
+  "file": "tock-3.wav",
+  "rank": 3,
+  "source_title": "On or off light switch tap",
+  "author": "Mixkit",
+  "page_url": "https://mixkit.co/free-sound-effects/switch/",
+  "licence": "Mixkit Sound Effects Free License",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 2.0,
+  "dur": 0.071,
+  "lufs": null,
+  "rms_dbfs": -22.4,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 2744,
+  "earshot_verdict": {
+   "realness": "uncertain",
+   "p_real": 0.706,
+   "match_query": "a small dry mechanical relay click",
+   "decoys": [
+    "a computer beep",
+    "a drum hit",
+    "a water drop"
+   ],
+   "match": "plausible",
+   "z": 2.99,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a wooden block hit",
+    "a snare hit"
+   ]
+  },
+  "edit": "cut at 0.000s, resampled -3 semitones",
+  "sources": [
+   {
+    "id": "mk-2585",
+    "title": "On or off light switch tap",
+    "author": "Mixkit",
+    "page": "https://mixkit.co/free-sound-effects/switch/",
+    "licence": "Mixkit Sound Effects Free License",
+    "licence_how": "https://mixkit.co/license/#sfxFree"
+   }
+  ]
+ },
+ {
+  "role": "cut-wood",
+  "file": "cut-wood-1.wav",
+  "rank": 1,
+  "source_title": "Knocking on Wood Door (1)",
+  "author": "Flem0527",
+  "page_url": "https://freesound.org/people/Flem0527/sounds/629987/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 2.2,
+  "dur": 0.172,
+  "lufs": null,
+  "rms_dbfs": -24.0,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 725,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.924,
+   "match_query": "a short sharp wooden knock",
+   "decoys": [
+    "a computer beep",
+    "a drum hit",
+    "a water splash"
+   ],
+   "match": "strong",
+   "z": 3.08,
+   "p_vs_decoys": 0.992,
+   "sounds_like": [
+    "a wooden block hit",
+    "a wooden knock"
+   ]
+  },
+  "edit": "cut at 0.332s of source",
+  "sources": [
+   {
+    "id": "fs-629987",
+    "title": "Knocking on Wood Door (1)",
+    "author": "Flem0527",
+    "page": "https://freesound.org/people/Flem0527/sounds/629987/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "cut-wood",
+  "file": "cut-wood-2.wav",
+  "rank": 2,
+  "source_title": "Small Wood Piece Sound",
+  "author": "qubodup",
+  "page_url": "https://freesound.org/people/qubodup/sounds/822567/",
+  "licence": "CC0 1.0",
+  "onset_ms": 0.31,
+  "soft_head": false,
+  "peak_ms": 1.7,
+  "dur": 0.25,
+  "lufs": null,
+  "rms_dbfs": -23.2,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 3038,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.959,
+   "match_query": "a short sharp wooden knock",
+   "decoys": [
+    "a computer beep",
+    "a drum hit",
+    "a water splash"
+   ],
+   "match": "weak",
+   "z": 2.27,
+   "p_vs_decoys": 0.994,
+   "sounds_like": [
+    "ice cubes in a glass",
+    "a wooden block hit"
+   ]
+  },
+  "edit": "cut at 0.000s of source",
+  "sources": [
+   {
+    "id": "fs-822567",
+    "title": "Small Wood Piece Sound",
+    "author": "qubodup",
+    "page": "https://freesound.org/people/qubodup/sounds/822567/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "cut-wood",
+  "file": "cut-wood-3.wav",
+  "rank": 3,
+  "source_title": "Single Rock Hitting wood 3.wav",
+  "author": "worthahep88",
+  "page_url": "https://freesound.org/people/worthahep88/sounds/319223/",
+  "licence": "CC0 1.0",
+  "onset_ms": 0.52,
+  "soft_head": false,
+  "peak_ms": 1.0,
+  "dur": 0.076,
+  "lufs": null,
+  "rms_dbfs": -22.0,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 1561,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.895,
+   "match_query": "a short sharp wooden knock",
+   "decoys": [
+    "a computer beep",
+    "a drum hit",
+    "a water splash"
+   ],
+   "match": "plausible",
+   "z": 2.9,
+   "p_vs_decoys": 0.976,
+   "sounds_like": [
+    "a wooden block hit",
+    "a snare hit"
+   ]
+  },
+  "edit": "cut at 0.038s of source",
+  "sources": [
+   {
+    "id": "fs-319223",
+    "title": "Single Rock Hitting wood 3.wav",
+    "author": "worthahep88",
+    "page": "https://freesound.org/people/worthahep88/sounds/319223/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "cut-metal",
+  "file": "cut-metal-1.wav",
+  "rank": 1,
+  "source_title": "Metal hammer hit",
+  "author": "Mixkit",
+  "page_url": "https://mixkit.co/free-sound-effects/metal/",
+  "licence": "Mixkit Sound Effects Free License",
+  "onset_ms": 0.27,
+  "soft_head": false,
+  "peak_ms": 0.5,
+  "dur": 0.248,
+  "lufs": null,
+  "rms_dbfs": -22.6,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 2437,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.829,
+   "match_query": "a short tight metal hit",
+   "decoys": [
+    "a computer beep",
+    "a drum hit",
+    "a water splash"
+   ],
+   "match": "strong",
+   "z": 3.43,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a glass ting",
+    "a triangle hit"
+   ]
+  },
+  "edit": "cut at 0.100s of source",
+  "sources": [
+   {
+    "id": "mk-833",
+    "title": "Metal hammer hit",
+    "author": "Mixkit",
+    "page": "https://mixkit.co/free-sound-effects/metal/",
+    "licence": "Mixkit Sound Effects Free License",
+    "licence_how": "https://mixkit.co/license/#sfxFree"
+   }
+  ]
+ },
+ {
+  "role": "cut-metal",
+  "file": "cut-metal-2.wav",
+  "rank": 2,
+  "source_title": "Glass hitting a metal",
+  "author": "Mixkit",
+  "page_url": "https://mixkit.co/free-sound-effects/metal/",
+  "licence": "Mixkit Sound Effects Free License",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 36.8,
+  "dur": 0.178,
+  "lufs": null,
+  "rms_dbfs": -21.6,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 2712,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.906,
+   "match_query": "a short tight metal hit",
+   "decoys": [
+    "a computer beep",
+    "a drum hit",
+    "a water splash"
+   ],
+   "match": "strong",
+   "z": 3.9,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a soft key release click",
+    "a glass ting"
+   ]
+  },
+  "edit": "cut at 0.028s of source",
+  "sources": [
+   {
+    "id": "mk-2183",
+    "title": "Glass hitting a metal",
+    "author": "Mixkit",
+    "page": "https://mixkit.co/free-sound-effects/metal/",
+    "licence": "Mixkit Sound Effects Free License",
+    "licence_how": "https://mixkit.co/license/#sfxFree"
+   }
+  ]
+ },
+ {
+  "role": "cut-metal",
+  "file": "cut-metal-3.wav",
+  "rank": 3,
+  "source_title": "Metal grill quick hit",
+  "author": "Mixkit",
+  "page_url": "https://mixkit.co/free-sound-effects/metal/",
+  "licence": "Mixkit Sound Effects Free License",
+  "onset_ms": 0.71,
+  "soft_head": false,
+  "peak_ms": 1.6,
+  "dur": 0.248,
+  "lufs": null,
+  "rms_dbfs": -27.1,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 11791,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.924,
+   "match_query": "a short tight metal hit",
+   "decoys": [
+    "a computer beep",
+    "a drum hit",
+    "a water splash"
+   ],
+   "match": "plausible",
+   "z": 2.81,
+   "p_vs_decoys": 0.998,
+   "sounds_like": [
+    "keys jingling",
+    "ice cubes in a glass"
+   ]
+  },
+  "edit": "cut at 0.122s of source",
+  "sources": [
+   {
+    "id": "mk-2177",
+    "title": "Metal grill quick hit",
+    "author": "Mixkit",
+    "page": "https://mixkit.co/free-sound-effects/metal/",
+    "licence": "Mixkit Sound Effects Free License",
+    "licence_how": "https://mixkit.co/license/#sfxFree"
+   }
+  ]
+ },
+ {
+  "role": "cut-stone",
+  "file": "cut-stone-1.wav",
+  "rank": 1,
+  "source_title": "Stone.wav",
+  "author": "danielpodlovics",
+  "page_url": "https://freesound.org/people/danielpodlovics/sounds/530354/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 2.6,
+  "dur": 0.247,
+  "lufs": null,
+  "rms_dbfs": -20.9,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 1686,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.932,
+   "match_query": "a short stone on stone clack",
+   "decoys": [
+    "a computer beep",
+    "a drum hit",
+    "a water splash"
+   ],
+   "match": "strong",
+   "z": 3.23,
+   "p_vs_decoys": 0.999,
+   "sounds_like": [
+    "a punchy impact hit",
+    "a wooden block hit"
+   ]
+  },
+  "edit": "cut at 0.006s of source",
+  "sources": [
+   {
+    "id": "fs-530354",
+    "title": "Stone.wav",
+    "author": "danielpodlovics",
+    "page": "https://freesound.org/people/danielpodlovics/sounds/530354/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "cut-stone",
+  "file": "cut-stone-2.wav",
+  "rank": 2,
+  "source_title": "Single Rock hitting wood 4.wav",
+  "author": "worthahep88",
+  "page_url": "https://freesound.org/people/worthahep88/sounds/319227/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 1.9,
+  "dur": 0.077,
+  "lufs": null,
+  "rms_dbfs": -23.8,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 1215,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.937,
+   "match_query": "a short stone on stone clack",
+   "decoys": [
+    "a computer beep",
+    "a drum hit",
+    "a water splash"
+   ],
+   "match": "plausible",
+   "z": 2.64,
+   "p_vs_decoys": 0.819,
+   "sounds_like": [
+    "a wooden block hit",
+    "a snare hit"
+   ]
+  },
+  "edit": "cut at 0.068s of source",
+  "sources": [
+   {
+    "id": "fs-319227",
+    "title": "Single Rock hitting wood 4.wav",
+    "author": "worthahep88",
+    "page": "https://freesound.org/people/worthahep88/sounds/319227/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "cut-stone",
+  "file": "cut-stone-3.wav",
+  "rank": 3,
+  "source_title": "Single Rock hitting wood 2.wav",
+  "author": "worthahep88",
+  "page_url": "https://freesound.org/people/worthahep88/sounds/319228/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 1.2,
+  "dur": 0.069,
+  "lufs": null,
+  "rms_dbfs": -23.9,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 1894,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.914,
+   "match_query": "a short stone on stone clack",
+   "decoys": [
+    "a computer beep",
+    "a drum hit",
+    "a water splash"
+   ],
+   "match": "plausible",
+   "z": 2.51,
+   "p_vs_decoys": 0.747,
+   "sounds_like": [
+    "a wooden block hit",
+    "a snare hit"
+   ]
+  },
+  "edit": "cut at 0.092s of source",
+  "sources": [
+   {
+    "id": "fs-319228",
+    "title": "Single Rock hitting wood 2.wav",
+    "author": "worthahep88",
+    "page": "https://freesound.org/people/worthahep88/sounds/319228/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "cut-glass",
+  "file": "cut-glass-1.wav",
+  "rank": 1,
+  "source_title": "Wine glass clink",
+  "author": "Mixkit",
+  "page_url": "https://mixkit.co/free-sound-effects/glass/",
+  "licence": "Mixkit Sound Effects Free License",
+  "onset_ms": 0.77,
+  "soft_head": false,
+  "peak_ms": 1.7,
+  "dur": 0.25,
+  "lufs": null,
+  "rms_dbfs": -22.4,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 2221,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.772,
+   "match_query": "a short glass tap clink",
+   "decoys": [
+    "a computer beep",
+    "a drum hit",
+    "a wooden knock"
+   ],
+   "match": "strong",
+   "z": 3.15,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a glass ting",
+    "a wine glass ring"
+   ]
+  },
+  "edit": "cut at 0.008s of source",
+  "sources": [
+   {
+    "id": "mk-2936",
+    "title": "Wine glass clink",
+    "author": "Mixkit",
+    "page": "https://mixkit.co/free-sound-effects/glass/",
+    "licence": "Mixkit Sound Effects Free License",
+    "licence_how": "https://mixkit.co/license/#sfxFree"
+   }
+  ]
+ },
+ {
+  "role": "cut-glass",
+  "file": "cut-glass-2.wav",
+  "rank": 2,
+  "source_title": "9.wav",
+  "author": "adcbicycle",
+  "page_url": "https://freesound.org/people/adcbicycle/sounds/14062/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 3.0,
+  "dur": 0.245,
+  "lufs": null,
+  "rms_dbfs": -20.7,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 5617,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.958,
+   "match_query": "a short glass tap clink",
+   "decoys": [
+    "a computer beep",
+    "a drum hit",
+    "a wooden knock"
+   ],
+   "match": "plausible",
+   "z": 2.93,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "ice cubes in a glass",
+    "a glass ting"
+   ]
+  },
+  "edit": "cut at 0.004s of source",
+  "sources": [
+   {
+    "id": "fs-14062",
+    "title": "9.wav",
+    "author": "adcbicycle",
+    "page": "https://freesound.org/people/adcbicycle/sounds/14062/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "cut-glass",
+  "file": "cut-glass-3.wav",
+  "rank": 3,
+  "source_title": "Mug_Tap.wav",
+  "author": "BaggoNotes",
+  "page_url": "https://freesound.org/people/BaggoNotes/sounds/704260/",
+  "licence": "CC0 1.0",
+  "onset_ms": 0.29,
+  "soft_head": false,
+  "peak_ms": 0.8,
+  "dur": 0.082,
+  "lufs": null,
+  "rms_dbfs": -21.6,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 5705,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.868,
+   "match_query": "a short glass tap clink",
+   "decoys": [
+    "a computer beep",
+    "a drum hit",
+    "a wooden knock"
+   ],
+   "match": "plausible",
+   "z": 2.64,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a glass ting",
+    "ice cubes in a glass"
+   ]
+  },
+  "edit": "cut at 0.000s of source",
+  "sources": [
+   {
+    "id": "fs-704260",
+    "title": "Mug_Tap.wav",
+    "author": "BaggoNotes",
+    "page": "https://freesound.org/people/BaggoNotes/sounds/704260/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "cut-shutter",
+  "file": "cut-shutter-1.wav",
+  "rank": 1,
+  "source_title": "Camera shutter hard click",
+  "author": "Mixkit",
+  "page_url": "https://mixkit.co/free-sound-effects/camera/",
+  "licence": "Mixkit Sound Effects Free License",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 25.7,
+  "dur": 0.242,
+  "lufs": null,
+  "rms_dbfs": -25.8,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 5409,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.832,
+   "match_query": "a camera shutter click",
+   "decoys": [
+    "a computer beep",
+    "a drum hit",
+    "a water splash"
+   ],
+   "match": "strong",
+   "z": 4.79,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a camera shutter click",
+    "a single mechanical keyboard key press"
+   ]
+  },
+  "edit": "cut at 0.116s of source",
+  "sources": [
+   {
+    "id": "mk-1430",
+    "title": "Camera shutter hard click",
+    "author": "Mixkit",
+    "page": "https://mixkit.co/free-sound-effects/camera/",
+    "licence": "Mixkit Sound Effects Free License",
+    "licence_how": "https://mixkit.co/license/#sfxFree"
+   }
+  ]
+ },
+ {
+  "role": "cut-shutter",
+  "file": "cut-shutter-2.wav",
+  "rank": 2,
+  "source_title": "35mm Film Camera Shutter With Motorised Winder (3)",
+  "author": "Fission9",
+  "page_url": "https://freesound.org/people/Fission9/sounds/693869/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 145.2,
+  "dur": 0.245,
+  "lufs": null,
+  "rms_dbfs": -29.0,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 6833,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.959,
+   "match_query": "a camera shutter click",
+   "decoys": [
+    "a computer beep",
+    "a drum hit",
+    "a water splash"
+   ],
+   "match": "strong",
+   "z": 4.61,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a camera shutter click",
+    "a soft key release click"
+   ]
+  },
+  "edit": "cut at 0.040s of source",
+  "sources": [
+   {
+    "id": "fs-693869",
+    "title": "35mm Film Camera Shutter With Motorised Winder (3)",
+    "author": "Fission9",
+    "page": "https://freesound.org/people/Fission9/sounds/693869/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "cut-shutter",
+  "file": "cut-shutter-3.wav",
+  "rank": 3,
+  "source_title": "Nice Camera click.wav",
+  "author": "mmaruska",
+  "page_url": "https://freesound.org/people/mmaruska/sounds/167556/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 82.1,
+  "dur": 0.244,
+  "lufs": null,
+  "rms_dbfs": -26.3,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 6339,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.955,
+   "match_query": "a camera shutter click",
+   "decoys": [
+    "a computer beep",
+    "a drum hit",
+    "a water splash"
+   ],
+   "match": "strong",
+   "z": 3.28,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a camera shutter click",
+    "a soft key release click"
+   ]
+  },
+  "edit": "cut at 0.200s of source",
+  "sources": [
+   {
+    "id": "fs-167556",
+    "title": "Nice Camera click.wav",
+    "author": "mmaruska",
+    "page": "https://freesound.org/people/mmaruska/sounds/167556/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "cut-paper",
+  "file": "cut-paper-1.wav",
+  "rank": 1,
+  "source_title": "Paper tear",
+  "author": "colorsCrimsonTears",
+  "page_url": "https://freesound.org/people/colorsCrimsonTears/sounds/566199/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 7.2,
+  "dur": 0.249,
+  "lufs": null,
+  "rms_dbfs": -21.5,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 5700,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.96,
+   "match_query": "a dry paper snap",
+   "decoys": [
+    "a computer beep",
+    "a drum hit",
+    "a water splash"
+   ],
+   "match": "plausible",
+   "z": 2.67,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a camera shutter click",
+    "a box lid closing"
+   ]
+  },
+  "edit": "cut at 0.236s of source",
+  "sources": [
+   {
+    "id": "fs-566199",
+    "title": "Paper tear",
+    "author": "colorsCrimsonTears",
+    "page": "https://freesound.org/people/colorsCrimsonTears/sounds/566199/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "cut-paper",
+  "file": "cut-paper-2.wav",
+  "rank": 2,
+  "source_title": "folder snapped shut.wav",
+  "author": "Eneasz",
+  "page_url": "https://freesound.org/people/Eneasz/sounds/178056/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 20.9,
+  "dur": 0.201,
+  "lufs": null,
+  "rms_dbfs": -19.4,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 2358,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.986,
+   "match_query": "a dry paper snap",
+   "decoys": [
+    "a computer beep",
+    "a drum hit",
+    "a water splash"
+   ],
+   "match": "weak",
+   "z": 2.11,
+   "p_vs_decoys": 0.993,
+   "sounds_like": [
+    "a box lid closing",
+    "a punchy impact hit"
+   ]
+  },
+  "edit": "cut at 0.304s of source",
+  "sources": [
+   {
+    "id": "fs-178056",
+    "title": "folder snapped shut.wav",
+    "author": "Eneasz",
+    "page": "https://freesound.org/people/Eneasz/sounds/178056/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "cut-paper",
+  "file": "cut-paper-3.wav",
+  "rank": 3,
+  "source_title": "Paper tear",
+  "author": "colorsCrimsonTears",
+  "page_url": "https://freesound.org/people/colorsCrimsonTears/sounds/566199/",
+  "licence": "CC0 1.0",
+  "onset_ms": 0.48,
+  "soft_head": false,
+  "peak_ms": 218.9,
+  "dur": 0.25,
+  "lufs": null,
+  "rms_dbfs": -12.3,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 4209,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.945,
+   "match_query": "a dry paper snap",
+   "decoys": [
+    "a computer beep",
+    "a drum hit",
+    "a water splash"
+   ],
+   "match": "no match",
+   "z": 1.92,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a zipper",
+    "a record scratch"
+   ]
+  },
+  "edit": "cut at 0.476s of source",
+  "sources": [
+   {
+    "id": "fs-566199",
+    "title": "Paper tear",
+    "author": "colorsCrimsonTears",
+    "page": "https://freesound.org/people/colorsCrimsonTears/sounds/566199/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "stone",
+  "file": "stone-1.wav",
+  "rank": 1,
+  "source_title": "GoStoneSounds.ogg",
+  "author": "billhails2",
+  "page_url": "https://freesound.org/people/billhails2/sounds/588317/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 4.8,
+  "dur": 0.33,
+  "lufs": null,
+  "rms_dbfs": -20.4,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 2266,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.953,
+   "match_query": "a stone game piece slapped onto a wooden board",
+   "decoys": [
+    "a glass clink",
+    "a door slam",
+    "a keyboard key press"
+   ],
+   "match": "strong",
+   "z": 4.26,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a wooden block hit",
+    "a snare hit"
+   ]
+  },
+  "edit": "cut at 6.206s of source",
+  "sources": [
+   {
+    "id": "fs-588317",
+    "title": "GoStoneSounds.ogg",
+    "author": "billhails2",
+    "page": "https://freesound.org/people/billhails2/sounds/588317/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "stone",
+  "file": "stone-2.wav",
+  "rank": 2,
+  "source_title": "baduk2",
+  "author": "Hongsungbock",
+  "page_url": "https://freesound.org/people/Hongsungbock/sounds/840425/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 2.2,
+  "dur": 0.13,
+  "lufs": null,
+  "rms_dbfs": -26.2,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 4308,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.943,
+   "match_query": "a stone game piece slapped onto a wooden board",
+   "decoys": [
+    "a glass clink",
+    "a door slam",
+    "a keyboard key press"
+   ],
+   "match": "strong",
+   "z": 3.94,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a wooden block hit",
+    "a single mechanical keyboard key press"
+   ]
+  },
+  "edit": "cut at 14.200s of source",
+  "sources": [
+   {
+    "id": "fs-840425",
+    "title": "baduk2",
+    "author": "Hongsungbock",
+    "page": "https://freesound.org/people/Hongsungbock/sounds/840425/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "stone",
+  "file": "stone-3.wav",
+  "rank": 3,
+  "source_title": "GoStoneSounds.ogg",
+  "author": "billhails2",
+  "page_url": "https://freesound.org/people/billhails2/sounds/588317/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 2.7,
+  "dur": 0.289,
+  "lufs": null,
+  "rms_dbfs": -23.9,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 2659,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.973,
+   "match_query": "a stone game piece slapped onto a wooden board",
+   "decoys": [
+    "a glass clink",
+    "a door slam",
+    "a keyboard key press"
+   ],
+   "match": "strong",
+   "z": 3.93,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a wooden block hit",
+    "a snare hit"
+   ]
+  },
+  "edit": "cut at 5.056s of source",
+  "sources": [
+   {
+    "id": "fs-588317",
+    "title": "GoStoneSounds.ogg",
+    "author": "billhails2",
+    "page": "https://freesound.org/people/billhails2/sounds/588317/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "shutter",
+  "file": "shutter-1.wav",
+  "rank": 1,
+  "source_title": "Nikon D5200 Camera Shutter (with focusing)",
+  "author": "mitkonikov",
+  "page_url": "https://freesound.org/people/mitkonikov/sounds/398412/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 116.2,
+  "dur": 0.396,
+  "lufs": null,
+  "rms_dbfs": -23.3,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 3628,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.955,
+   "match_query": "a mechanical camera shutter snap",
+   "decoys": [
+    "a keyboard key press",
+    "a hand clap",
+    "a gunshot"
+   ],
+   "match": "strong",
+   "z": 4.87,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a camera shutter click",
+    "a snare hit"
+   ]
+  },
+  "edit": "cut at 0.002s of source",
+  "sources": [
+   {
+    "id": "fs-398412",
+    "title": "Nikon D5200 Camera Shutter (with focusing)",
+    "author": "mitkonikov",
+    "page": "https://freesound.org/people/mitkonikov/sounds/398412/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "shutter",
+  "file": "shutter-2.wav",
+  "rank": 2,
+  "source_title": "Shutter",
+  "author": "Mafon2",
+  "page_url": "https://freesound.org/people/Mafon2/sounds/275307/",
+  "licence": "CC0 1.0",
+  "onset_ms": 0.4,
+  "soft_head": false,
+  "peak_ms": 1.3,
+  "dur": 0.262,
+  "lufs": null,
+  "rms_dbfs": -25.4,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 4714,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.826,
+   "match_query": "a mechanical camera shutter snap",
+   "decoys": [
+    "a keyboard key press",
+    "a hand clap",
+    "a gunshot"
+   ],
+   "match": "strong",
+   "z": 4.48,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a camera shutter click",
+    "a record scratch"
+   ]
+  },
+  "edit": "cut at 0.120s of source",
+  "sources": [
+   {
+    "id": "fs-275307",
+    "title": "Shutter",
+    "author": "Mafon2",
+    "page": "https://freesound.org/people/Mafon2/sounds/275307/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "shutter",
+  "file": "shutter-3.wav",
+  "rank": 3,
+  "source_title": "Foley_Mechanism_Camera_Button_Mono_H5.wav",
+  "author": "Nox_Sound",
+  "page_url": "https://freesound.org/people/Nox_Sound/sounds/553077/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 84.7,
+  "dur": 0.247,
+  "lufs": null,
+  "rms_dbfs": -28.8,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 5898,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.941,
+   "match_query": "a mechanical camera shutter snap",
+   "decoys": [
+    "a keyboard key press",
+    "a hand clap",
+    "a gunshot"
+   ],
+   "match": "strong",
+   "z": 4.46,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a camera shutter click",
+    "a single mechanical keyboard key press"
+   ]
+  },
+  "edit": "cut at 0.930s of source",
+  "sources": [
+   {
+    "id": "fs-553077",
+    "title": "Foley_Mechanism_Camera_Button_Mono_H5.wav",
+    "author": "Nox_Sound",
+    "page": "https://freesound.org/people/Nox_Sound/sounds/553077/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "suck",
+  "file": "suck-1.wav",
+  "rank": 1,
+  "source_title": "oddworld_ReverseBang.wav",
+  "author": "Oddworld",
+  "page_url": "https://freesound.org/people/Oddworld/sounds/75329/",
+  "licence": "CC0 1.0",
+  "onset_ms": 701.08,
+  "soft_head": true,
+  "peak_ms": 1293.0,
+  "dur": 1.299,
+  "lufs": -25.6,
+  "rms_dbfs": -21.7,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 167,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.949,
+   "match_query": "a reverse swell sucking inhale ending abruptly",
+   "decoys": [
+    "an explosion",
+    "a bird chirping",
+    "a door closing"
+   ],
+   "match": "strong",
+   "z": 3.15,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a deep cinematic whoosh",
+    "a fast whoosh"
+   ]
+  },
+  "edit": "1.35 s ending on the source peak",
+  "sources": [
+   {
+    "id": "fs-75329",
+    "title": "oddworld_ReverseBang.wav",
+    "author": "Oddworld",
+    "page": "https://freesound.org/people/Oddworld/sounds/75329/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "suck",
+  "file": "suck-2.wav",
+  "rank": 2,
+  "source_title": "Rev Cymb 18 reverb.wav",
+  "author": "JarredGibb",
+  "page_url": "https://freesound.org/people/JarredGibb/sounds/244868/",
+  "licence": "CC0 1.0",
+  "onset_ms": 215.9,
+  "soft_head": true,
+  "peak_ms": 1259.1,
+  "dur": 1.268,
+  "lufs": -13.9,
+  "rms_dbfs": -19.4,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 5217,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.897,
+   "match_query": "a reverse swell sucking inhale ending abruptly",
+   "decoys": [
+    "an explosion",
+    "a bird chirping",
+    "a door closing"
+   ],
+   "match": "plausible",
+   "z": 2.92,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a reverse cymbal swell",
+    "a cymbal roll"
+   ]
+  },
+  "edit": "1.35 s ending on the source peak",
+  "sources": [
+   {
+    "id": "fs-244868",
+    "title": "Rev Cymb 18 reverb.wav",
+    "author": "JarredGibb",
+    "page": "https://freesound.org/people/JarredGibb/sounds/244868/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "suck",
+  "file": "suck-3.wav",
+  "rank": 3,
+  "source_title": "Whosh - Reversed/Reverbed breath",
+  "author": "PrdiChlp",
+  "page_url": "https://freesound.org/people/PrdiChlp/sounds/181889/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1003.17,
+  "soft_head": true,
+  "peak_ms": 1334.4,
+  "dur": 1.37,
+  "lufs": -25.7,
+  "rms_dbfs": -23.5,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 597,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.911,
+   "match_query": "a reverse swell sucking inhale ending abruptly",
+   "decoys": [
+    "an explosion",
+    "a bird chirping",
+    "a door closing"
+   ],
+   "match": "weak",
+   "z": 2.28,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a reverse cymbal swell",
+    "a cinematic hit with a long tail"
+   ]
+  },
+  "edit": "1.35 s ending on the source peak",
+  "sources": [
+   {
+    "id": "fs-181889",
+    "title": "Whosh - Reversed/Reverbed breath",
+    "author": "PrdiChlp",
+    "page": "https://freesound.org/people/PrdiChlp/sounds/181889/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "drop",
+  "file": "drop-1.wav",
+  "rank": 1,
+  "source_title": "Cinematic Trailer Hit Explosion CC0.mp3",
+  "author": "Wakerone",
+  "page_url": "https://freesound.org/people/Wakerone/sounds/513110/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 52.0,
+  "dur": 3.996,
+  "lufs": -18.5,
+  "rms_dbfs": -17.5,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 116,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.968,
+   "match_query": "a huge deep cinematic boom impact with a long low tail",
+   "decoys": [
+    "a snare drum hit",
+    "thunder rolling",
+    "a door knock"
+   ],
+   "match": "strong",
+   "z": 4.29,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a cinematic hit with a long tail",
+    "an explosion"
+   ]
+  },
+  "edit": "cut at 0.068s of source",
+  "sources": [
+   {
+    "id": "fs-513110",
+    "title": "Cinematic Trailer Hit Explosion CC0.mp3",
+    "author": "Wakerone",
+    "page": "https://freesound.org/people/Wakerone/sounds/513110/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "drop",
+  "file": "drop-2.wav",
+  "rank": 2,
+  "source_title": "Cinematic Boom Long Tail",
+  "author": "Qvantor",
+  "page_url": "https://freesound.org/people/Qvantor/sounds/879262/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 247.0,
+  "dur": 4.0,
+  "lufs": -18.3,
+  "rms_dbfs": -17.9,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 70,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.787,
+   "match_query": "a huge deep cinematic boom impact with a long low tail",
+   "decoys": [
+    "a snare drum hit",
+    "thunder rolling",
+    "a door knock"
+   ],
+   "match": "strong",
+   "z": 4.28,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a cinematic hit with a long tail",
+    "a deep cinematic boom"
+   ]
+  },
+  "edit": "cut at 0.000s of source",
+  "sources": [
+   {
+    "id": "fs-879262",
+    "title": "Cinematic Boom Long Tail",
+    "author": "Qvantor",
+    "page": "https://freesound.org/people/Qvantor/sounds/879262/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "drop",
+  "file": "drop-3.wav",
+  "rank": 3,
+  "source_title": "Cinematic Hit Bass (title)",
+  "author": "xkeril",
+  "page_url": "https://freesound.org/people/xkeril/sounds/671306/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 2.7,
+  "dur": 4.0,
+  "lufs": -23.1,
+  "rms_dbfs": -23.6,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 75,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.817,
+   "match_query": "a huge deep cinematic boom impact with a long low tail",
+   "decoys": [
+    "a snare drum hit",
+    "thunder rolling",
+    "a door knock"
+   ],
+   "match": "strong",
+   "z": 4.19,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a deep cinematic boom",
+    "a cinematic hit with a long tail"
+   ]
+  },
+  "edit": "cut at 0.000s of source",
+  "sources": [
+   {
+    "id": "fs-671306",
+    "title": "Cinematic Hit Bass (title)",
+    "author": "xkeril",
+    "page": "https://freesound.org/people/xkeril/sounds/671306/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "slash",
+  "file": "slash-1.wav",
+  "rank": 1,
+  "source_title": "Sword blade swish",
+  "author": "Mixkit",
+  "page_url": "https://mixkit.co/free-sound-effects/sword/",
+  "licence": "Mixkit Sound Effects Free License",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 388.8,
+  "dur": 0.6,
+  "lufs": -13.0,
+  "rms_dbfs": -20.9,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 8118,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.945,
+   "match_query": "a sword blade slash with a metallic ring",
+   "decoys": [
+    "a hand clap",
+    "a bell chime",
+    "wind blowing"
+   ],
+   "match": "strong",
+   "z": 5.66,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a triangle hit",
+    "a metal scrape"
+   ]
+  },
+  "edit": "cut at 0.200s of source",
+  "sources": [
+   {
+    "id": "mk-1506",
+    "title": "Sword blade swish",
+    "author": "Mixkit",
+    "page": "https://mixkit.co/free-sound-effects/sword/",
+    "licence": "Mixkit Sound Effects Free License",
+    "licence_how": "https://mixkit.co/license/#sfxFree"
+   }
+  ]
+ },
+ {
+  "role": "slash",
+  "file": "slash-2.wav",
+  "rank": 2,
+  "source_title": "2 knives clash.wav",
+  "author": "KJ_Lolli",
+  "page_url": "https://freesound.org/people/KJ_Lolli/sounds/521731/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 51.8,
+  "dur": 0.409,
+  "lufs": -18.3,
+  "rms_dbfs": -24.7,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 8721,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.984,
+   "match_query": "a sword blade slash with a metallic ring",
+   "decoys": [
+    "a hand clap",
+    "a bell chime",
+    "wind blowing"
+   ],
+   "match": "strong",
+   "z": 5.17,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a triangle hit",
+    "a metal scrape"
+   ]
+  },
+  "edit": "cut at 0.550s of source",
+  "sources": [
+   {
+    "id": "fs-521731",
+    "title": "2 knives clash.wav",
+    "author": "KJ_Lolli",
+    "page": "https://freesound.org/people/KJ_Lolli/sounds/521731/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "slash",
+  "file": "slash-3.wav",
+  "rank": 3,
+  "source_title": "Sword Contact (with swipe)",
+  "author": "ultraaxvii",
+  "page_url": "https://freesound.org/people/ultraaxvii/sounds/591155/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 218.4,
+  "dur": 0.585,
+  "lufs": -11.9,
+  "rms_dbfs": -15.4,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 1058,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.994,
+   "match_query": "a sword blade slash with a metallic ring",
+   "decoys": [
+    "a hand clap",
+    "a bell chime",
+    "wind blowing"
+   ],
+   "match": "strong",
+   "z": 5.07,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a sword being drawn",
+    "a punchy impact hit"
+   ]
+  },
+  "edit": "cut at 0.024s of source",
+  "sources": [
+   {
+    "id": "fs-591155",
+    "title": "Sword Contact (with swipe)",
+    "author": "ultraaxvii",
+    "page": "https://freesound.org/people/ultraaxvii/sounds/591155/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "stomp-l",
+  "file": "stomp-l-1.wav",
+  "rank": 1,
+  "source_title": "Big robot footstep 002",
+  "author": "AudioPapkin",
+  "page_url": "https://freesound.org/people/AudioPapkin/sounds/813053/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 172.1,
+  "dur": 1.095,
+  "lufs": -14.6,
+  "rms_dbfs": -15.9,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 213,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.942,
+   "match_query": "a heavy robot metal footstep",
+   "decoys": [
+    "a footstep on gravel",
+    "a door slam",
+    "a drum hit"
+   ],
+   "match": "strong",
+   "z": 5.71,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a door slam",
+    "a cinematic hit with a long tail"
+   ]
+  },
+  "edit": "cut at 0.176s of source",
+  "sources": [
+   {
+    "id": "fs-813053",
+    "title": "Big robot footstep 002",
+    "author": "AudioPapkin",
+    "page": "https://freesound.org/people/AudioPapkin/sounds/813053/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "stomp-l",
+  "file": "stomp-l-2.wav",
+  "rank": 2,
+  "source_title": "Big robot footstep 004",
+  "author": "AudioPapkin",
+  "page_url": "https://freesound.org/people/AudioPapkin/sounds/813055/",
+  "licence": "CC0 1.0",
+  "onset_ms": 0.42,
+  "soft_head": false,
+  "peak_ms": 16.8,
+  "dur": 0.816,
+  "lufs": -19.5,
+  "rms_dbfs": -19.7,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 453,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.948,
+   "match_query": "a heavy robot metal footstep",
+   "decoys": [
+    "a footstep on gravel",
+    "a door slam",
+    "a drum hit"
+   ],
+   "match": "strong",
+   "z": 4.97,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "an explosion",
+    "a metallic clang"
+   ]
+  },
+  "edit": "cut at 1.348s of source",
+  "sources": [
+   {
+    "id": "fs-813055",
+    "title": "Big robot footstep 004",
+    "author": "AudioPapkin",
+    "page": "https://freesound.org/people/AudioPapkin/sounds/813055/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "stomp-l",
+  "file": "stomp-l-3.wav",
+  "rank": 3,
+  "source_title": "Big robot footstep",
+  "author": "AudioPapkin",
+  "page_url": "https://freesound.org/people/AudioPapkin/sounds/813056/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 323.2,
+  "dur": 1.1,
+  "lufs": -15.1,
+  "rms_dbfs": -17.2,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 282,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.908,
+   "match_query": "a heavy robot metal footstep",
+   "decoys": [
+    "a footstep on gravel",
+    "a door slam",
+    "a drum hit"
+   ],
+   "match": "strong",
+   "z": 4.71,
+   "p_vs_decoys": 0.995,
+   "sounds_like": [
+    "a door slam",
+    "a drawer closing"
+   ]
+  },
+  "edit": "cut at 0.370s of source",
+  "sources": [
+   {
+    "id": "fs-813056",
+    "title": "Big robot footstep",
+    "author": "AudioPapkin",
+    "page": "https://freesound.org/people/AudioPapkin/sounds/813056/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "stomp-r",
+  "file": "stomp-r-1.wav",
+  "rank": 1,
+  "source_title": "Big robot footstep 005",
+  "author": "AudioPapkin",
+  "page_url": "https://freesound.org/people/AudioPapkin/sounds/815039/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 519.4,
+  "dur": 1.073,
+  "lufs": -12.7,
+  "rms_dbfs": -16.6,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 655,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.928,
+   "match_query": "a heavy robot metal footstep",
+   "decoys": [
+    "a footstep on gravel",
+    "a door slam",
+    "a drum hit"
+   ],
+   "match": "strong",
+   "z": 4.94,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a drawer closing",
+    "a snare roll"
+   ]
+  },
+  "edit": "cut at 0.404s of source",
+  "sources": [
+   {
+    "id": "fs-815039",
+    "title": "Big robot footstep 005",
+    "author": "AudioPapkin",
+    "page": "https://freesound.org/people/AudioPapkin/sounds/815039/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "stomp-r",
+  "file": "stomp-r-2.wav",
+  "rank": 2,
+  "source_title": "Big robot footstep 003",
+  "author": "AudioPapkin",
+  "page_url": "https://freesound.org/people/AudioPapkin/sounds/813054/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 269.7,
+  "dur": 1.089,
+  "lufs": -13.1,
+  "rms_dbfs": -15.5,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 360,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.959,
+   "match_query": "a heavy robot metal footstep",
+   "decoys": [
+    "a footstep on gravel",
+    "a door slam",
+    "a drum hit"
+   ],
+   "match": "strong",
+   "z": 3.74,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a cinematic hit with a long tail",
+    "a body falling on the ground"
+   ]
+  },
+  "edit": "cut at 0.220s of source",
+  "sources": [
+   {
+    "id": "fs-813054",
+    "title": "Big robot footstep 003",
+    "author": "AudioPapkin",
+    "page": "https://freesound.org/people/AudioPapkin/sounds/813054/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "stomp-r",
+  "file": "stomp-r-3.wav",
+  "rank": 3,
+  "source_title": "Robot Foodstep Layer 3",
+  "author": "CAT-FOX_ALEX",
+  "page_url": "https://freesound.org/people/CAT-FOX_ALEX/sounds/879288/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 6.8,
+  "dur": 0.409,
+  "lufs": -18.3,
+  "rms_dbfs": -20.1,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 461,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.803,
+   "match_query": "a heavy robot metal footstep",
+   "decoys": [
+    "a footstep on gravel",
+    "a door slam",
+    "a drum hit"
+   ],
+   "match": "strong",
+   "z": 3.49,
+   "p_vs_decoys": 0.622,
+   "sounds_like": [
+    "a snare hit",
+    "a kick drum"
+   ]
+  },
+  "edit": "cut at 4.428s of source",
+  "sources": [
+   {
+    "id": "fs-879288",
+    "title": "Robot Foodstep Layer 3",
+    "author": "CAT-FOX_ALEX",
+    "page": "https://freesound.org/people/CAT-FOX_ALEX/sounds/879288/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "servo",
+  "file": "servo-1.wav",
+  "rank": 1,
+  "source_title": "MOTRSrvo_Locking mechanism Sound of a Digital Locker Vault Electronic Safe_The SFX Company_Free Sfx Pack 01.wav",
+  "author": "thesfxcompany",
+  "page_url": "https://freesound.org/people/thesfxcompany/sounds/612274/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 230.5,
+  "dur": 0.297,
+  "lufs": null,
+  "rms_dbfs": -17.7,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 1569,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.98,
+   "match_query": "a short robot servo motor whirr",
+   "decoys": [
+    "a car engine",
+    "a zipper",
+    "an insect buzzing"
+   ],
+   "match": "strong",
+   "z": 5.33,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a printer printing",
+    "a record scratch"
+   ]
+  },
+  "edit": "cut at 0.272s of source",
+  "sources": [
+   {
+    "id": "fs-612274",
+    "title": "MOTRSrvo_Locking mechanism Sound of a Digital Locker Vault Electronic Safe_The SFX Company_Free Sfx Pack 01.wav",
+    "author": "thesfxcompany",
+    "page": "https://freesound.org/people/thesfxcompany/sounds/612274/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "servo",
+  "file": "servo-2.wav",
+  "rank": 2,
+  "source_title": "MOTRSrvo_Robotic Servo Short Arm Movement",
+  "author": "harrisonlace",
+  "page_url": "https://freesound.org/people/harrisonlace/sounds/875419/",
+  "licence": "CC0 1.0",
+  "onset_ms": 0.98,
+  "soft_head": false,
+  "peak_ms": 3.4,
+  "dur": 0.3,
+  "lufs": null,
+  "rms_dbfs": -17.9,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 1630,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.944,
+   "match_query": "a short robot servo motor whirr",
+   "decoys": [
+    "a car engine",
+    "a zipper",
+    "an insect buzzing"
+   ],
+   "match": "strong",
+   "z": 4.94,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a printer printing",
+    "a snare roll"
+   ]
+  },
+  "edit": "cut at 0.008s of source",
+  "sources": [
+   {
+    "id": "fs-875419",
+    "title": "MOTRSrvo_Robotic Servo Short Arm Movement",
+    "author": "harrisonlace",
+    "page": "https://freesound.org/people/harrisonlace/sounds/875419/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "servo",
+  "file": "servo-3.wav",
+  "rank": 3,
+  "source_title": "mehackit_robot_3.flac",
+  "author": "hullum",
+  "page_url": "https://freesound.org/people/hullum/sounds/415566/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 194.9,
+  "dur": 0.296,
+  "lufs": null,
+  "rms_dbfs": -18.4,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 3233,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.957,
+   "match_query": "a short robot servo motor whirr",
+   "decoys": [
+    "a car engine",
+    "a zipper",
+    "an insect buzzing"
+   ],
+   "match": "strong",
+   "z": 4.82,
+   "p_vs_decoys": 0.999,
+   "sounds_like": [
+    "a snare roll",
+    "a balloon squeak"
+   ]
+  },
+  "edit": "cut at 0.002s of source",
+  "sources": [
+   {
+    "id": "fs-415566",
+    "title": "mehackit_robot_3.flac",
+    "author": "hullum",
+    "page": "https://freesound.org/people/hullum/sounds/415566/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "march",
+  "file": "march-1.wav",
+  "rank": 1,
+  "source_title": "marching-concrete-loop.aif",
+  "author": "stib",
+  "page_url": "https://freesound.org/people/stib/sounds/240732/",
+  "licence": "CC0 1.0",
+  "onset_ms": 0.4,
+  "soft_head": false,
+  "peak_ms": 41.3,
+  "dur": 0.6,
+  "lufs": -20.5,
+  "rms_dbfs": -21.1,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 358,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.939,
+   "match_query": "many boots marching in unison",
+   "decoys": [
+    "a single footstep",
+    "applause",
+    "a drum roll"
+   ],
+   "match": "strong",
+   "z": 3.46,
+   "p_vs_decoys": 0.874,
+   "sounds_like": [
+    "a body falling on the ground",
+    "a heavy thud"
+   ]
+  },
+  "edit": "cut at 6.400s of source",
+  "sources": [
+   {
+    "id": "fs-240732",
+    "title": "marching-concrete-loop.aif",
+    "author": "stib",
+    "page": "https://freesound.org/people/stib/sounds/240732/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "march",
+  "file": "march-2.wav",
+  "rank": 2,
+  "source_title": "marching-concrete-loop.aif",
+  "author": "stib",
+  "page_url": "https://freesound.org/people/stib/sounds/240732/",
+  "licence": "CC0 1.0",
+  "onset_ms": 0.44,
+  "soft_head": false,
+  "peak_ms": 124.1,
+  "dur": 0.6,
+  "lufs": -22.8,
+  "rms_dbfs": -23.8,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 397,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.988,
+   "match_query": "many boots marching in unison",
+   "decoys": [
+    "a single footstep",
+    "applause",
+    "a drum roll"
+   ],
+   "match": "strong",
+   "z": 3.06,
+   "p_vs_decoys": 0.991,
+   "sounds_like": [
+    "a punchy impact hit",
+    "cloth whipping through the air"
+   ]
+  },
+  "edit": "cut at 6.990s of source",
+  "sources": [
+   {
+    "id": "fs-240732",
+    "title": "marching-concrete-loop.aif",
+    "author": "stib",
+    "page": "https://freesound.org/people/stib/sounds/240732/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "march",
+  "file": "march-3.wav",
+  "rank": 3,
+  "source_title": "R29-42-Soldiers Enter Village and Attack Citizens.wav",
+  "author": "craigsmith",
+  "page_url": "https://freesound.org/people/craigsmith/sounds/482834/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 567.0,
+  "dur": 0.599,
+  "lufs": -13.7,
+  "rms_dbfs": -15.7,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 691,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.974,
+   "match_query": "many boots marching in unison",
+   "decoys": [
+    "a single footstep",
+    "applause",
+    "a drum roll"
+   ],
+   "match": "strong",
+   "z": 3.18,
+   "p_vs_decoys": 0.977,
+   "sounds_like": [
+    "a body falling on the ground",
+    "a stick swung fast through the air"
+   ]
+  },
+  "edit": "cut at 22.412s of source",
+  "sources": [
+   {
+    "id": "fs-482834",
+    "title": "R29-42-Soldiers Enter Village and Attack Citizens.wav",
+    "author": "craigsmith",
+    "page": "https://freesound.org/people/craigsmith/sounds/482834/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "sand",
+  "file": "sand-1.wav",
+  "rank": 1,
+  "source_title": "sand pour on metal FF679.aif",
+  "author": "martinimeniscus",
+  "page_url": "https://freesound.org/people/martinimeniscus/sounds/199363/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 178.6,
+  "dur": 2.995,
+  "lufs": -18.0,
+  "rms_dbfs": -24.3,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 6891,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.885,
+   "match_query": "sand grains skittering on a metal plate",
+   "decoys": [
+    "rain on a window",
+    "paper rustling",
+    "frying oil"
+   ],
+   "match": "strong",
+   "z": 4.37,
+   "p_vs_decoys": 0.385,
+   "sounds_like": [
+    "a spray can hissing",
+    "a crackling fire"
+   ]
+  },
+  "edit": "cut at 0.484s of source",
+  "sources": [
+   {
+    "id": "fs-199363",
+    "title": "sand pour on metal FF679.aif",
+    "author": "martinimeniscus",
+    "page": "https://freesound.org/people/martinimeniscus/sounds/199363/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "sand",
+  "file": "sand-2.wav",
+  "rank": 2,
+  "source_title": "Rice grains poured into a cup recorded with contact microphone",
+  "author": "bassimat",
+  "page_url": "https://freesound.org/people/bassimat/sounds/823855/",
+  "licence": "CC0 1.0",
+  "onset_ms": 0.6,
+  "soft_head": false,
+  "peak_ms": 170.6,
+  "dur": 3.0,
+  "lufs": -22.3,
+  "rms_dbfs": -27.9,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 4498,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.926,
+   "match_query": "sand grains skittering on a metal plate",
+   "decoys": [
+    "rain on a window",
+    "paper rustling",
+    "frying oil"
+   ],
+   "match": "strong",
+   "z": 3.35,
+   "p_vs_decoys": 0.998,
+   "sounds_like": [
+    "ice cubes in a glass",
+    "a record scratch"
+   ]
+  },
+  "edit": "cut at 0.000s of source",
+  "sources": [
+   {
+    "id": "fs-823855",
+    "title": "Rice grains poured into a cup recorded with contact microphone",
+    "author": "bassimat",
+    "page": "https://freesound.org/people/bassimat/sounds/823855/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "sand",
+  "file": "sand-3.wav",
+  "rank": 3,
+  "source_title": "METAL SFX & FOLEY, Light short Metal scrapes on sand paper .wav",
+  "author": "Alexbuk",
+  "page_url": "https://freesound.org/people/Alexbuk/sounds/392052/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 1411.9,
+  "dur": 2.999,
+  "lufs": -22.7,
+  "rms_dbfs": -28.6,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 7301,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.983,
+   "match_query": "sand grains skittering on a metal plate",
+   "decoys": [
+    "rain on a window",
+    "paper rustling",
+    "frying oil"
+   ],
+   "match": "strong",
+   "z": 4.68,
+   "p_vs_decoys": 0.997,
+   "sounds_like": [
+    "crisp hi-hats",
+    "digging in soil"
+   ]
+  },
+  "edit": "cut at 6.780s of source",
+  "sources": [
+   {
+    "id": "fs-392052",
+    "title": "METAL SFX & FOLEY, Light short Metal scrapes on sand paper .wav",
+    "author": "Alexbuk",
+    "page": "https://freesound.org/people/Alexbuk/sounds/392052/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "eye",
+  "file": "eye-1.wav",
+  "rank": 1,
+  "source_title": "Slime attack or movement",
+  "author": "wubitog",
+  "page_url": "https://freesound.org/people/wubitog/sounds/188384/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 90.0,
+  "dur": 0.417,
+  "lufs": -23.9,
+  "rms_dbfs": -29.9,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 4086,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.995,
+   "match_query": "a soft wet squelch",
+   "decoys": [
+    "a door creak",
+    "a beep",
+    "a footstep"
+   ],
+   "match": "strong",
+   "z": 4.14,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a squishy wet squelch",
+    "a liquid bloop"
+   ]
+  },
+  "edit": "cut at 0.172s of source",
+  "sources": [
+   {
+    "id": "fs-188384",
+    "title": "Slime attack or movement",
+    "author": "wubitog",
+    "page": "https://freesound.org/people/wubitog/sounds/188384/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "eye",
+  "file": "eye-2.wav",
+  "rank": 2,
+  "source_title": "squelch_3",
+  "author": "QuantumFellow",
+  "page_url": "https://freesound.org/people/QuantumFellow/sounds/734836/",
+  "licence": "CC0 1.0",
+  "onset_ms": 0.81,
+  "soft_head": false,
+  "peak_ms": 315.9,
+  "dur": 0.508,
+  "lufs": -28.3,
+  "rms_dbfs": -35.1,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 6427,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.982,
+   "match_query": "a soft wet squelch",
+   "decoys": [
+    "a door creak",
+    "a beep",
+    "a footstep"
+   ],
+   "match": "strong",
+   "z": 3.76,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a squishy wet squelch",
+    "pouring water"
+   ]
+  },
+  "edit": "cut at 0.060s of source",
+  "sources": [
+   {
+    "id": "fs-734836",
+    "title": "squelch_3",
+    "author": "QuantumFellow",
+    "page": "https://freesound.org/people/QuantumFellow/sounds/734836/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "eye",
+  "file": "eye-3.wav",
+  "rank": 3,
+  "source_title": "Slime 3",
+  "author": "Lukeo135",
+  "page_url": "https://freesound.org/people/Lukeo135/sounds/530615/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 20.0,
+  "dur": 0.334,
+  "lufs": null,
+  "rms_dbfs": -21.4,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 424,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.988,
+   "match_query": "a soft wet squelch",
+   "decoys": [
+    "a door creak",
+    "a beep",
+    "a footstep"
+   ],
+   "match": "plausible",
+   "z": 2.99,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a water drop",
+    "a squishy wet squelch"
+   ]
+  },
+  "edit": "cut at 0.004s of source",
+  "sources": [
+   {
+    "id": "fs-530615",
+    "title": "Slime 3",
+    "author": "Lukeo135",
+    "page": "https://freesound.org/people/Lukeo135/sounds/530615/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "whoosh",
+  "file": "whoosh-1.wav",
+  "rank": 1,
+  "source_title": "Deep whosh - Short",
+  "author": "Khrinx",
+  "page_url": "https://freesound.org/people/Khrinx/sounds/523978/",
+  "licence": "CC0 1.0",
+  "onset_ms": 32.0,
+  "soft_head": true,
+  "peak_ms": 530.7,
+  "dur": 1.6,
+  "lufs": -13.8,
+  "rms_dbfs": -15.5,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 74,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.847,
+   "match_query": "a deep low whoosh fly by",
+   "decoys": [
+    "a car passing",
+    "wind noise",
+    "an explosion"
+   ],
+   "match": "strong",
+   "z": 4.08,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a deep cinematic whoosh",
+    "a soft air whoosh"
+   ]
+  },
+  "edit": "cut at 0.064s of source",
+  "sources": [
+   {
+    "id": "fs-523978",
+    "title": "Deep whosh - Short",
+    "author": "Khrinx",
+    "page": "https://freesound.org/people/Khrinx/sounds/523978/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "whoosh",
+  "file": "whoosh-2.wav",
+  "rank": 2,
+  "source_title": "Sfx Whoosh Deep Vent 1 7",
+  "author": "Sheyvan",
+  "page_url": "https://freesound.org/people/Sheyvan/sounds/569427/",
+  "licence": "CC0 1.0",
+  "onset_ms": 40.25,
+  "soft_head": true,
+  "peak_ms": 254.2,
+  "dur": 1.6,
+  "lufs": -17.9,
+  "rms_dbfs": -19.7,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 339,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.943,
+   "match_query": "a deep low whoosh fly by",
+   "decoys": [
+    "a car passing",
+    "wind noise",
+    "an explosion"
+   ],
+   "match": "strong",
+   "z": 3.98,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a fast whoosh",
+    "a swoosh passing by"
+   ]
+  },
+  "edit": "cut at 0.162s of source",
+  "sources": [
+   {
+    "id": "fs-569427",
+    "title": "Sfx Whoosh Deep Vent 1 7",
+    "author": "Sheyvan",
+    "page": "https://freesound.org/people/Sheyvan/sounds/569427/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "whoosh",
+  "file": "whoosh-3.wav",
+  "rank": 3,
+  "source_title": "Dark Whoosh",
+  "author": "The-Sacha-Rush",
+  "page_url": "https://freesound.org/people/The-Sacha-Rush/sounds/657795/",
+  "licence": "CC0 1.0",
+  "onset_ms": 41.96,
+  "soft_head": true,
+  "peak_ms": 645.9,
+  "dur": 1.42,
+  "lufs": -16.0,
+  "rms_dbfs": -14.9,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 52,
+  "earshot_verdict": {
+   "realness": "uncertain",
+   "p_real": 0.657,
+   "match_query": "a deep low whoosh fly by",
+   "decoys": [
+    "a car passing",
+    "wind noise",
+    "an explosion"
+   ],
+   "match": "strong",
+   "z": 4.29,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a fast whoosh",
+    "a deep cinematic whoosh"
+   ]
+  },
+  "edit": "cut at 0.180s of source",
+  "sources": [
+   {
+    "id": "fs-657795",
+    "title": "Dark Whoosh",
+    "author": "The-Sacha-Rush",
+    "page": "https://freesound.org/people/The-Sacha-Rush/sounds/657795/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "key",
+  "file": "key-1.wav",
+  "rank": 1,
+  "source_title": "Mechanical typewriter single hit",
+  "author": "Mixkit",
+  "page_url": "https://mixkit.co/free-sound-effects/typewriter/",
+  "licence": "Mixkit Sound Effects Free License",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 54.6,
+  "dur": 0.16,
+  "lufs": null,
+  "rms_dbfs": -24.8,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 6943,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.996,
+   "match_query": "a single typewriter key strike",
+   "decoys": [
+    "a mouse click",
+    "a gunshot",
+    "a drum hit"
+   ],
+   "match": "strong",
+   "z": 4.78,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "an old typewriter",
+    "a spacebar press"
+   ]
+  },
+  "edit": "cut at 0.110s of source",
+  "sources": [
+   {
+    "id": "mk-1382",
+    "title": "Mechanical typewriter single hit",
+    "author": "Mixkit",
+    "page": "https://mixkit.co/free-sound-effects/typewriter/",
+    "licence": "Mixkit Sound Effects Free License",
+    "licence_how": "https://mixkit.co/license/#sfxFree"
+   }
+  ]
+ },
+ {
+  "role": "key",
+  "file": "key-2.wav",
+  "rank": 2,
+  "source_title": "Typewriter - single key - type 2.wav",
+  "author": "yottasounds",
+  "page_url": "https://freesound.org/people/yottasounds/sounds/380137/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 36.4,
+  "dur": 0.249,
+  "lufs": null,
+  "rms_dbfs": -20.6,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 8617,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.99,
+   "match_query": "a single typewriter key strike",
+   "decoys": [
+    "a mouse click",
+    "a gunshot",
+    "a drum hit"
+   ],
+   "match": "strong",
+   "z": 4.37,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "an old typewriter",
+    "a camera shutter click"
+   ]
+  },
+  "edit": "cut at 0.004s of source",
+  "sources": [
+   {
+    "id": "fs-380137",
+    "title": "Typewriter - single key - type 2.wav",
+    "author": "yottasounds",
+    "page": "https://freesound.org/people/yottasounds/sounds/380137/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "key",
+  "file": "key-3.wav",
+  "rank": 3,
+  "source_title": "typewriter22.ogg",
+  "author": "tams_kp",
+  "page_url": "https://freesound.org/people/tams_kp/sounds/43560/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 129.9,
+  "dur": 0.24,
+  "lufs": null,
+  "rms_dbfs": -29.0,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 5713,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.996,
+   "match_query": "a single typewriter key strike",
+   "decoys": [
+    "a mouse click",
+    "a gunshot",
+    "a drum hit"
+   ],
+   "match": "strong",
+   "z": 4.7,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a spacebar press",
+    "a single mechanical keyboard key press"
+   ]
+  },
+  "edit": "cut at 38.150s of source",
+  "sources": [
+   {
+    "id": "fs-43560",
+    "title": "typewriter22.ogg",
+    "author": "tams_kp",
+    "page": "https://freesound.org/people/tams_kp/sounds/43560/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "key",
+  "file": "key-4.wav",
+  "rank": 4,
+  "source_title": "Typewriter single mechanical hit",
+  "author": "Mixkit",
+  "page_url": "https://mixkit.co/free-sound-effects/typewriter/",
+  "licence": "Mixkit Sound Effects Free License",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 15.3,
+  "dur": 0.245,
+  "lufs": null,
+  "rms_dbfs": -26.5,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 6362,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.988,
+   "match_query": "a single typewriter key strike",
+   "decoys": [
+    "a mouse click",
+    "a gunshot",
+    "a drum hit"
+   ],
+   "match": "strong",
+   "z": 3.95,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a soft key release click",
+    "an enter key press"
+   ]
+  },
+  "edit": "cut at 0.134s of source",
+  "sources": [
+   {
+    "id": "mk-1384",
+    "title": "Typewriter single mechanical hit",
+    "author": "Mixkit",
+    "page": "https://mixkit.co/free-sound-effects/typewriter/",
+    "licence": "Mixkit Sound Effects Free License",
+    "licence_how": "https://mixkit.co/license/#sfxFree"
+   }
+  ]
+ },
+ {
+  "role": "key",
+  "file": "key-5.wav",
+  "rank": 5,
+  "source_title": "Typewriter - single key - type 1.wav",
+  "author": "yottasounds",
+  "page_url": "https://freesound.org/people/yottasounds/sounds/380138/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 35.8,
+  "dur": 0.248,
+  "lufs": null,
+  "rms_dbfs": -20.1,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 9084,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.994,
+   "match_query": "a single typewriter key strike",
+   "decoys": [
+    "a mouse click",
+    "a gunshot",
+    "a drum hit"
+   ],
+   "match": "strong",
+   "z": 4.38,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "an old typewriter",
+    "a spacebar press"
+   ]
+  },
+  "edit": "cut at 0.006s of source",
+  "sources": [
+   {
+    "id": "fs-380138",
+    "title": "Typewriter - single key - type 1.wav",
+    "author": "yottasounds",
+    "page": "https://freesound.org/people/yottasounds/sounds/380138/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "key",
+  "file": "key-6.wav",
+  "rank": 6,
+  "source_title": "Typewriter hard hit",
+  "author": "Mixkit",
+  "page_url": "https://mixkit.co/free-sound-effects/typewriter/",
+  "licence": "Mixkit Sound Effects Free License",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 79.0,
+  "dur": 0.245,
+  "lufs": null,
+  "rms_dbfs": -23.6,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 6490,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.996,
+   "match_query": "a single typewriter key strike",
+   "decoys": [
+    "a mouse click",
+    "a gunshot",
+    "a drum hit"
+   ],
+   "match": "strong",
+   "z": 4.02,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "an old typewriter",
+    "a camera shutter click"
+   ]
+  },
+  "edit": "cut at 0.100s of source",
+  "sources": [
+   {
+    "id": "mk-1367",
+    "title": "Typewriter hard hit",
+    "author": "Mixkit",
+    "page": "https://mixkit.co/free-sound-effects/typewriter/",
+    "licence": "Mixkit Sound Effects Free License",
+    "licence_how": "https://mixkit.co/license/#sfxFree"
+   }
+  ]
+ },
+ {
+  "role": "key",
+  "file": "key-7.wav",
+  "rank": 7,
+  "source_title": "Single hit on typewriter",
+  "author": "Mixkit",
+  "page_url": "https://mixkit.co/free-sound-effects/typewriter/",
+  "licence": "Mixkit Sound Effects Free License",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 13.6,
+  "dur": 0.169,
+  "lufs": null,
+  "rms_dbfs": -21.5,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 1958,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.963,
+   "match_query": "a single typewriter key strike",
+   "decoys": [
+    "a mouse click",
+    "a gunshot",
+    "a drum hit"
+   ],
+   "match": "strong",
+   "z": 4.29,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a punchy impact hit",
+    "a box lid closing"
+   ]
+  },
+  "edit": "cut at 0.400s of source",
+  "sources": [
+   {
+    "id": "mk-1380",
+    "title": "Single hit on typewriter",
+    "author": "Mixkit",
+    "page": "https://mixkit.co/free-sound-effects/typewriter/",
+    "licence": "Mixkit Sound Effects Free License",
+    "licence_how": "https://mixkit.co/license/#sfxFree"
+   }
+  ]
+ },
+ {
+  "role": "key",
+  "file": "key-8.wav",
+  "rank": 8,
+  "source_title": "Hard typewriter click",
+  "author": "Mixkit",
+  "page_url": "https://mixkit.co/free-sound-effects/typewriter/",
+  "licence": "Mixkit Sound Effects Free License",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 3.0,
+  "dur": 0.083,
+  "lufs": null,
+  "rms_dbfs": -23.7,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 4502,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.969,
+   "match_query": "a single typewriter key strike",
+   "decoys": [
+    "a mouse click",
+    "a gunshot",
+    "a drum hit"
+   ],
+   "match": "strong",
+   "z": 4.01,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a single mechanical keyboard key press",
+    "a soft key release click"
+   ]
+  },
+  "edit": "cut at 0.140s of source",
+  "sources": [
+   {
+    "id": "mk-1119",
+    "title": "Hard typewriter click",
+    "author": "Mixkit",
+    "page": "https://mixkit.co/free-sound-effects/typewriter/",
+    "licence": "Mixkit Sound Effects Free License",
+    "licence_how": "https://mixkit.co/license/#sfxFree"
+   }
+  ]
+ },
+ {
+  "role": "key",
+  "file": "key-9.wav",
+  "rank": 9,
+  "source_title": "typewriter22.ogg",
+  "author": "tams_kp",
+  "page_url": "https://freesound.org/people/tams_kp/sounds/43560/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 1.6,
+  "dur": 0.097,
+  "lufs": null,
+  "rms_dbfs": -29.9,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 6797,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.997,
+   "match_query": "a single typewriter key strike",
+   "decoys": [
+    "a mouse click",
+    "a gunshot",
+    "a drum hit"
+   ],
+   "match": "strong",
+   "z": 3.69,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a single mechanical keyboard key press",
+    "a soft key release click"
+   ]
+  },
+  "edit": "cut at 73.436s of source",
+  "sources": [
+   {
+    "id": "fs-43560",
+    "title": "typewriter22.ogg",
+    "author": "tams_kp",
+    "page": "https://freesound.org/people/tams_kp/sounds/43560/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "shimmer",
+  "file": "shimmer-1.wav",
+  "rank": 1,
+  "source_title": "cymbal-reversed-glassy-resonance.wav",
+  "author": "burnttoys",
+  "page_url": "https://freesound.org/people/burnttoys/sounds/9523/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1423.96,
+  "soft_head": true,
+  "peak_ms": 2412.0,
+  "dur": 2.82,
+  "lufs": -7.8,
+  "rms_dbfs": -16.6,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 3329,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.815,
+   "match_query": "a rising shimmering glass riser",
+   "decoys": [
+    "an explosion",
+    "a car engine",
+    "people cheering"
+   ],
+   "match": "strong",
+   "z": 4.08,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a reverse cymbal swell",
+    "a rising riser building tension"
+   ]
+  },
+  "edit": "riser cut to end at its peak",
+  "sources": [
+   {
+    "id": "fs-9523",
+    "title": "cymbal-reversed-glassy-resonance.wav",
+    "author": "burnttoys",
+    "page": "https://freesound.org/people/burnttoys/sounds/9523/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "shimmer",
+  "file": "shimmer-2.wav",
+  "rank": 2,
+  "source_title": "Magic sparkle whoosh",
+  "author": "Mixkit",
+  "page_url": "https://mixkit.co/free-sound-effects/whoosh/",
+  "licence": "Mixkit Sound Effects Free License",
+  "onset_ms": 2021.81,
+  "soft_head": true,
+  "peak_ms": 2789.3,
+  "dur": 2.82,
+  "lufs": -14.5,
+  "rms_dbfs": -24.3,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 7389,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.91,
+   "match_query": "a rising shimmering glass riser",
+   "decoys": [
+    "an explosion",
+    "a car engine",
+    "people cheering"
+   ],
+   "match": "strong",
+   "z": 4.7,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a reverse cymbal swell",
+    "crisp hi-hats"
+   ]
+  },
+  "edit": "riser cut to end at its peak",
+  "sources": [
+   {
+    "id": "mk-2350",
+    "title": "Magic sparkle whoosh",
+    "author": "Mixkit",
+    "page": "https://mixkit.co/free-sound-effects/whoosh/",
+    "licence": "Mixkit Sound Effects Free License",
+    "licence_how": "https://mixkit.co/license/#sfxFree"
+   }
+  ]
+ },
+ {
+  "role": "shimmer",
+  "file": "shimmer-3.wav",
+  "rank": 3,
+  "source_title": "Reverse Cymbal Shiny",
+  "author": "loganzsound",
+  "page_url": "https://freesound.org/people/loganzsound/sounds/774635/",
+  "licence": "CC0 1.0",
+  "onset_ms": 2184.77,
+  "soft_head": true,
+  "peak_ms": 2790.6,
+  "dur": 2.82,
+  "lufs": -20.6,
+  "rms_dbfs": -27.0,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 9005,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.969,
+   "match_query": "a rising shimmering glass riser",
+   "decoys": [
+    "an explosion",
+    "a car engine",
+    "people cheering"
+   ],
+   "match": "strong",
+   "z": 3.49,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a wine glass ring",
+    "a glissando on bar chimes"
+   ]
+  },
+  "edit": "riser cut to end at its peak",
+  "sources": [
+   {
+    "id": "fs-774635",
+    "title": "Reverse Cymbal Shiny",
+    "author": "loganzsound",
+    "page": "https://freesound.org/people/loganzsound/sounds/774635/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "breath",
+  "file": "breath-1.wav",
+  "rank": 1,
+  "source_title": "R15-47-Heavy Breathing.wav",
+  "author": "craigsmith",
+  "page_url": "https://freesound.org/people/craigsmith/sounds/482827/",
+  "licence": "CC0 1.0",
+  "onset_ms": 5.0,
+  "soft_head": true,
+  "peak_ms": 243.2,
+  "dur": 1.4,
+  "lufs": -17.2,
+  "rms_dbfs": -20.1,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 955,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.839,
+   "match_query": "a quiet close human inhale",
+   "decoys": [
+    "wind blowing",
+    "a dog panting",
+    "a whoosh"
+   ],
+   "match": "strong",
+   "z": 3.53,
+   "p_vs_decoys": 0.657,
+   "sounds_like": [
+    "a person breathing",
+    "a sustained glass harp tone"
+   ]
+  },
+  "edit": "cut at 5.842s of source",
+  "sources": [
+   {
+    "id": "fs-482827",
+    "title": "R15-47-Heavy Breathing.wav",
+    "author": "craigsmith",
+    "page": "https://freesound.org/people/craigsmith/sounds/482827/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "breath",
+  "file": "breath-2.wav",
+  "rank": 2,
+  "source_title": "FX_020_breath_inhale.wav",
+  "author": "d00121058",
+  "page_url": "https://freesound.org/people/d00121058/sounds/390778/",
+  "licence": "CC0 1.0",
+  "onset_ms": 13.33,
+  "soft_head": true,
+  "peak_ms": 668.2,
+  "dur": 0.989,
+  "lufs": -11.8,
+  "rms_dbfs": -17.7,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 2677,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.959,
+   "match_query": "a quiet close human inhale",
+   "decoys": [
+    "wind blowing",
+    "a dog panting",
+    "a whoosh"
+   ],
+   "match": "no match",
+   "z": 1.56,
+   "p_vs_decoys": 0.361,
+   "sounds_like": [
+    "a spray can hissing",
+    "a snare roll"
+   ]
+  },
+  "edit": "cut at 0.002s of source",
+  "sources": [
+   {
+    "id": "fs-390778",
+    "title": "FX_020_breath_inhale.wav",
+    "author": "d00121058",
+    "page": "https://freesound.org/people/d00121058/sounds/390778/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "breath",
+  "file": "breath-3.wav",
+  "rank": 3,
+  "source_title": "Inhalacion.wav",
+  "author": "Trancox",
+  "page_url": "https://freesound.org/people/Trancox/sounds/391910/",
+  "licence": "CC0 1.0",
+  "onset_ms": 16.21,
+  "soft_head": true,
+  "peak_ms": 597.6,
+  "dur": 1.4,
+  "lufs": -16.1,
+  "rms_dbfs": -21.1,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 5896,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.86,
+   "match_query": "a quiet close human inhale",
+   "decoys": [
+    "wind blowing",
+    "a dog panting",
+    "a whoosh"
+   ],
+   "match": "weak",
+   "z": 2.14,
+   "p_vs_decoys": 0.812,
+   "sounds_like": [
+    "a spray can hissing",
+    "a can opening"
+   ]
+  },
+  "edit": "cut at 0.254s of source",
+  "sources": [
+   {
+    "id": "fs-391910",
+    "title": "Inhalacion.wav",
+    "author": "Trancox",
+    "page": "https://freesound.org/people/Trancox/sounds/391910/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "cell1",
+  "file": "cell1-1.wav",
+  "rank": 1,
+  "source_title": "Plop.mp3",
+  "author": "pacomav",
+  "page_url": "https://freesound.org/people/pacomav/sounds/273792/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 51.5,
+  "dur": 0.213,
+  "lufs": null,
+  "rms_dbfs": -18.7,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 715,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.988,
+   "match_query": "a liquid bubble pop",
+   "decoys": [
+    "a mouse click",
+    "a drum hit",
+    "a bird chirp"
+   ],
+   "match": "strong",
+   "z": 4.06,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a mouth pop",
+    "a bubble pop"
+   ]
+  },
+  "edit": "resampled +0 semitones",
+  "sources": [
+   {
+    "id": "fs-273792",
+    "title": "Plop.mp3",
+    "author": "pacomav",
+    "page": "https://freesound.org/people/pacomav/sounds/273792/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "cell2",
+  "file": "cell2-1.wav",
+  "rank": 1,
+  "source_title": "Plop.mp3",
+  "author": "pacomav",
+  "page_url": "https://freesound.org/people/pacomav/sounds/273792/",
+  "licence": "CC0 1.0",
+  "onset_ms": 0.9,
+  "soft_head": false,
+  "peak_ms": 45.8,
+  "dur": 0.19,
+  "lufs": null,
+  "rms_dbfs": -18.7,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 802,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.982,
+   "match_query": "a liquid bubble pop",
+   "decoys": [
+    "a mouse click",
+    "a drum hit",
+    "a bird chirp"
+   ],
+   "match": "strong",
+   "z": 3.81,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a mouth pop",
+    "a bubble pop"
+   ]
+  },
+  "edit": "resampled +2 semitones",
+  "sources": [
+   {
+    "id": "fs-273792",
+    "title": "Plop.mp3",
+    "author": "pacomav",
+    "page": "https://freesound.org/people/pacomav/sounds/273792/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "cell3",
+  "file": "cell3-1.wav",
+  "rank": 1,
+  "source_title": "Plop.mp3",
+  "author": "pacomav",
+  "page_url": "https://freesound.org/people/pacomav/sounds/273792/",
+  "licence": "CC0 1.0",
+  "onset_ms": 0.79,
+  "soft_head": false,
+  "peak_ms": 40.8,
+  "dur": 0.169,
+  "lufs": null,
+  "rms_dbfs": -18.7,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 900,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.976,
+   "match_query": "a liquid bubble pop",
+   "decoys": [
+    "a mouse click",
+    "a drum hit",
+    "a bird chirp"
+   ],
+   "match": "strong",
+   "z": 3.49,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a mouth pop",
+    "a bubble pop"
+   ]
+  },
+  "edit": "resampled +4 semitones",
+  "sources": [
+   {
+    "id": "fs-273792",
+    "title": "Plop.mp3",
+    "author": "pacomav",
+    "page": "https://freesound.org/people/pacomav/sounds/273792/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "cell4",
+  "file": "cell4-1.wav",
+  "rank": 1,
+  "source_title": "Plop.mp3",
+  "author": "pacomav",
+  "page_url": "https://freesound.org/people/pacomav/sounds/273792/",
+  "licence": "CC0 1.0",
+  "onset_ms": 0.71,
+  "soft_head": false,
+  "peak_ms": 36.4,
+  "dur": 0.151,
+  "lufs": null,
+  "rms_dbfs": -18.7,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 1011,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.987,
+   "match_query": "a liquid bubble pop",
+   "decoys": [
+    "a mouse click",
+    "a drum hit",
+    "a bird chirp"
+   ],
+   "match": "strong",
+   "z": 3.55,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a liquid bloop",
+    "a mouth pop"
+   ]
+  },
+  "edit": "resampled +6 semitones",
+  "sources": [
+   {
+    "id": "fs-273792",
+    "title": "Plop.mp3",
+    "author": "pacomav",
+    "page": "https://freesound.org/people/pacomav/sounds/273792/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "cell5",
+  "file": "cell5-1.wav",
+  "rank": 1,
+  "source_title": "Plop.mp3",
+  "author": "pacomav",
+  "page_url": "https://freesound.org/people/pacomav/sounds/273792/",
+  "licence": "CC0 1.0",
+  "onset_ms": 0.62,
+  "soft_head": false,
+  "peak_ms": 32.4,
+  "dur": 0.134,
+  "lufs": null,
+  "rms_dbfs": -18.7,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 1134,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.922,
+   "match_query": "a liquid bubble pop",
+   "decoys": [
+    "a mouse click",
+    "a drum hit",
+    "a bird chirp"
+   ],
+   "match": "strong",
+   "z": 3.43,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a mouth pop",
+    "a bubble pop"
+   ]
+  },
+  "edit": "resampled +8 semitones",
+  "sources": [
+   {
+    "id": "fs-273792",
+    "title": "Plop.mp3",
+    "author": "pacomav",
+    "page": "https://freesound.org/people/pacomav/sounds/273792/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "cell1",
+  "file": "cell1-2.wav",
+  "rank": 2,
+  "source_title": "Bubble_Pop",
+  "author": "arttim",
+  "page_url": "https://freesound.org/people/arttim/sounds/733264/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 3.2,
+  "dur": 0.141,
+  "lufs": null,
+  "rms_dbfs": -16.2,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 742,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.864,
+   "match_query": "a liquid bubble pop",
+   "decoys": [
+    "a mouse click",
+    "a drum hit",
+    "a bird chirp"
+   ],
+   "match": "strong",
+   "z": 3.86,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a cork pop",
+    "a bubble pop"
+   ]
+  },
+  "edit": "resampled +0 semitones",
+  "sources": [
+   {
+    "id": "fs-733264",
+    "title": "Bubble_Pop",
+    "author": "arttim",
+    "page": "https://freesound.org/people/arttim/sounds/733264/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "cell2",
+  "file": "cell2-2.wav",
+  "rank": 2,
+  "source_title": "Bubble_Pop",
+  "author": "arttim",
+  "page_url": "https://freesound.org/people/arttim/sounds/733264/",
+  "licence": "CC0 1.0",
+  "onset_ms": 0.9,
+  "soft_head": false,
+  "peak_ms": 2.8,
+  "dur": 0.126,
+  "lufs": null,
+  "rms_dbfs": -16.2,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 832,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.796,
+   "match_query": "a liquid bubble pop",
+   "decoys": [
+    "a mouse click",
+    "a drum hit",
+    "a bird chirp"
+   ],
+   "match": "strong",
+   "z": 3.77,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a mouth pop",
+    "a bubble pop"
+   ]
+  },
+  "edit": "resampled +2 semitones",
+  "sources": [
+   {
+    "id": "fs-733264",
+    "title": "Bubble_Pop",
+    "author": "arttim",
+    "page": "https://freesound.org/people/arttim/sounds/733264/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "cell3",
+  "file": "cell3-2.wav",
+  "rank": 2,
+  "source_title": "Bubble_Pop",
+  "author": "arttim",
+  "page_url": "https://freesound.org/people/arttim/sounds/733264/",
+  "licence": "CC0 1.0",
+  "onset_ms": 0.79,
+  "soft_head": false,
+  "peak_ms": 2.5,
+  "dur": 0.112,
+  "lufs": null,
+  "rms_dbfs": -16.1,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 934,
+  "earshot_verdict": {
+   "realness": "uncertain",
+   "p_real": 0.634,
+   "match_query": "a liquid bubble pop",
+   "decoys": [
+    "a mouse click",
+    "a drum hit",
+    "a bird chirp"
+   ],
+   "match": "strong",
+   "z": 3.78,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a bubble pop",
+    "a mouth pop"
+   ]
+  },
+  "edit": "resampled +4 semitones",
+  "sources": [
+   {
+    "id": "fs-733264",
+    "title": "Bubble_Pop",
+    "author": "arttim",
+    "page": "https://freesound.org/people/arttim/sounds/733264/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "cell4",
+  "file": "cell4-2.wav",
+  "rank": 2,
+  "source_title": "Bubble_Pop",
+  "author": "arttim",
+  "page_url": "https://freesound.org/people/arttim/sounds/733264/",
+  "licence": "CC0 1.0",
+  "onset_ms": 0.71,
+  "soft_head": false,
+  "peak_ms": 2.2,
+  "dur": 0.1,
+  "lufs": null,
+  "rms_dbfs": -16.2,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 1049,
+  "earshot_verdict": {
+   "realness": "uncertain",
+   "p_real": 0.714,
+   "match_query": "a liquid bubble pop",
+   "decoys": [
+    "a mouse click",
+    "a drum hit",
+    "a bird chirp"
+   ],
+   "match": "strong",
+   "z": 3.77,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a bubble pop",
+    "a mouth pop"
+   ]
+  },
+  "edit": "resampled +6 semitones",
+  "sources": [
+   {
+    "id": "fs-733264",
+    "title": "Bubble_Pop",
+    "author": "arttim",
+    "page": "https://freesound.org/people/arttim/sounds/733264/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "cell5",
+  "file": "cell5-2.wav",
+  "rank": 2,
+  "source_title": "Bubble_Pop",
+  "author": "arttim",
+  "page_url": "https://freesound.org/people/arttim/sounds/733264/",
+  "licence": "CC0 1.0",
+  "onset_ms": 0.62,
+  "soft_head": false,
+  "peak_ms": 2.0,
+  "dur": 0.089,
+  "lufs": null,
+  "rms_dbfs": -16.1,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 1178,
+  "earshot_verdict": {
+   "realness": "uncertain",
+   "p_real": 0.621,
+   "match_query": "a liquid bubble pop",
+   "decoys": [
+    "a mouse click",
+    "a drum hit",
+    "a bird chirp"
+   ],
+   "match": "strong",
+   "z": 3.31,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a bubble pop",
+    "a mouth pop"
+   ]
+  },
+  "edit": "resampled +8 semitones",
+  "sources": [
+   {
+    "id": "fs-733264",
+    "title": "Bubble_Pop",
+    "author": "arttim",
+    "page": "https://freesound.org/people/arttim/sounds/733264/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "cell1",
+  "file": "cell1-3.wav",
+  "rank": 3,
+  "source_title": "Single Water Drop",
+  "author": "paespedro",
+  "page_url": "https://freesound.org/people/paespedro/sounds/174718/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 5.5,
+  "dur": 0.224,
+  "lufs": null,
+  "rms_dbfs": -21.5,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 443,
+  "earshot_verdict": {
+   "realness": "uncertain",
+   "p_real": 0.761,
+   "match_query": "a liquid bubble pop",
+   "decoys": [
+    "a mouse click",
+    "a drum hit",
+    "a bird chirp"
+   ],
+   "match": "strong",
+   "z": 3.2,
+   "p_vs_decoys": 0.999,
+   "sounds_like": [
+    "a bubble pop",
+    "a cork pop"
+   ]
+  },
+  "edit": "resampled +0 semitones",
+  "sources": [
+   {
+    "id": "fs-174718",
+    "title": "Single Water Drop",
+    "author": "paespedro",
+    "page": "https://freesound.org/people/paespedro/sounds/174718/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "cell2",
+  "file": "cell2-3.wav",
+  "rank": 3,
+  "source_title": "Single Water Drop",
+  "author": "paespedro",
+  "page_url": "https://freesound.org/people/paespedro/sounds/174718/",
+  "licence": "CC0 1.0",
+  "onset_ms": 0.9,
+  "soft_head": false,
+  "peak_ms": 4.9,
+  "dur": 0.199,
+  "lufs": null,
+  "rms_dbfs": -21.5,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 497,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.86,
+   "match_query": "a liquid bubble pop",
+   "decoys": [
+    "a mouse click",
+    "a drum hit",
+    "a bird chirp"
+   ],
+   "match": "strong",
+   "z": 3.64,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a cork pop",
+    "a bubble pop"
+   ]
+  },
+  "edit": "resampled +2 semitones",
+  "sources": [
+   {
+    "id": "fs-174718",
+    "title": "Single Water Drop",
+    "author": "paespedro",
+    "page": "https://freesound.org/people/paespedro/sounds/174718/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "cell3",
+  "file": "cell3-3.wav",
+  "rank": 3,
+  "source_title": "Single Water Drop",
+  "author": "paespedro",
+  "page_url": "https://freesound.org/people/paespedro/sounds/174718/",
+  "licence": "CC0 1.0",
+  "onset_ms": 0.79,
+  "soft_head": false,
+  "peak_ms": 4.4,
+  "dur": 0.177,
+  "lufs": null,
+  "rms_dbfs": -21.5,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 558,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.817,
+   "match_query": "a liquid bubble pop",
+   "decoys": [
+    "a mouse click",
+    "a drum hit",
+    "a bird chirp"
+   ],
+   "match": "strong",
+   "z": 3.96,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a bubble pop",
+    "a cork pop"
+   ]
+  },
+  "edit": "resampled +4 semitones",
+  "sources": [
+   {
+    "id": "fs-174718",
+    "title": "Single Water Drop",
+    "author": "paespedro",
+    "page": "https://freesound.org/people/paespedro/sounds/174718/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "cell4",
+  "file": "cell4-3.wav",
+  "rank": 3,
+  "source_title": "Single Water Drop",
+  "author": "paespedro",
+  "page_url": "https://freesound.org/people/paespedro/sounds/174718/",
+  "licence": "CC0 1.0",
+  "onset_ms": 0.71,
+  "soft_head": false,
+  "peak_ms": 3.9,
+  "dur": 0.158,
+  "lufs": null,
+  "rms_dbfs": -21.5,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 627,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.886,
+   "match_query": "a liquid bubble pop",
+   "decoys": [
+    "a mouse click",
+    "a drum hit",
+    "a bird chirp"
+   ],
+   "match": "strong",
+   "z": 3.71,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a bubble pop",
+    "a cork pop"
+   ]
+  },
+  "edit": "resampled +6 semitones",
+  "sources": [
+   {
+    "id": "fs-174718",
+    "title": "Single Water Drop",
+    "author": "paespedro",
+    "page": "https://freesound.org/people/paespedro/sounds/174718/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "cell5",
+  "file": "cell5-3.wav",
+  "rank": 3,
+  "source_title": "Single Water Drop",
+  "author": "paespedro",
+  "page_url": "https://freesound.org/people/paespedro/sounds/174718/",
+  "licence": "CC0 1.0",
+  "onset_ms": 0.62,
+  "soft_head": false,
+  "peak_ms": 3.5,
+  "dur": 0.141,
+  "lufs": null,
+  "rms_dbfs": -21.5,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 703,
+  "earshot_verdict": {
+   "realness": "uncertain",
+   "p_real": 0.7,
+   "match_query": "a liquid bubble pop",
+   "decoys": [
+    "a mouse click",
+    "a drum hit",
+    "a bird chirp"
+   ],
+   "match": "strong",
+   "z": 3.8,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "a bubble pop",
+    "a cork pop"
+   ]
+  },
+  "edit": "resampled +8 semitones",
+  "sources": [
+   {
+    "id": "fs-174718",
+    "title": "Single Water Drop",
+    "author": "paespedro",
+    "page": "https://freesound.org/people/paespedro/sounds/174718/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "room",
+  "file": "room-1.wav",
+  "rank": 1,
+  "source_title": "Birmingham-erdington-canal-transformer-3.wav",
+  "author": "keithpeter",
+  "page_url": "https://freesound.org/people/keithpeter/sounds/107215/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.33,
+  "soft_head": true,
+  "peak_ms": 14172.9,
+  "dur": 20.0,
+  "lufs": -25.5,
+  "rms_dbfs": -25.9,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 547,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.934,
+   "match_query": "a low electrical hum room tone",
+   "decoys": [
+    "traffic on a road",
+    "birds in a forest",
+    "people talking"
+   ],
+   "match": "plausible",
+   "z": 2.7,
+   "p_vs_decoys": 0.996,
+   "sounds_like": [
+    "a computer fan hum",
+    "a microwave beep"
+   ]
+  },
+  "edit": "20 s from 36.0s, 1 s equal-power loop crossfade",
+  "sources": [
+   {
+    "id": "fs-107215",
+    "title": "Birmingham-erdington-canal-transformer-3.wav",
+    "author": "keithpeter",
+    "page": "https://freesound.org/people/keithpeter/sounds/107215/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "room",
+  "file": "room-2.wav",
+  "rank": 2,
+  "source_title": "Birmingham-erdington-canal-transformer-1.wav",
+  "author": "keithpeter",
+  "page_url": "https://freesound.org/people/keithpeter/sounds/107213/",
+  "licence": "CC0 1.0",
+  "onset_ms": 0.0,
+  "soft_head": true,
+  "peak_ms": 15725.7,
+  "dur": 20.0,
+  "lufs": -23.8,
+  "rms_dbfs": -24.1,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 524,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.918,
+   "match_query": "a low electrical hum room tone",
+   "decoys": [
+    "traffic on a road",
+    "birds in a forest",
+    "people talking"
+   ],
+   "match": "plausible",
+   "z": 2.69,
+   "p_vs_decoys": 0.988,
+   "sounds_like": [
+    "a computer fan hum",
+    "a microwave beep"
+   ]
+  },
+  "edit": "20 s from 42.0s, 1 s equal-power loop crossfade",
+  "sources": [
+   {
+    "id": "fs-107213",
+    "title": "Birmingham-erdington-canal-transformer-1.wav",
+    "author": "keithpeter",
+    "page": "https://freesound.org/people/keithpeter/sounds/107213/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "room",
+  "file": "room-3.wav",
+  "rank": 3,
+  "source_title": "hum electric transformer in large room2.flac",
+  "author": "kyles",
+  "page_url": "https://freesound.org/people/kyles/sounds/453445/",
+  "licence": "CC0 1.0",
+  "onset_ms": 0.0,
+  "soft_head": true,
+  "peak_ms": 19332.5,
+  "dur": 20.0,
+  "lufs": -14.7,
+  "rms_dbfs": -17.0,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 570,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.841,
+   "match_query": "a low electrical hum room tone",
+   "decoys": [
+    "traffic on a road",
+    "birds in a forest",
+    "people talking"
+   ],
+   "match": "weak",
+   "z": 2.12,
+   "p_vs_decoys": 0.99,
+   "sounds_like": [
+    "a vacuum cleaner",
+    "an electrical hum"
+   ]
+  },
+  "edit": "20 s from 4.0s, 1 s equal-power loop crossfade",
+  "sources": [
+   {
+    "id": "fs-453445",
+    "title": "hum electric transformer in large room2.flac",
+    "author": "kyles",
+    "page": "https://freesound.org/people/kyles/sounds/453445/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "lamp",
+  "file": "lamp-1.wav",
+  "rank": 1,
+  "source_title": "Fluorescent lamp start 8.wav",
+  "author": "gilligan_itm",
+  "page_url": "https://freesound.org/people/gilligan_itm/sounds/145120/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.02,
+  "soft_head": false,
+  "peak_ms": 482.5,
+  "dur": 1.499,
+  "lufs": -21.6,
+  "rms_dbfs": -25.0,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 409,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.955,
+   "match_query": "a fluorescent lamp switching on with an electrical hum",
+   "decoys": [
+    "a car engine starting",
+    "a camera shutter",
+    "rain"
+   ],
+   "match": "no match",
+   "z": 1.58,
+   "p_vs_decoys": 0.99,
+   "sounds_like": [
+    "a finger squeaking on glass",
+    "a metal scrape"
+   ]
+  },
+  "edit": "first 1.5 s of take",
+  "sources": [
+   {
+    "id": "fs-145120",
+    "title": "Fluorescent lamp start 8.wav",
+    "author": "gilligan_itm",
+    "page": "https://freesound.org/people/gilligan_itm/sounds/145120/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "lamp",
+  "file": "lamp-3.wav",
+  "rank": 3,
+  "source_title": "Light pull switch + Birmingham-erdington-canal-transformer-1.wav",
+  "author": "Mixkit + keithpeter",
+  "page_url": "https://mixkit.co/free-sound-effects/switch/ + https://freesound.org/people/keithpeter/sounds/107213/",
+  "licence": "CC0 1.0 + Mixkit Sound Effects Free License",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 117.2,
+  "dur": 1.5,
+  "lufs": -27.6,
+  "rms_dbfs": -29.6,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 1735,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.788,
+   "match_query": "a fluorescent lamp switching on with an electrical hum",
+   "decoys": [
+    "a car engine starting",
+    "a camera shutter",
+    "rain"
+   ],
+   "match": "plausible",
+   "z": 2.67,
+   "p_vs_decoys": 0.574,
+   "sounds_like": [
+    "a spacebar press",
+    "an enter key press"
+   ]
+  },
+  "edit": "switch click layered with transformer hum tail",
+  "sources": [
+   {
+    "id": "mk-1891",
+    "title": "Light pull switch",
+    "author": "Mixkit",
+    "page": "https://mixkit.co/free-sound-effects/switch/",
+    "licence": "Mixkit Sound Effects Free License",
+    "licence_how": "https://mixkit.co/license/#sfxFree"
+   },
+   {
+    "id": "fs-107213",
+    "title": "Birmingham-erdington-canal-transformer-1.wav",
+    "author": "keithpeter",
+    "page": "https://freesound.org/people/keithpeter/sounds/107213/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "lamp",
+  "file": "lamp-2.wav",
+  "rank": 2,
+  "source_title": "Desk lamp switch",
+  "author": "jasminesound",
+  "page_url": "https://freesound.org/people/jasminesound/sounds/474394/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.54,
+  "soft_head": false,
+  "peak_ms": 4.3,
+  "dur": 1.5,
+  "lufs": -30.3,
+  "rms_dbfs": -29.0,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 243,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.91,
+   "match_query": "a fluorescent lamp switching on with an electrical hum",
+   "decoys": [
+    "a car engine starting",
+    "a camera shutter",
+    "rain"
+   ],
+   "match": "no match",
+   "z": 1.9,
+   "p_vs_decoys": 0.856,
+   "sounds_like": [
+    "a toggle switch click",
+    "a light switch flicked"
+   ]
+  },
+  "edit": "first 1.5 s of take",
+  "sources": [
+   {
+    "id": "fs-474394",
+    "title": "Desk lamp switch",
+    "author": "jasminesound",
+    "page": "https://freesound.org/people/jasminesound/sounds/474394/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "storm",
+  "file": "storm-1.wav",
+  "rank": 1,
+  "source_title": "Typewriter Typing 04 + TypingFast.wav",
+  "author": "nvmbky + joseserrano555",
+  "page_url": "https://freesound.org/people/nvmbky/sounds/801121/ + https://freesound.org/people/joseserrano555/sounds/547651/",
+  "licence": "CC0 1.0",
+  "onset_ms": 1.0,
+  "soft_head": false,
+  "peak_ms": 4570.0,
+  "dur": 5.1,
+  "lufs": -23.2,
+  "rms_dbfs": -29.7,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 7169,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.859,
+   "match_query": "fast typing on a typewriter",
+   "decoys": [
+    "rain",
+    "machine gun fire",
+    "applause"
+   ],
+   "match": "plausible",
+   "z": 2.69,
+   "p_vs_decoys": 0.999,
+   "sounds_like": [
+    "a ratchet clicking",
+    "a fidget toy clicking"
+   ]
+  },
+  "edit": "78 real key strikes placed at intervals shrinking 320 to 30 ms, real fast typing faded in from 2.4 s",
+  "sources": [
+   {
+    "id": "fs-801121",
+    "title": "Typewriter Typing 04",
+    "author": "nvmbky",
+    "page": "https://freesound.org/people/nvmbky/sounds/801121/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   },
+   {
+    "id": "fs-547651",
+    "title": "TypingFast.wav",
+    "author": "joseserrano555",
+    "page": "https://freesound.org/people/joseserrano555/sounds/547651/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "storm",
+  "file": "storm-2.wav",
+  "rank": 2,
+  "source_title": "Typewriter keys_fast_near_mono.wav + typewriter varied typing",
+  "author": "_stubb + khwez",
+  "page_url": "https://freesound.org/people/_stubb/sounds/406242/ + https://freesound.org/people/khwez/sounds/712229/",
+  "licence": "CC0 1.0",
+  "onset_ms": 2.88,
+  "soft_head": false,
+  "peak_ms": 4329.4,
+  "dur": 5.1,
+  "lufs": -19.1,
+  "rms_dbfs": -23.7,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 3370,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.956,
+   "match_query": "fast typing on a typewriter",
+   "decoys": [
+    "rain",
+    "machine gun fire",
+    "applause"
+   ],
+   "match": "strong",
+   "z": 3.25,
+   "p_vs_decoys": 1.0,
+   "sounds_like": [
+    "an old typewriter",
+    "a small animal running through grass"
+   ]
+  },
+  "edit": "82 real key strikes placed at intervals shrinking 320 to 30 ms, real fast typing faded in from 2.4 s",
+  "sources": [
+   {
+    "id": "fs-406242",
+    "title": "Typewriter keys_fast_near_mono.wav",
+    "author": "_stubb",
+    "page": "https://freesound.org/people/_stubb/sounds/406242/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   },
+   {
+    "id": "fs-712229",
+    "title": "typewriter varied typing",
+    "author": "khwez",
+    "page": "https://freesound.org/people/khwez/sounds/712229/",
+    "licence": "CC0 1.0",
+    "licence_how": "licence link read on the item page 2026-12-21"
+   }
+  ]
+ },
+ {
+  "role": "storm",
+  "file": "storm-3.wav",
+  "rank": 3,
+  "source_title": "Old typewriter typing",
+  "author": "Mixkit",
+  "page_url": "https://mixkit.co/free-sound-effects/typewriter/",
+  "licence": "Mixkit Sound Effects Free License",
+  "onset_ms": 1.04,
+  "soft_head": false,
+  "peak_ms": 3837.4,
+  "dur": 5.1,
+  "lufs": -23.3,
+  "rms_dbfs": -30.0,
+  "peak_dbfs": -3.0,
+  "sample_rate": 48000,
+  "centroid_hz": 4586,
+  "earshot_verdict": {
+   "realness": "real or pro-produced",
+   "p_real": 0.87,
+   "match_query": "fast typing on a typewriter",
+   "decoys": [
+    "rain",
+    "machine gun fire",
+    "applause"
+   ],
+   "match": "plausible",
+   "z": 2.99,
+   "p_vs_decoys": 0.999,
+   "sounds_like": [
+    "a ratchet clicking",
+    "an old typewriter"
+   ]
+  },
+  "edit": "79 real key strikes placed at intervals shrinking 320 to 30 ms, real fast typing faded in from 2.4 s",
+  "sources": [
+   {
+    "id": "mk-1372",
+    "title": "Old typewriter typing",
+    "author": "Mixkit",
+    "page": "https://mixkit.co/free-sound-effects/typewriter/",
+    "licence": "Mixkit Sound Effects Free License",
+    "licence_how": "https://mixkit.co/license/#sfxFree"
+   }
+  ]
+ }
+]
